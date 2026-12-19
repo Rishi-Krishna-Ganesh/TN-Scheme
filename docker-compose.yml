@@ -1,0 +1,38 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: tn_scheme_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: tn_admin
+      POSTGRES_PASSWORD: tn_secure_password_2026
+      POSTGRES_DB: tn_schemes_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_scheme_data:/var/lib/postgresql/data
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tn_admin -d tn_schemes_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+    container_name: tn_scheme_backend
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://tn_admin:tn_secure_password_2026@postgres:5432/tn_schemes_db
+      JWT_SECRET_KEY: change-this-in-production-tn-rural-scheme-secret-key
+      ENABLE_BACKGROUND_SCHEDULER: "true"
+    ports:
+      - "8000:8000"
+
+volumes:
+  pg_scheme_data:

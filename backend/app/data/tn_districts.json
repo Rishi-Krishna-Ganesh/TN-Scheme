@@ -1,0 +1,1344 @@
+[
+  {
+    "name": "Ariyalur",
+    "name_ta": "அரியலூர்",
+    "region": "Cauvery Delta",
+    "is_coastal": false,
+    "is_delta": true,
+    "is_hill": false,
+    "taluks": [
+      "Ariyalur",
+      "Udayarpalayam",
+      "Sendurai",
+      "Andimadam"
+    ],
+    "blocks": [
+      "Ariyalur",
+      "Jayankondam",
+      "T.Palur",
+      "Sendurai",
+      "Andimadam",
+      "Thirumanur"
+    ],
+    "villages": [
+      "Keelapalur",
+      "Elakurichi",
+      "Gangaikondacholapuram",
+      "Poyyur",
+      "Sannasinallur"
+    ]
+  },
+  {
+    "name": "Chengalpattu",
+    "name_ta": "செங்கல்பட்டு",
+    "region": "Northern Coastal",
+    "is_coastal": true,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Chengalpattu",
+      "Tambaram",
+      "Pallavaram",
+      "Thiruporur",
+      "Tirukalukundram",
+      "Madurantakam",
+      "Cheyyur"
+    ],
+    "blocks": [
+      "Kattankolathur",
+      "St. Thomas Mount",
+      "Thiruporur",
+      "Tirukalukundram",
+      "Madurantakam",
+      "Acharapakkam",
+      "Lathur",
+      "Chithamur"
+    ],
+    "villages": [
+      "Mamallapuram",
+      "Kovalam",
+      "Singaperumalkoil",
+      "melmaruvathur",
+      "Sadras"
+    ]
+  },
+  {
+    "name": "Chennai",
+    "name_ta": "சென்னை",
+    "region": "Capital Metro",
+    "is_coastal": true,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Ambattur",
+      "Alandur",
+      "Aminjikarai",
+      "Ayanavaram",
+      "Egmore",
+      "Guindy",
+      "Madhavaram",
+      "Mylapore",
+      "Perambur",
+      "Sholinganallur",
+      "Tondiarpet",
+      "Velachery"
+    ],
+    "blocks": [
+      "Tondiarpet Zone",
+      "Royapuram Zone",
+      "Thiru-Vi-Ka Nagar Zone",
+      "Anna Nagar Zone",
+      "Adyar Zone",
+      "Sholinganallur Zone"
+    ],
+    "villages": [
+      "Kasimedu",
+      "Nochikuppam",
+      "Thiruvanmiyur",
+      "Perumbakkam",
+      "kolathur"
+    ]
+  },
+  {
+    "name": "Coimbatore",
+    "name_ta": "கோயம்புத்தூர்",
+    "region": "Western Kongu",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": true,
+    "taluks": [
+      "Coimbatore North",
+      "Coimbatore South",
+      "Pollachi",
+      "Mettupalayam",
+      "Sulur",
+      "Annur",
+      "Kinathukadavu",
+      "Valparai",
+      "Madukkarai",
+      "Anaimalai"
+    ],
+    "blocks": [
+      "Pollachi North",
+      "Pollachi South",
+      "Karamadai",
+      "Sulur",
+      "Annur",
+      "Thondamuthur",
+      "Kinathukadavu",
+      "Anaimalai",
+      "Periyanaickenpalayam"
+    ],
+    "villages": [
+      "Negamam",
+      "Sirumugai",
+      "Vellalore",
+      "alandurai",
+      "Somayampalayam"
+    ]
+  },
+  {
+    "name": "Cuddalore",
+    "name_ta": "கடலூர்",
+    "region": "Coastal & Delta",
+    "is_coastal": true,
+    "is_delta": true,
+    "is_hill": false,
+    "taluks": [
+      "Cuddalore",
+      "Chidambaram",
+      "Virudhachalam",
+      "Panruti",
+      "Tittakudi",
+      "Kurinjipadi",
+      "Kattumannarkoil",
+      "Bhuvanagiri"
+    ],
+    "blocks": [
+      "Cuddalore",
+      "Annagramam",
+      "Panruti",
+      "Kurinjipadi",
+      "Keerapalayam",
+      "Melbhuvanagiri",
+      "Parangipettai",
+      "Kattumannarkoil"
+    ],
+    "villages": [
+      "Pichavaram",
+      "Devanampattinam",
+      "Vadalur",
+      "Srimushnam",
+      "Lalpet"
+    ]
+  },
+  {
+    "name": "Dharmapuri",
+    "name_ta": "தர்மபுரி",
+    "region": "North Western",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Dharmapuri",
+      "Harur",
+      "Pappireddipatti",
+      "Pennagaram",
+      "Palacode",
+      "Karimangalam",
+      "Nallampalli"
+    ],
+    "blocks": [
+      "Dharmapuri",
+      "Nallampalli",
+      "Pennagaram",
+      "Harur",
+      "Morappur",
+      "Pappireddipatti",
+      "Palacode",
+      "Karimangalam"
+    ],
+    "villages": [
+      "Hogenakkal",
+      "Adhiyamankottai",
+      "Sitheri",
+      "Marandahalli",
+      "Kambainallur"
+    ]
+  },
+  {
+    "name": "Dindigul",
+    "name_ta": "திண்டுக்கல்",
+    "region": "South Central",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": true,
+    "taluks": [
+      "Dindigul East",
+      "Dindigul West",
+      "Palani",
+      "Oddanchatram",
+      "Kodaikanal",
+      "Natham",
+      "Nilakottai",
+      "Vedasandur",
+      "Athoor"
+    ],
+    "blocks": [
+      "Dindigul",
+      "Athoor",
+      "Reddiarchatram",
+      "Shanarpatti",
+      "Natham",
+      "Nilakottai",
+      "Batlagundu",
+      "Palani",
+      "Oddanchatram",
+      "Kodaikanal"
+    ],
+    "villages": [
+      "Chinnalapatti",
+      "Vilpatti",
+      "pannaikadu",
+      "Ayakudi",
+      "Ammainaickanur"
+    ]
+  },
+  {
+    "name": "Erode",
+    "name_ta": "ஈரோடு",
+    "region": "Western Kongu",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": true,
+    "taluks": [
+      "Erode",
+      "Gobichettipalayam",
+      "Sathyamangalam",
+      "Bhavani",
+      "Perundurai",
+      "Anthiyur",
+      "Kodumudi",
+      "Modakurichi",
+      "Thalavadi"
+    ],
+    "blocks": [
+      "Erode",
+      "Modakurichi",
+      "Kodumudi",
+      "Perundurai",
+      "Chennimalai",
+      "Bhavani",
+      "Anthiyur",
+      "Gobichettipalayam",
+      "Sathyamangalam",
+      "Thalavadi"
+    ],
+    "villages": [
+      "Kodiveri",
+      "bargur",
+      "Vellode",
+      "Sivagiri",
+      "Kugalur"
+    ]
+  },
+  {
+    "name": "Kallakurichi",
+    "name_ta": "கள்ளக்குறிச்சி",
+    "region": "North Central",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": true,
+    "taluks": [
+      "Kallakurichi",
+      "Sankarapuram",
+      "Chinnasalem",
+      "Tirukkoilur",
+      "Ulundurpet",
+      "Kalvarayan Hills"
+    ],
+    "blocks": [
+      "Kallakurichi",
+      "Chinnasalem",
+      "Rishivandiyam",
+      "Sankarapuram",
+      "Thiagadurgam",
+      "Tirukkoilur",
+      "Ulundurpet",
+      "Kalrayan Hills"
+    ],
+    "villages": [
+      "Vellimalai",
+      "Kariyalur",
+      "kachirayapalayam",
+      "Elavanasurkottai",
+      "Vadakkanandal"
+    ]
+  },
+  {
+    "name": "Kancheepuram",
+    "name_ta": "காஞ்சிபுரம்",
+    "region": "Northern",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Kancheepuram",
+      "Sriperumbudur",
+      "Uthiramerur",
+      "Walajabad",
+      "Kundrathur"
+    ],
+    "blocks": [
+      "Kancheepuram",
+      "Walajabad",
+      "Uthiramerur",
+      "Sriperumbudur",
+      "Kundrathur"
+    ],
+    "villages": [
+      "Ayyampettai",
+      "Sunguvarchatram",
+      "Parandur",
+      "Thenneri",
+      "Manampathy"
+    ]
+  },
+  {
+    "name": "Kanniyakumari",
+    "name_ta": "கன்னியாகுமரி",
+    "region": "Southern Tip Coastal",
+    "is_coastal": true,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Agastheeswaram",
+      "Thovalai",
+      "Kalkulam",
+      "Vilavancode",
+      "Killiyoor",
+      "Thiruvattar"
+    ],
+    "blocks": [
+      "Agastheeswaram",
+      "Thovalai",
+      "Rajakkamangalam",
+      "Kurunthencode",
+      "Thuckalay",
+      "Thiruvattar",
+      "Melpuram",
+      "Munchirai",
+      "Killiyoor"
+    ],
+    "villages": [
+      "Colachel",
+      "Kanyakumari",
+      "Boothapandi",
+      "Pechiparai",
+      "Thengapattinam"
+    ]
+  },
+  {
+    "name": "Karur",
+    "name_ta": "கரூர்",
+    "region": "Central Cauvery",
+    "is_coastal": false,
+    "is_delta": true,
+    "is_hill": false,
+    "taluks": [
+      "Karur",
+      "Kulithalai",
+      "Krishnarayapuram",
+      "Aravakurichi",
+      "Kadavur",
+      "Manmangalam",
+      "Pugalur"
+    ],
+    "blocks": [
+      "Karur",
+      "Thanthoni",
+      "Aravakurichi",
+      "K.Paramathi",
+      "Kulithalai",
+      "Krishnarayapuram",
+      "Kadavur",
+      "Thogamalai"
+    ],
+    "villages": [
+      "Mayanur",
+      "Vangal",
+      "velayuthampalayam",
+      "Pallapatti",
+      "Nangavaram"
+    ]
+  },
+  {
+    "name": "Krishnagiri",
+    "name_ta": "கிருஷ்ணகிரி",
+    "region": "North Western",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Krishnagiri",
+      "Hosur",
+      "Pochampalli",
+      "Uthangarai",
+      "Denkanikottai",
+      "Shoolagiri",
+      "Bargur",
+      "Anchetty"
+    ],
+    "blocks": [
+      "Krishnagiri",
+      "Kaveripattinam",
+      "Bargur",
+      "Mathur",
+      "Uthangarai",
+      "Hosur",
+      "Shoolagiri",
+      "Kelamangalam",
+      "Thally"
+    ],
+    "villages": [
+      "Kaveripattinam",
+      "Rayakottai",
+      "Berigai",
+      "Thally",
+      "Pochampalli"
+    ]
+  },
+  {
+    "name": "Madurai",
+    "name_ta": "மதுரை",
+    "region": "Southern Vaigai",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Madurai North",
+      "Madurai South",
+      "Madurai East",
+      "Madurai West",
+      "Melur",
+      "Vadipatti",
+      "Usilampatti",
+      "Peraiyur",
+      "Thirumangalam",
+      "Kalligudi"
+    ],
+    "blocks": [
+      "Madurai East",
+      "Madurai West",
+      "Thiruparankundram",
+      "Melur",
+      "Kottampatti",
+      "Vadipatti",
+      "Alanganallur",
+      "Usilampatti",
+      "Chellampatti",
+      "Thirumangalam"
+    ],
+    "villages": [
+      "Alanganallur",
+      "Palamedu",
+      "Keelavalavu",
+      "T.Kallupatti",
+      "Sholavandan"
+    ]
+  },
+  {
+    "name": "Mayiladuthurai",
+    "name_ta": "மயிலாடுதுறை",
+    "region": "Cauvery Delta Coastal",
+    "is_coastal": true,
+    "is_delta": true,
+    "is_hill": false,
+    "taluks": [
+      "Mayiladuthurai",
+      "Sirkazhi",
+      "Tharangambadi",
+      "Kuthalam"
+    ],
+    "blocks": [
+      "Mayiladuthurai",
+      "Kuthalam",
+      "Sembanarkoil",
+      "Sirkazhi",
+      "Kollidam"
+    ],
+    "villages": [
+      "Poompuhar",
+      "Tharangambadi",
+      "Vaitheeswarankoil",
+      "Pazhaiyar",
+      "Thirukadaiyur"
+    ]
+  },
+  {
+    "name": "Nagapattinam",
+    "name_ta": "நாகப்பட்டினம்",
+    "region": "Cauvery Delta Coastal",
+    "is_coastal": true,
+    "is_delta": true,
+    "is_hill": false,
+    "taluks": [
+      "Nagapattinam",
+      "Kilvelur",
+      "Thirukkuvalai",
+      "Vedaranyam"
+    ],
+    "blocks": [
+      "Nagapattinam",
+      "Kilvelur",
+      "Keelaiyur",
+      "Thirumarugal",
+      "Thalainayar",
+      "Vedaranyam"
+    ],
+    "villages": [
+      "Velankanni",
+      "Kodiyakarai",
+      "Akkaraipettai",
+      "Sikkal",
+      "Thopputhurai"
+    ]
+  },
+  {
+    "name": "Namakkal",
+    "name_ta": "நாமக்கல்",
+    "region": "Western Kongu",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": true,
+    "taluks": [
+      "Namakkal",
+      "Rasipuram",
+      "Tiruchengode",
+      "Paramathi Velur",
+      "Sendamangalam",
+      "Kolli Hills",
+      "Kumarapalayam",
+      "Mohanur"
+    ],
+    "blocks": [
+      "Namakkal",
+      "Erumaipatti",
+      "Mohanur",
+      "Sendamangalam",
+      "Kolli Hills",
+      "Rasipuram",
+      "Vennandur",
+      "Tiruchengode",
+      "Pallipalayam",
+      "Kabilarmalai"
+    ],
+    "villages": [
+      "Semmedu",
+      "Valappurnadu",
+      "Jedarpalayam",
+      "Mallasamudram",
+      "Puduchatram"
+    ]
+  },
+  {
+    "name": "Nilgiris",
+    "name_ta": "நீலகிரி",
+    "region": "Western Ghats Hill",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": true,
+    "taluks": [
+      "Udhagamandalam",
+      "Coonoor",
+      "Kotagiri",
+      "Gudalur",
+      "Pandalur",
+      "Kundah"
+    ],
+    "blocks": [
+      "Udhagamandalam",
+      "Coonoor",
+      "Kotagiri",
+      "Gudalur"
+    ],
+    "villages": [
+      "Masinagudi",
+      "Ithalar",
+      "Sholur",
+      "Ketti",
+      "Nelliyalam"
+    ]
+  },
+  {
+    "name": "Perambalur",
+    "name_ta": "பெரம்பலூர்",
+    "region": "Central",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Perambalur",
+      "Kunnam",
+      "Alathur",
+      "Veppanthattai"
+    ],
+    "blocks": [
+      "Perambalur",
+      "Veppanthattai",
+      "Veppur",
+      "Alathur"
+    ],
+    "villages": [
+      "Kurumbalur",
+      "Arumbavur",
+      "Labbaikudikadu",
+      "Padalur",
+      "Esanai"
+    ]
+  },
+  {
+    "name": "Pudukkottai",
+    "name_ta": "புதுக்கோட்டை",
+    "region": "Central & Coastal",
+    "is_coastal": true,
+    "is_delta": true,
+    "is_hill": false,
+    "taluks": [
+      "Pudukkottai",
+      "Aranthangi",
+      "Alangudi",
+      "Iluppur",
+      "Kulathur",
+      "Thirumayam",
+      "Gandarvakottai",
+      "Manamelkudi",
+      "Avudaiyarkoil",
+      "Karambakudi"
+    ],
+    "blocks": [
+      "Pudukkottai",
+      "Thiruvarankulam",
+      "Aranthangi",
+      "Manamelkudi",
+      "Avudaiyarkoil",
+      "Annavasal",
+      "Viralimalai",
+      "Thirumayam",
+      "Arimalam"
+    ],
+    "villages": [
+      "Jegathapattinam",
+      "Kottaipattinam",
+      "Viralimalai",
+      "Sittannavasal",
+      "Keeranur"
+    ]
+  },
+  {
+    "name": "Ramanathapuram",
+    "name_ta": "இராமநாதபுரம்",
+    "region": "Southern Coastal",
+    "is_coastal": true,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Ramanathapuram",
+      "Paramakudi",
+      "Rameswaram",
+      "Tiruvadanai",
+      "Mudukulathur",
+      "Kamuthi",
+      "Kadaladi",
+      "Kilakarai",
+      "Rajasingamangalam"
+    ],
+    "blocks": [
+      "Ramanathapuram",
+      "Mandapam",
+      "Thiruppullani",
+      "Paramakudi",
+      "Bogalur",
+      "Mudukulathur",
+      "Kamuthi",
+      "Kadaladi",
+      "Tiruvadanai",
+      "R.S.Mangalam"
+    ],
+    "villages": [
+      "Pamban",
+      "Dhanushkodi",
+      "Mandapam",
+      "Erwadi",
+      "Devipattinam"
+    ]
+  },
+  {
+    "name": "Ranipet",
+    "name_ta": "இராணிப்பேட்டை",
+    "region": "Northern",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Ranipet",
+      "Walajah",
+      "Arcot",
+      "Arakkonam",
+      "Nemili",
+      "Sholinghur"
+    ],
+    "blocks": [
+      "Walajah",
+      "Arcot",
+      "Timiri",
+      "Arakkonam",
+      "Nemili",
+      "Kaveripakkam",
+      "Sholinghur"
+    ],
+    "villages": [
+      "Kaveripakkam",
+      "Kalavai",
+      "Melvisharam",
+      "Ammoor",
+      "Panapakkam"
+    ]
+  },
+  {
+    "name": "Salem",
+    "name_ta": "சேலம்",
+    "region": "Western",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": true,
+    "taluks": [
+      "Salem",
+      "Salem South",
+      "Salem West",
+      "Attur",
+      "Mettur",
+      "Omalur",
+      "Sankari",
+      "Edappadi",
+      "Yercaud",
+      "Gangavalli",
+      "Vazhapadi",
+      "Kadayampatti"
+    ],
+    "blocks": [
+      "Salem",
+      "Veerapandi",
+      "Panamarathupatti",
+      "Ayothiyapattinam",
+      "Vazhapadi",
+      "Attur",
+      "Thalaivasal",
+      "Omalur",
+      "Mecheri",
+      "Nangavalli",
+      "Yercaud"
+    ],
+    "villages": [
+      "Tharamangalam",
+      "Mecheri",
+      "Nagalur",
+      "kolathur",
+      "Belur"
+    ]
+  },
+  {
+    "name": "Sivaganga",
+    "name_ta": "சிவகங்கை",
+    "region": "Southern",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Sivaganga",
+      "Karaikudi",
+      "Devakottai",
+      "Manamadurai",
+      "Ilayangudi",
+      "Thiruppuvanam",
+      "Tirupathur",
+      "Singampunari",
+      "Kalayarkoil"
+    ],
+    "blocks": [
+      "Sivaganga",
+      "Kalayarkoil",
+      "Manamadurai",
+      "Thiruppuvanam",
+      "Ilayangudi",
+      "Devakottai",
+      "Kannangudi",
+      "Sakkottai",
+      "Kallal",
+      "Singampunari"
+    ],
+    "villages": [
+      "Keezhadi",
+      "Kanadukathan",
+      "Pillaiyarpatti",
+      "Nattarasankottai",
+      "Salaigramam"
+    ]
+  },
+  {
+    "name": "Tenkasi",
+    "name_ta": "தென்காசி",
+    "region": "Southern Western Ghats",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Tenkasi",
+      "Sankarankovil",
+      "Sengottai",
+      "Kadayanallur",
+      "Sivagiri",
+      "Alangulam",
+      "Veerakeralampudur",
+      "Thiruvengadam"
+    ],
+    "blocks": [
+      "Tenkasi",
+      "Sengottai",
+      "Kadayanallur",
+      "Keelapavoor",
+      "Alangulam",
+      "Sankarankovil",
+      "Melaneelithanallur",
+      "Kuruvikulam",
+      "Vasudevanallur"
+    ],
+    "villages": [
+      "Courtallam",
+      "Pavoorchatram",
+      "Panpoli",
+      "Puliyangudi",
+      "Surandai"
+    ]
+  },
+  {
+    "name": "Thanjavur",
+    "name_ta": "தஞ்சாவூர்",
+    "region": "Cauvery Delta",
+    "is_coastal": true,
+    "is_delta": true,
+    "is_hill": false,
+    "taluks": [
+      "Thanjavur",
+      "Kumbakonam",
+      "Pattukkottai",
+      "Orathanadu",
+      "Thiruvaiyaru",
+      "Papanasam",
+      "Peravurani",
+      "Thiruvidaimarudur",
+      "Budalur"
+    ],
+    "blocks": [
+      "Thanjavur",
+      "Budalur",
+      "Thiruvaiyaru",
+      "Orathanadu",
+      "Thiruvonam",
+      "Kumbakonam",
+      "Thiruvidaimarudur",
+      "Papanasam",
+      "Ammapettai",
+      "Pattukkottai",
+      "Sethubavachatram"
+    ],
+    "villages": [
+      "Swamimalai",
+      "Darasuram",
+      "Mallipattinam",
+      "Vallam",
+      "Adirampattinam"
+    ]
+  },
+  {
+    "name": "Theni",
+    "name_ta": "தேனி",
+    "region": "Southern Western Ghats",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": true,
+    "taluks": [
+      "Theni",
+      "Periyakulam",
+      "Bodinayakanur",
+      "Uthamapalayam",
+      "Andipatti"
+    ],
+    "blocks": [
+      "Theni",
+      "Periyakulam",
+      "Bodinayakanur",
+      "Chinnamanur",
+      "Uthamapalayam",
+      "Cumbum",
+      "Andipatti",
+      "K.Mayiladumparai"
+    ],
+    "villages": [
+      "Cumbum",
+      "Gudalur",
+      "Meghamalai",
+      "Kombai",
+      "Vaigai Dam"
+    ]
+  },
+  {
+    "name": "Thoothukudi",
+    "name_ta": "தூத்துக்குடி",
+    "region": "Southern Coastal",
+    "is_coastal": true,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Thoothukudi",
+      "Kovilpatti",
+      "Tiruchendur",
+      "Srivaikuntam",
+      "Sathankulam",
+      "Vilathikulam",
+      "Ettayapuram",
+      "Ottapidaram",
+      "Eral",
+      "Kayathar"
+    ],
+    "blocks": [
+      "Thoothukudi",
+      "Pudukottai",
+      "Srivaikuntam",
+      "Alwarthirunagari",
+      "Tiruchendur",
+      "Udangudi",
+      "Sathankulam",
+      "Kovilpatti",
+      "Kayathar",
+      "Vilathikulam",
+      "Ottapidaram"
+    ],
+    "villages": [
+      "Kulasekarapattinam",
+      "Panchalankurichi",
+      "Manapad",
+      "Vembar",
+      "Kazhugumalai"
+    ]
+  },
+  {
+    "name": "Tiruchirappalli",
+    "name_ta": "திருச்சிராப்பள்ளி",
+    "region": "Central Cauvery",
+    "is_coastal": false,
+    "is_delta": true,
+    "is_hill": false,
+    "taluks": [
+      "Tiruchirappalli East",
+      "Tiruchirappalli West",
+      "Srirangam",
+      "Lalgudi",
+      "Manapparai",
+      "Musiri",
+      "Thuraiyur",
+      "Thottiyam",
+      "Manachanallur",
+      "Marungapuri"
+    ],
+    "blocks": [
+      "Andanallur",
+      "Manikandam",
+      "Thiruverumbur",
+      "Lalgudi",
+      "Pullambadi",
+      "Manachanallur",
+      "Musiri",
+      "Thottiyam",
+      "Thuraiyur",
+      "Uppiliyapuram",
+      "Manapparai"
+    ],
+    "villages": [
+      "Samayapuram",
+      "Kallakudi",
+      "Pachamalai",
+      "Vayalur",
+      "Siruganur"
+    ]
+  },
+  {
+    "name": "Tirunelveli",
+    "name_ta": "திருநெல்வேலி",
+    "region": "Southern Tamirabarani",
+    "is_coastal": true,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Tirunelveli",
+      "Palayamkottai",
+      "Ambasamudram",
+      "Cheranmahadevi",
+      "Nanguneri",
+      "Radhapuram",
+      "Tisayanvilai",
+      "Manur"
+    ],
+    "blocks": [
+      "Palayamkottai",
+      "Manur",
+      "Cheranmahadevi",
+      "Kalakadu",
+      "Pappakudi",
+      "Ambasamudram",
+      "Nanguneri",
+      "Valliyoor",
+      "Radhapuram"
+    ],
+    "villages": [
+      "Uvari",
+      "Koodankulam",
+      "Kallidaikurichi",
+      "Gangaikondan",
+      "Kalakadu"
+    ]
+  },
+  {
+    "name": "Tirupathur",
+    "name_ta": "திருப்பத்தூர்",
+    "region": "Northern",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": true,
+    "taluks": [
+      "Tirupathur",
+      "Vaniyambadi",
+      "Ambur",
+      "Natrampalli"
+    ],
+    "blocks": [
+      "Tirupathur",
+      "Kandili",
+      "Jolarpet",
+      "Natrampalli",
+      "Alangayam",
+      "Madhanur"
+    ],
+    "villages": [
+      "Yelagiri Hills",
+      "Jolarpet",
+      "Alangayam",
+      "Koratti",
+      "udayendiram"
+    ]
+  },
+  {
+    "name": "Tiruppur",
+    "name_ta": "திருப்பூர்",
+    "region": "Western Kongu",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Tiruppur North",
+      "Tiruppur South",
+      "Avinashi",
+      "Palladam",
+      "Dharapuram",
+      "Kangeyam",
+      "Udumalaipettai",
+      "Madathukulam",
+      "Uthukuli"
+    ],
+    "blocks": [
+      "Tiruppur",
+      "Avinashi",
+      "Uthukuli",
+      "Palladam",
+      "Pongalur",
+      "Kangeyam",
+      "Vellakoil",
+      "Dharapuram",
+      "Mulanur",
+      "Udumalaipettai",
+      "Madathukulam"
+    ],
+    "villages": [
+      "Sivanmalai",
+      "Perumanallur",
+      "Amaravathi",
+      "Kundadam",
+      "Koduvai"
+    ]
+  },
+  {
+    "name": "Tiruvallur",
+    "name_ta": "திருவள்ளூர்",
+    "region": "Northern Coastal",
+    "is_coastal": true,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Tiruvallur",
+      "Avadi",
+      "Poonamallee",
+      "Ponneri",
+      "Gummidipoondi",
+      "Tiruttani",
+      "Uthukottai",
+      "Pallipattu",
+      "R.K.Pet"
+    ],
+    "blocks": [
+      "Tiruvallur",
+      "Kadambathur",
+      "Poondi",
+      "Ellapuram",
+      "Poonamallee",
+      "Minjur",
+      "Sholavaram",
+      "Gummidipoondi",
+      "Tiruttani",
+      "Thiruvalangadu"
+    ],
+    "villages": [
+      "Pulicat (Pazhaverkadu)",
+      "Minjur",
+      "Thiruvalangadu",
+      "Arani",
+      "Periyapalayam"
+    ]
+  },
+  {
+    "name": "Tiruvannamalai",
+    "name_ta": "திருவண்ணாமலை",
+    "region": "North Central",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": true,
+    "taluks": [
+      "Tiruvannamalai",
+      "Arani",
+      "Cheyyar",
+      "Vandavasi",
+      "Polur",
+      "Chengam",
+      "Thandrampattu",
+      "Kalasapakkam",
+      "Kilpennathur",
+      "Jamunamarathur"
+    ],
+    "blocks": [
+      "Tiruvannamalai",
+      "Kilpennathur",
+      "Thurinjapuram",
+      "Chengam",
+      "Thandrampattu",
+      "Polur",
+      "Kalasapakkam",
+      "Javadhu Hills",
+      "Arani",
+      "Cheyyar",
+      "Vandavasi"
+    ],
+    "villages": [
+      "Jamunamarathur",
+      "Sathanur",
+      "Devikapuram",
+      "Padavedu",
+      "Vettavalam"
+    ]
+  },
+  {
+    "name": "Tiruvarur",
+    "name_ta": "திருவாரூர்",
+    "region": "Cauvery Delta Coastal",
+    "is_coastal": true,
+    "is_delta": true,
+    "is_hill": false,
+    "taluks": [
+      "Tiruvarur",
+      "Mannargudi",
+      "Thiruthuraipoondi",
+      "Nannilam",
+      "Needamangalam",
+      "Kodavasal",
+      "Valangaiman",
+      "Koothanallur"
+    ],
+    "blocks": [
+      "Tiruvarur",
+      "Mannargudi",
+      "Kottur",
+      "Needamangalam",
+      "Thiruthuraipoondi",
+      "Muthupet",
+      "Nannilam",
+      "Kodavasal",
+      "Koradacheri",
+      "Valangaiman"
+    ],
+    "villages": [
+      "Muthupet",
+      "Vaduvoor",
+      "Alangudi",
+      "Thirukannamangai",
+      "Peralam"
+    ]
+  },
+  {
+    "name": "Vellore",
+    "name_ta": "வேலூர்",
+    "region": "Northern",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Vellore",
+      "Katpadi",
+      "Gudiyatham",
+      "Pernambut",
+      "Anaicut",
+      "K.V.Kuppam"
+    ],
+    "blocks": [
+      "Vellore",
+      "Kaniyambadi",
+      "Anaicut",
+      "Katpadi",
+      "K.V.Kuppam",
+      "Gudiyatham",
+      "Pernambut"
+    ],
+    "villages": [
+      "virinjipuram",
+      "Pallikonda",
+      "Odugathur",
+      "Thiruvalam",
+      "Melpadi"
+    ]
+  },
+  {
+    "name": "Viluppuram",
+    "name_ta": "விழுப்புரம்",
+    "region": "North Coastal",
+    "is_coastal": true,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Viluppuram",
+      "Tindivanam",
+      "Gingee",
+      "Vanur",
+      "Vikravandi",
+      "Marakkanam",
+      "Kandachipuram",
+      "Thiruvennainallur",
+      "Melmalaiyanur"
+    ],
+    "blocks": [
+      "Koliyanur",
+      "Kandamangalam",
+      "Vikravandi",
+      "Kanai",
+      "Olakkur",
+      "Marakkanam",
+      "Vanur",
+      "Gingee",
+      "Vallam",
+      "Melmalaiyanur"
+    ],
+    "villages": [
+      "Marakkanam",
+      "Kottakuppam",
+      "Auroville / Irumbai",
+      "Mailam",
+      "Ananthapuram"
+    ]
+  },
+  {
+    "name": "Virudhunagar",
+    "name_ta": "விருதுநகர்",
+    "region": "Southern",
+    "is_coastal": false,
+    "is_delta": false,
+    "is_hill": false,
+    "taluks": [
+      "Virudhunagar",
+      "Sivakasi",
+      "Srivilliputhur",
+      "Rajapalayam",
+      "Aruppukkottai",
+      "Sattur",
+      "Tiruchuli",
+      "Kariapatti",
+      "Watrap",
+      "Vembakottai"
+    ],
+    "blocks": [
+      "Virudhunagar",
+      "Aruppukkottai",
+      "Kariapatti",
+      "Tiruchuli",
+      "Narikudi",
+      "Rajapalayam",
+      "Srivilliputhur",
+      "Watrap",
+      "Sivakasi",
+      "Vembakottai",
+      "Sattur"
+    ],
+    "villages": [
+      "Mamsapuram",
+      "Thiruthangal",
+      "Thayilpatti",
+      "Mallankinaru",
+      "Krishnankoil"
+    ]
+  }
+]

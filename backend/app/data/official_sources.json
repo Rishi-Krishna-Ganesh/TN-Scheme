@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Tamil Nadu Government Official Schemes Portal",
+    "base_url": "https://www.tn.gov.in/schemes.php",
+    "department": "Public & Information Technology Department, Govt. of Tamil Nadu",
+    "ingestion_method": "Permitted HTML Scraper (Requests/BS4) + G.O. Cross-Check",
+    "robots_compliant": true,
+    "health_status": "Healthy",
+    "notes": "Master index of Tamil Nadu State Government welfare schemes across departments."
+  },
+  {
+    "name": "MyScheme National Government Schemes Discovery Platform",
+    "base_url": "https://www.myscheme.gov.in/",
+    "department": "Digital India Corporation, MeitY, Govt. of India",
+    "ingestion_method": "Structured Catalog Sync + Permitted Web Parser",
+    "robots_compliant": true,
+    "health_status": "Healthy",
+    "notes": "Official Central and State scheme repository."
+  },
+  {
+    "name": "TNAGRISNET - Agriculture & Farmers Welfare Portal",
+    "base_url": "https://www.tnagrisnet.tn.gov.in/home/schemes/",
+    "department": "Department of Agriculture and Farmers Welfare, Govt. of Tamil Nadu",
+    "ingestion_method": "Permitted HTML Scraper + Seasonal Package PDF Parser",
+    "robots_compliant": true,
+    "health_status": "Healthy",
+    "notes": "Official agricultural input subsidies, KAVIADP, and Cauvery Delta packages."
+  },
+  {
+    "name": "TAHDCO Official Portal",
+    "base_url": "https://tahdco.com/",
+    "department": "Tamil Nadu Adi Dravidar Housing and Development Corporation",
+    "ingestion_method": "Permitted Web Scraper + Guideline PDF Extraction",
+    "robots_compliant": true,
+    "health_status": "Healthy",
+    "notes": "SC/SCA/ST economic development, CM-ARISE, Nannilam, and fast-track power schemes."
+  },
+  {
+    "name": "Tamil Nadu Social Welfare & Women Empowerment Department",
+    "base_url": "https://tnsocialwelfare.tn.gov.in/",
+    "department": "Social Welfare and Women Empowerment Department, Govt. of Tamil Nadu",
+    "ingestion_method": "Permitted Web Scraper + Admin Guideline Verification",
+    "robots_compliant": true,
+    "health_status": "Healthy",
+    "notes": "Women empowerment, Pudhumai Penn, Girl Child Protection, marriage & senior welfare."
+  },
+  {
+    "name": "Adi Dravidar and Tribal Welfare Directorate",
+    "base_url": "https://tnadw.tn.gov.in/",
+    "department": "Adi Dravidar and Tribal Welfare Department, Govt. of Tamil Nadu",
+    "ingestion_method": "Permitted HTML Scraper + Scholarship Circular PDF",
+    "robots_compliant": true,
+    "health_status": "Healthy",
+    "notes": "Post-matric SC/ST scholarships, hostels, and tribal livelihood programmes."
+  },
+  {
+    "name": "Open Government Data (OGD) Platform India",
+    "base_url": "https://data.gov.in/",
+    "department": "National Informatics Centre (NIC), Govt. of India",
+    "ingestion_method": "Official OGD REST API / Structured CSV & JSON Datasets",
+    "robots_compliant": true,
+    "health_status": "Healthy",
+    "notes": "Open API and CSV downloads for district welfare indicators and scheme metadata."
+  },
+  {
+    "name": "Tamil Nadu Stationery and Printing / Official e-Gazette",
+    "base_url": "https://www.stationeryprinting.tn.gov.in/",
+    "department": "Directorate of Stationery and Printing, Govt. of Tamil Nadu",
+    "ingestion_method": "Gazette PDF Extraction + OCR Pipeline",
+    "robots_compliant": true,
+    "health_status": "Healthy",
+    "notes": "Authentic Tamil Nadu Government Gazette publications and statutory notifications."
+  }
+]

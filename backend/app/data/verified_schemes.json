@@ -1,0 +1,3147 @@
+[
+  {
+    "scheme_code": "TN-AGR-001",
+    "name_en": "Kalaignarin All Village Integrated Agricultural Development Programme (KAVIADP)",
+    "name_ta": "கலைஞரின் அனைத்து கிராம ஒருங்கிணைந்த வேளாண் வளர்ச்சித் திட்டம்",
+    "description_en": "Flagship Tamil Nadu village-level agricultural development programme bringing fallow lands under cultivation, providing coconut seedlings, farm pond creation, micro-irrigation, and solar pump sets in selected village panchayats across rural Tamil Nadu.",
+    "description_ta": "தமிழ்நாட்டின் கிராம ஊராட்சிகளில் தரிசு நிலங்களை சாகுபடிக்கு கொண்டு வருதல், தென்னங்கன்றுகள் வழங்குதல், பண்ணைக்குட்டைகள் மற்றும் நுண்ணீர்ப் பாசன வசதிகளை வழங்கும் ஒருங்கிணைந்த வேளாண் வளர்ச்சித் திட்டம்.",
+    "department": "Agriculture and Farmers Welfare Department, Govt. of Tamil Nadu",
+    "category": "Agriculture",
+    "level": "State",
+    "target_beneficiaries": "Small, marginal, and landowner rural farmers in Tamil Nadu village panchayats",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 80,
+      "allowed_residence": [
+        "Rural"
+      ],
+      "requires_farmer": true,
+      "allowed_land_ownership": [
+        "Landowner",
+        "Small/Marginal Farmer"
+      ],
+      "min_land_acres": 0.25,
+      "max_land_acres": 12.5
+    },
+    "benefits_en": "50% to 100% subsidy on fallow land reclamation, free coconut seedlings, horticulture kits, borewell/solar pump cluster support up to Rs. 50,000 equivalent.",
+    "benefits_ta": "தரிசு நில மேம்பாட்டிற்கு 50% முதல் 100% மானியம், இலவச தென்னங்கன்றுகள், தோட்டக்கலை தொகுப்பு மற்றும் பண்ணைக்குட்டை ஆதரவு.",
+    "subsidy_amount_inr": 50000,
+    "required_documents": [
+      "Aadhaar or Voter ID",
+      "Chitta / Adangal Land Record",
+      "Patta Copy",
+      "Smart Ration Card",
+      "Bank Passbook",
+      "Passport Size Photo"
+    ],
+    "application_procedure_en": "Apply online via the Uzhavan App / TNAGRISNET portal or visit the Block Assistant Director of Agriculture office.",
+    "application_procedure_ta": "உழவன் செயலி அல்லது TNAGRISNET இணையதளம் வாயிலாகவோ, வட்டார வேளாண்மை உதவி இயக்குநர் அலுவலகத்திலோ விண்ணப்பிக்கலாம்.",
+    "official_url": "https://www.tnagrisnet.tn.gov.in/home/schemes/",
+    "source_url": "https://www.tnagrisnet.tn.gov.in/home/schemes/",
+    "go_reference": "G.O. (Ms) No. 112, Agriculture and Farmers Welfare (AP1) Dept.",
+    "source_published_date": "2024-04-15",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "farmer",
+      "agriculture",
+      "fallow land",
+      "village",
+      "irrigation",
+      "விவசாயி",
+      "வேளாண்மை"
+    ]
+  },
+  {
+    "scheme_code": "TN-AGR-002",
+    "name_en": "Tamil Nadu Chief Minister's Mannuyir Kaathu Mannuyir Kaappom Scheme",
+    "name_ta": "முதலமைச்சரின் மண்ணுயிர் காத்து மன்னுயிர் காப்போம் திட்டம்",
+    "description_en": "Sustainable soil health restoration initiative supplying green manure seeds, vermicompost beds, neem-based biopesticides, and organic farming incentives to Tamil Nadu farmers.",
+    "description_ta": "மண் வளத்தை பாதுகாக்க பசுந்தாள் உர விதைகள், மண்புழு உரப் படுக்கைகள் மற்றும் உயிரி இடுபொருட்களை மானிய விலையில் விவசாயிகளுக்கு வழங்கும் திட்டம்.",
+    "department": "Agriculture and Farmers Welfare Department, Govt. of Tamil Nadu",
+    "category": "Agriculture",
+    "level": "State",
+    "target_beneficiaries": "Cultivating farmers owning or leasing agricultural land in Tamil Nadu",
+    "eligibility_rules": {
+      "min_age": 18,
+      "requires_farmer": true,
+      "allowed_land_ownership": [
+        "Landowner",
+        "Small/Marginal Farmer",
+        "Tenant Farmer"
+      ],
+      "min_land_acres": 0.2
+    },
+    "benefits_en": "50% to 75% subsidy on green manure seeds (up to Rs. 4,000/acre) and Rs. 10,000 subsidy for permanent vermicompost units.",
+    "benefits_ta": "பசுந்தாள் உர விதைகளுக்கு 50%-75% மானியம் மற்றும் மண்புழு உரத் தொட்டி அமைக்க ரூ. 10,000 வரை மானியம்.",
+    "subsidy_amount_inr": 10000,
+    "required_documents": [
+      "Aadhaar or Accepted Photo ID",
+      "Chitta / Adangal or Lease Agreement",
+      "Bank Passbook",
+      "Smart Ration Card"
+    ],
+    "application_procedure_en": "Register via Uzhavan App or Agricultural Extension Centre (AEC) in your block.",
+    "application_procedure_ta": "உழவன் செயலி அல்லது வட்டார வேளாண் விரிவாக்க மையத்தில் பதிவு செய்யவும்.",
+    "official_url": "https://www.tnagrisnet.tn.gov.in/home/schemes/",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 89, Agriculture & Farmers Welfare Dept.",
+    "source_published_date": "2024-06-12",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "organic farming",
+      "soil health",
+      "green manure",
+      "vermicompost",
+      "மண் வளம்",
+      "இயற்கை விவசாயம்"
+    ]
+  },
+  {
+    "scheme_code": "CEN-AGR-003",
+    "name_en": "Pradhan Mantri Krishi Sinchayee Yojana - Micro Irrigation (PMKSY - Per Drop More Crop)",
+    "name_ta": "பிரதம மந்திரி நுண்ணீர்ப் பாசனத் திட்டம் (சொட்டு நீர்ப் பாசனம்)",
+    "description_en": "Joint Central-State micro-irrigation subsidy providing 100% subsidy for small and marginal farmers and 75% subsidy for other farmers in Tamil Nadu to install drip and sprinkler irrigation systems.",
+    "description_ta": "சிறு மற்றும் குறு விவசாயிகளுக்கு 100% மானியத்திலும், இதர விவசாயிகளுக்கு 75% மானியத்திலும் சொட்டு நீர் மற்றும் தெளிப்பு நீர்ப் பாசனக் கருவிகள் அமைக்கும் திட்டம்.",
+    "department": "Department of Horticulture & Plantation Crops / Ministry of Agriculture",
+    "category": "Agriculture",
+    "level": "Joint",
+    "target_beneficiaries": "Small, marginal, and medium farmers cultivating agricultural or horticultural crops",
+    "eligibility_rules": {
+      "min_age": 18,
+      "requires_farmer": true,
+      "allowed_land_ownership": [
+        "Landowner",
+        "Small/Marginal Farmer"
+      ],
+      "min_land_acres": 0.25,
+      "max_land_acres": 12.5
+    },
+    "benefits_en": "100% subsidy for Small/Marginal Farmers (up to 5 acres) and 75% subsidy for Other Farmers up to Rs. 1,00,000 per farmer for drip/sprinkler installation.",
+    "benefits_ta": "சிறு/குறு விவசாயிகளுக்கு 100% மானியம் மற்றும் இதர விவசாயிகளுக்கு 75% மானியம் (ரூ. 1,00,000 வரை).",
+    "subsidy_amount_inr": 100000,
+    "required_documents": [
+      "Aadhaar or Photo ID",
+      "Chitta & Adangal",
+      "FMB Sketch",
+      "Soil & Water Test Report",
+      "Small/Marginal Farmer Certificate",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply on tnhorticulture.tn.gov.in / Uzhavan App -> Micro Irrigation Registration.",
+    "application_procedure_ta": "உழவன் செயலி அல்லது தோட்டக்கலைத் துறை இணையதளத்தில் நுண்ணீர்ப் பாசனப் பிரிவில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tnagrisnet.tn.gov.in/home/schemes/",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "G.O. (Ms) No. 64, Agriculture (H1) Dept.",
+    "source_published_date": "2024-03-20",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "drip irrigation",
+      "sprinkler",
+      "water",
+      "horticulture",
+      "சொட்டு நீர் பாசனம்"
+    ]
+  },
+  {
+    "scheme_code": "TN-AGR-004",
+    "name_en": "Kuruvai & Samba Special Paddy Package for Cauvery Delta Districts",
+    "name_ta": "காவிரி டெல்டா மாவட்டங்களுக்கான குறுவை மற்றும் சம்பா நெல் சிறப்புத் தொகுப்புத் திட்டம்",
+    "description_en": "Location-specific seasonal input subsidy supplying certified paddy seeds, bio-fertilizers, micronutrients, and farm mechanization support exclusively to paddy farmers in Cauvery Delta districts.",
+    "description_ta": "காவிரி டெல்டா மாவட்ட நெல் விவசாயிகளுக்கு சான்று பெற்ற விதைகள், நுண்ணூட்டச் சத்துக்கள் மற்றும் இயந்திர நடவு மானியம் வழங்கும் சிறப்புத் திட்டம்.",
+    "department": "Agriculture and Farmers Welfare Department, Govt. of Tamil Nadu",
+    "category": "Agriculture",
+    "level": "State",
+    "target_beneficiaries": "Paddy cultivating farmers in Cauvery Delta districts",
+    "eligibility_rules": {
+      "min_age": 18,
+      "requires_farmer": true,
+      "allowed_districts": [
+        "Thanjavur",
+        "Tiruvarur",
+        "Nagapattinam",
+        "Mayiladuthurai",
+        "Cuddalore",
+        "Ariyalur",
+        "Tiruchirappalli",
+        "Karur",
+        "Pudukkottai"
+      ],
+      "allowed_land_ownership": [
+        "Landowner",
+        "Small/Marginal Farmer",
+        "Tenant Farmer"
+      ],
+      "min_land_acres": 0.25,
+      "allowed_crops": [
+        "Paddy",
+        "Rice",
+        "நெல்"
+      ]
+    },
+    "benefits_en": "Free/subsidized certified paddy seeds, micronutrients, and machine transplanting subsidy worth up to Rs. 8,500 per acre.",
+    "benefits_ta": "ஏக்கருக்கு ரூ. 8,500 மதிப்பிலான நெல் விதைகள், உரங்கள் மற்றும் இயந்திர நடவு மானியம்.",
+    "subsidy_amount_inr": 8500,
+    "required_documents": [
+      "Aadhaar or Photo ID",
+      "Adangal showing Paddy Cultivation",
+      "Bank Passbook",
+      "Smart Ration Card"
+    ],
+    "application_procedure_en": "Enroll at the local Block Agricultural Extension Centre during Kuruvai/Samba season.",
+    "application_procedure_ta": "வட்டார வேளாண் விரிவாக்க மையத்தில் பருவ காலத்தில் பதிவு செய்யவும்.",
+    "official_url": "https://www.tnagrisnet.tn.gov.in/home/schemes/",
+    "source_url": "https://www.tnagrisnet.tn.gov.in/home/schemes/",
+    "go_reference": "G.O. (Ms) No. 134, Agriculture & Farmers Welfare Dept.",
+    "source_published_date": "2024-06-05",
+    "application_status": "Seasonal",
+    "verification_status": "Verified",
+    "tags": [
+      "delta",
+      "paddy",
+      "kuruvai",
+      "samba",
+      "thanjavur",
+      "நெல்",
+      "காவிரி டெல்டா"
+    ]
+  },
+  {
+    "scheme_code": "TN-AGR-005",
+    "name_en": "Sub-Mission on Agricultural Mechanization (SMAM) - Farm Machinery Subsidy",
+    "name_ta": "வேளாண் இயந்திரமயமாக்கல் துணைத் திட்டம் (டிராக்டர் / பவர் டில்லர் மானியம்)",
+    "description_en": "Financial assistance to purchase power tillers, tractors, rotavators, and harvesters with enhanced subsidy rates for SC/ST, women, and small/marginal farmers.",
+    "description_ta": "பவர் டில்லர், டிராக்டர், சுழற்கலப்பை மற்றும் அறுவடை இயந்திரங்கள் வாங்க சிறு/குறு, பெண் மற்றும் ஆதிதிராவிட விவசாயிகளுக்கு கூடுதல் மானியம் வழங்கும் திட்டம்.",
+    "department": "Agricultural Engineering Department, Govt. of Tamil Nadu",
+    "category": "Agriculture",
+    "level": "Joint",
+    "target_beneficiaries": "Farmers seeking agricultural machinery and equipment",
+    "eligibility_rules": {
+      "min_age": 18,
+      "requires_farmer": true,
+      "allowed_land_ownership": [
+        "Landowner",
+        "Small/Marginal Farmer"
+      ],
+      "min_land_acres": 0.5
+    },
+    "benefits_en": "40% to 50% subsidy (up to Rs. 85,000 for Power Tiller; up to Rs. 5,00,000 for Tractors/Harvesters for eligible SC/ST/Small/Women farmers).",
+    "benefits_ta": "பவர் டில்லருக்கு ரூ. 85,000 வரையும், இயந்திரங்களுக்கு 40%-50% மானியமும் வழங்கப்படும்.",
+    "subsidy_amount_inr": 85000,
+    "required_documents": [
+      "Aadhaar or Photo ID",
+      "Chitta & Adangal",
+      "Small/Marginal Farmer Certificate",
+      "Community Certificate (for additional subsidy)",
+      "Bank Passbook",
+      "Quotation from Approved Dealer"
+    ],
+    "application_procedure_en": "Apply on aed.tn.gov.in / Uzhavan App -> Agricultural Engineering Machinery Subsidy.",
+    "application_procedure_ta": "வேளாண் பொறியியல் துறை இணையதளம் அல்லது உழவன் செயலியில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tnagrisnet.tn.gov.in/home/schemes/",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 78, Agriculture (AE2) Dept.",
+    "source_published_date": "2024-05-10",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "tractor",
+      "power tiller",
+      "farm machinery",
+      "mechanization",
+      "வேளாண் இயந்திரம்"
+    ]
+  },
+  {
+    "scheme_code": "CEN-AGR-006",
+    "name_en": "PM-KUSUM Solar Agricultural Pump Set Subsidy Scheme",
+    "name_ta": "பிஎம்-குசும் சூரிய சக்தி விவசாய பம்புசெட் மானியத் திட்டம்",
+    "description_en": "Joint subsidy by MNRE and Tamil Nadu Agricultural Engineering Department offering up to 70% subsidy for standalone off-grid solar-powered irrigation pump sets (5 HP to 10 HP).",
+    "description_ta": "மின் இணைப்பு இல்லாத விவசாய நிலங்களுக்கு 70% வரை மானியத்தில் சூரிய சக்தி பம்புசெட்டுகள் அமைத்துத் தரும் திட்டம்.",
+    "department": "Agricultural Engineering Department & MNRE",
+    "category": "Agriculture",
+    "level": "Joint",
+    "target_beneficiaries": "Farmers requiring off-grid solar irrigation pump sets",
+    "eligibility_rules": {
+      "min_age": 18,
+      "requires_farmer": true,
+      "allowed_land_ownership": [
+        "Landowner",
+        "Small/Marginal Farmer"
+      ],
+      "min_land_acres": 1.0
+    },
+    "benefits_en": "70% subsidy (30% Central + 40% State; 80% for SC/ST farmers) on standalone 5 HP to 10 HP solar agricultural pump sets worth up to Rs. 2,10,000.",
+    "benefits_ta": "சூரிய சக்தி பம்புசெட் அமைக்க பொதுப் பிரிவினருக்கு 70% மற்றும் ஆதிதிராவிட/பழங்குடியின விவசாயிகளுக்கு 80% மானியம்.",
+    "subsidy_amount_inr": 210000,
+    "required_documents": [
+      "Aadhaar or Photo ID",
+      "Chitta, Adangal & FMB Sketch",
+      "Borewell / Open Well Ownership Proof",
+      "Community Certificate (if SC/ST)",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply through the Assistant Executive Engineer (Agricultural Engineering) in the respective district.",
+    "application_procedure_ta": "மாவட்ட வேளாண் பொறியியல் துறை உதவி செயற்பொறியாளர் அலுவலகத்தில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "G.O. (Ms) No. 103, Energy & Agriculture Dept.",
+    "source_published_date": "2024-02-19",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "solar pump",
+      "irrigation",
+      "electricity",
+      "kusum",
+      "சூரிய சக்தி பம்புசெட்"
+    ]
+  },
+  {
+    "scheme_code": "CEN-FRM-007",
+    "name_en": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "name_ta": "பிரதம மந்திரி கிசான் சம்மான் நிதித் திட்டம் (PM-KISAN)",
+    "description_en": "Central income support scheme providing Rs. 6,000 per year in three equal Direct Benefit Transfer installments of Rs. 2,000 to landholding farmer families.",
+    "description_ta": "சொந்த விவசாய நிலம் வைத்துள்ள விவசாயக் குடும்பங்களுக்கு ஆண்டுக்கு ரூ. 6,000 மூன்று தவணைகளாக நேரடி வங்கி பரிமாற்றம் மூலம் வழங்கும் திட்டம்.",
+    "department": "Ministry of Agriculture & Farmers Welfare, Govt. of India",
+    "category": "Farmers Welfare",
+    "level": "Central",
+    "target_beneficiaries": "Landholding farmer families (excluding income-tax payers and institutional landholders)",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_annual_income": 250000,
+      "requires_farmer": true,
+      "allowed_land_ownership": [
+        "Landowner",
+        "Small/Marginal Farmer"
+      ],
+      "min_land_acres": 0.1
+    },
+    "benefits_en": "Rs. 6,000 per annum transferred directly to Aadhaar-seeded bank account in 3 installments of Rs. 2,000 every 4 months.",
+    "benefits_ta": "ஆண்டுக்கு ரூ. 6,000 (நான்கு மாதங்களுக்கு ஒருமுறை ரூ. 2,000 வீதம் 3 தவணைகள்) நேரடியாக வங்கி கணக்கில் வழங்கப்படும்.",
+    "subsidy_amount_inr": 6000,
+    "required_documents": [
+      "Identity Proof / Aadhaar e-KYC",
+      "Patta & Chitta Land Ownership Record",
+      "Bank Passbook with DBT Enabled",
+      "Smart Ration Card"
+    ],
+    "application_procedure_en": "Register at pmkisan.gov.in, Common Service Centre (CSC / e-Sevai), or Block Agriculture Office.",
+    "application_procedure_ta": "pmkisan.gov.in இணையதளம் அல்லது இ-சேவை மையம் / வட்டார வேளாண் அலுவலகத்தில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.myscheme.gov.in/",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "PM-KISAN Operational Guidelines Rev. 2024",
+    "source_published_date": "2024-01-10",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "pm kisan",
+      "farmer cash support",
+      "6000",
+      "dbt",
+      "விவசாயி நிதி உதவி"
+    ]
+  },
+  {
+    "scheme_code": "CEN-FRM-008",
+    "name_en": "Pradhan Mantri Fasal Bima Yojana (PMFBY) - Crop Insurance",
+    "name_ta": "பிரதம மந்திரி பயிர் காப்பீட்டுத் திட்டம் (PMFBY)",
+    "description_en": "Comprehensive crop yield loss insurance covering drought, flood, cyclone, unseasonal rain, and pest attacks at low farmer premium (2% Kharif, 1.5% Rabi, 5% Commercial/Horticultural crops).",
+    "description_ta": "வெள்ளம், வறட்சி, புயல் மற்றும் பூச்சித் தாக்குதலால் ஏற்படும் பயிர் இழப்பிற்கு குறைந்த பிரிமியத்தில் காப்பீடு வழங்கும் திட்டம்.",
+    "department": "Department of Agriculture & Farmers Welfare (State & Central)",
+    "category": "Farmers Welfare",
+    "level": "Joint",
+    "target_beneficiaries": "Landowner and tenant farmers growing notified crops in notified firkas/villages",
+    "eligibility_rules": {
+      "min_age": 18,
+      "requires_farmer": true,
+      "allowed_land_ownership": [
+        "Landowner",
+        "Small/Marginal Farmer",
+        "Tenant Farmer"
+      ],
+      "min_land_acres": 0.1
+    },
+    "benefits_en": "Full sum-insured crop loss compensation up to Rs. 35,000–Rs. 55,000 per acre against nominal 1.5%–2% farmer premium.",
+    "benefits_ta": "குறைந்த பிரிமியம் (1.5% - 2%) செலுத்தி ஏக்கருக்கு ரூ. 35,000 முதல் ரூ. 55,000 வரை பயிர் இழப்பீட்டுத் தொகை பெறலாம்.",
+    "subsidy_amount_inr": 45000,
+    "required_documents": [
+      "Photo ID",
+      "Current Season Adangal / Sowing Certificate from VAO",
+      "Chitta / Tenancy Certificate",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Enroll before seasonal cut-off at pmfby.gov.in, Primary Agricultural Cooperative Credit Society (PACCS), bank branch, or e-Sevai centre.",
+    "application_procedure_ta": "தொடக்க வேளாண்மை கூட்டுறவு கடன் சங்கம், வங்கி அல்லது இ-சேவை மையத்தில் பருவ கால கெடுவுக்குள் பதிவு செய்யவும்.",
+    "official_url": "https://www.tnagrisnet.tn.gov.in/home/schemes/",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "G.O. (Ms) No. 98, Agriculture (AP6) Dept.",
+    "source_published_date": "2024-07-01",
+    "application_status": "Seasonal",
+    "verification_status": "Verified",
+    "tags": [
+      "crop insurance",
+      "cyclone",
+      "drought",
+      "flood",
+      "பயிர் காப்பீடு"
+    ]
+  },
+  {
+    "scheme_code": "TN-FRM-009",
+    "name_en": "Chief Minister's Uzhavar Pathukappu Thittam (Farmers Social Security Scheme)",
+    "name_ta": "முதலமைச்சரின் உழவர் பாதுகாப்புத் திட்டம்",
+    "description_en": "Comprehensive social security welfare umbrella for small/marginal farmers and landless agricultural labourers in Tamil Nadu providing education scholarships for children, marriage assistance, maternity aid, old-age pension, and accident relief.",
+    "description_ta": "சிறு/குறு விவசாயிகள் மற்றும் நிலமற்ற விவசாயத் தொழிலாளர்களுக்கு கல்வி உதவித்தொகை, திருமண உதவி, முதியோர் ஓய்வூதியம் மற்றும் விபத்து நிவாரணம் வழங்கும் சமூகப் பாதுகாப்புத் திட்டம்.",
+    "department": "Revenue and Disaster Management Department, Govt. of Tamil Nadu",
+    "category": "Farmers Welfare",
+    "level": "State",
+    "target_beneficiaries": "Small/marginal farmers (up to 2.5 acres wet or 5 acres dry land) and landless agricultural labourers aged 18-65",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 65,
+      "max_annual_income": 120000,
+      "allowed_residence": [
+        "Rural"
+      ],
+      "requires_farmer": true,
+      "allowed_land_ownership": [
+        "Small/Marginal Farmer",
+        "Tenant Farmer",
+        "Landless"
+      ],
+      "max_land_acres": 5.0
+    },
+    "benefits_en": "Education grant (Rs. 2,250–Rs. 12,500/yr), marriage aid (Rs. 8,000–Rs. 10,000), monthly pension Rs. 1,200 after age 60, and natural death/accident relief up to Rs. 2,00,000.",
+    "benefits_ta": "குழந்தைகளுக்கு கல்வி உதவித்தொகை, திருமண உதவி, ரூ. 1,200 மாதாந்திர ஓய்வூதியம் மற்றும் ரூ. 2,00,000 வரை விபத்து நிவாரணம்.",
+    "subsidy_amount_inr": 25000,
+    "required_documents": [
+      "Photo ID",
+      "Smart Ration Card",
+      "VAO Agricultural Labourer / Small Farmer Certificate",
+      "Bank Passbook",
+      "Uzhavar Pathukappu ID Card"
+    ],
+    "application_procedure_en": "Apply through the Village Administrative Officer (VAO) or Special Tahsildar (Social Security Scheme) in your Taluk.",
+    "application_procedure_ta": "கிராம நிர்வாக அலுவலர் (VAO) அல்லது சமூகப் பாதுகாப்புத் திட்ட தனி வட்டாட்சியரிடம் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 265, Revenue Dept.",
+    "source_published_date": "2023-11-18",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "agricultural labourer",
+      "uzhavar pathukappu",
+      "farmer welfare",
+      "உழவர் பாதுகாப்பு"
+    ]
+  },
+  {
+    "scheme_code": "TN-FRM-010",
+    "name_en": "Tamil Nadu Free Agricultural Electricity Connection Scheme",
+    "name_ta": "விவசாயத்திற்கான இலவச மின் இணைப்புத் திட்டம்",
+    "description_en": "Provides free agricultural three-phase power supply connections through TANGEDCO to registered wells and borewells of farmers in Tamil Nadu.",
+    "description_ta": "தமிழ்நாடு மின் உற்பத்தி மற்றும் பகிர்மானக் கழகம் மூலம் விவசாயக் கிணறுகள் மற்றும் ஆழ்துளைக் கிணறுகளுக்கு இலவச மின் இணைப்பு வழங்கும் திட்டம்.",
+    "department": "Energy Department / TANGEDCO, Govt. of Tamil Nadu",
+    "category": "Farmers Welfare",
+    "level": "State",
+    "target_beneficiaries": "Landowning farmers with open well or borewell for irrigation",
+    "eligibility_rules": {
+      "min_age": 18,
+      "requires_farmer": true,
+      "allowed_land_ownership": [
+        "Landowner",
+        "Small/Marginal Farmer"
+      ],
+      "min_land_acres": 0.5
+    },
+    "benefits_en": "100% free agricultural electricity tariff for pump sets up to approved horsepower rating.",
+    "benefits_ta": "அங்கீகரிக்கப்பட்ட குதிரைத்திறன் கொண்ட விவசாய மோட்டார்களுக்கு 100% இலவச மின்சாரம்.",
+    "subsidy_amount_inr": 30000,
+    "required_documents": [
+      "Photo ID",
+      "Chitta, Patta & FMB Sketch showing Well/Borewell",
+      "VAO Ownership Certificate",
+      "Motor Purchase Invoice"
+    ],
+    "application_procedure_en": "Apply at the Section / Sub-Division Assistant Engineer Office of TANGEDCO or online on tangedco.org.",
+    "application_procedure_ta": "தமிழ்நாடு மின்வாரிய உதவிப் பொறியாளர் அலுவலகம் அல்லது tangedco.org இணையதளத்தில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.stationeryprinting.tn.gov.in/",
+    "go_reference": "G.O. (Ms) No. 41, Energy (C1) Dept.",
+    "source_published_date": "2024-02-05",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "free electricity",
+      "tangedco",
+      "pump set",
+      "விவசாய இலவச மின்சாரம்"
+    ]
+  },
+  {
+    "scheme_code": "CEN-FRM-011",
+    "name_en": "Kisan Credit Card (KCC) Interest Subvention Crop Loan",
+    "name_ta": "கிசான் கிரெடிட் கார்டு (KCC) வட்டி மானியப் பயிர்க் கடன் திட்டம்",
+    "description_en": "Revolving short-term credit facility for crop cultivation, post-harvest expenses, animal husbandry, and fisheries with zero-interest / subsidized interest for prompt repayment.",
+    "description_ta": "விவசாயம், கால்நடை வளர்ப்பு மற்றும் மீன்பிடித் தொழிலுக்கு குறைந்த வட்டி அல்லது வட்டியில்லா பயிர்க் கடன் வழங்கும் திட்டம்.",
+    "department": "Co-operation, Food and Consumer Protection Dept. / Ministry of Agriculture",
+    "category": "Farmers Welfare",
+    "level": "Joint",
+    "target_beneficiaries": "Farmers, tenant cultivators, dairy farmers, and fishers",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 75,
+      "requires_farmer": true,
+      "allowed_land_ownership": [
+        "Landowner",
+        "Small/Marginal Farmer",
+        "Tenant Farmer"
+      ]
+    },
+    "benefits_en": "Short-term crop credit up to Rs. 3,00,000 (0% effective interest in TN PACCS on prompt repayment; 4% in commercial banks).",
+    "benefits_ta": "ரூ. 3,00,000 வரை குறுகிய கால பயிர்க் கடன்; கூட்டுறவு வங்கிகளில் குறித்த காலத்தில் திருப்பிச் செலுத்தினால் 0% வட்டி.",
+    "subsidy_amount_inr": 21000,
+    "required_documents": [
+      "Photo ID",
+      "Chitta & Current Adangal",
+      "Smart Ration Card",
+      "Passport Photo",
+      "PACCS / Bank Account"
+    ],
+    "application_procedure_en": "Apply at your village Primary Agricultural Cooperative Credit Society (PACCS) or nationalized bank branch.",
+    "application_procedure_ta": "தொடக்க வேளாண்மை கூட்டுறவு கடன் சங்கம் அல்லது தேசியமயமாக்கப்பட்ட வங்கியில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.myscheme.gov.in/",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "RBI / NABARD Master Circular on KCC 2024",
+    "source_published_date": "2024-04-01",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "crop loan",
+      "kcc",
+      "zero interest",
+      "paccs",
+      "பயிர்க் கடன்"
+    ]
+  },
+  {
+    "scheme_code": "CEN-RUR-012",
+    "name_en": "Mahatma Gandhi National Rural Employment Guarantee Scheme (MGNREGS - 100 Days Work)",
+    "name_ta": "மகாத்மா காந்தி தேசிய ஊரக வேலை உறுதித் திட்டம் (100 நாள் வேலைத் திட்டம்)",
+    "description_en": "Statutory wage-employment guarantee providing at least 100 days (150 days for differently-abled/tribal households) of guaranteed unskilled manual work per financial year to rural households.",
+    "description_ta": "கிராமப்புற குடும்பங்களுக்கு ஆண்டிற்கு குறைந்தபட்சம் 100 நாட்கள் ஊதியத்துடன் கூடிய வேலைவாய்ப்பை உறுதி செய்யும் திட்டம்.",
+    "department": "Rural Development and Panchayat Raj Department, Govt. of Tamil Nadu",
+    "category": "Rural Development",
+    "level": "Joint",
+    "target_beneficiaries": "Adult members of rural households willing to undertake unskilled manual work",
+    "eligibility_rules": {
+      "min_age": 18,
+      "allowed_residence": [
+        "Rural"
+      ],
+      "max_annual_income": 200000
+    },
+    "benefits_en": "100 days of guaranteed rural wage employment per household at notified daily wage rate (approx. Rs. 319/day, up to Rs. 31,900/year).",
+    "benefits_ta": "ஆண்டுக்கு 100 நாட்கள் உறுதி செய்யப்பட்ட வேலைவாய்ப்பு (நாளொன்றுக்கு சுமார் ரூ. 319 ஊதியம்).",
+    "subsidy_amount_inr": 31900,
+    "required_documents": [
+      "Photo ID",
+      "Smart Ration Card / Residence Proof",
+      "Bank Passbook",
+      "Passport Photo for Job Card"
+    ],
+    "application_procedure_en": "Apply at the Village Panchayat Office for an MGNREGS Job Card and submit work demand slip.",
+    "application_procedure_ta": "கிராம ஊராட்சி மன்ற அலுவலகத்தில் பணி அட்டைக்கு (Job Card) விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "G.O. (Ms) No. 55, Rural Development & Panchayat Raj Dept.",
+    "source_published_date": "2024-04-01",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "100 days work",
+      "mgnrega",
+      "rural wage",
+      "village panchayat",
+      "100 நாள் வேலை"
+    ]
+  },
+  {
+    "scheme_code": "TN-RUR-013",
+    "name_en": "Anaithu Grama Anna Marumalarchi Thittam - II (AGAMT-II) Household Sanitation & Solar Street Infrastructure",
+    "name_ta": "அனைத்து கிராம அண்ணா மறுமலர்ச்சித் திட்டம் - II (ஊரக அடிப்படை வசதிகள்)",
+    "description_en": "Rural village rejuvenation and household soak-pit / individual household latrine (IHHL convergence) assistance for rural BPL/PHH households lacking sanitation.",
+    "description_ta": "கிராம ஊராட்சிகளில் அடிப்படை கட்டமைப்பு மற்றும் தனிநபர் இல்லக் கழிப்பறை / உறிஞ்சு குழி அமைக்க நிதியுதவி வழங்கும் திட்டம்.",
+    "department": "Rural Development and Panchayat Raj Department, Govt. of Tamil Nadu",
+    "category": "Rural Development",
+    "level": "State",
+    "target_beneficiaries": "Rural households with PHH/AAY ration cards needing household sanitation or greywater soak pit",
+    "eligibility_rules": {
+      "min_age": 18,
+      "allowed_residence": [
+        "Rural"
+      ],
+      "allowed_ration_cards": [
+        "PHH",
+        "AAY",
+        "NPHH"
+      ],
+      "max_annual_income": 180000
+    },
+    "benefits_en": "Rs. 12,000 incentive for Individual Household Latrine (SBM-G convergence) and greywater soak-pit construction support.",
+    "benefits_ta": "தனிநபர் இல்லக் கழிப்பறை அமைக்க ரூ. 12,000 ஊக்கத்தொகை மற்றும் கழிவுநீர் உறிஞ்சு குழி வசதி.",
+    "subsidy_amount_inr": 12000,
+    "required_documents": [
+      "Photo ID",
+      "Smart Ration Card",
+      "Bank Passbook",
+      "Village Panchayat Verification"
+    ],
+    "application_procedure_en": "Submit application through Village Panchayat Secretary or Block Development Officer (Village Panchayats).",
+    "application_procedure_ta": "கிராம ஊராட்சி செயலாளர் அல்லது வட்டார வளர்ச்சி அலுவலரிடம் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 72, Rural Development & Panchayat Raj (CGS.1) Dept.",
+    "source_published_date": "2024-03-14",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "rural sanitation",
+      "toilet",
+      "village",
+      "panchayat",
+      "ஊரக வளர்ச்சி"
+    ]
+  },
+  {
+    "scheme_code": "TN-RUR-014",
+    "name_en": "Tamil Nadu State Rural Livelihoods Mission (TNSRLM - Mahalir Thittam SHG Revolving Fund)",
+    "name_ta": "தமிழ்நாடு மாநில ஊரக வாழ்வாதார இயக்கம் (மகளிர் திட்ட சுயஉதவிக் குழு சுழல் நிதி)",
+    "description_en": "Provides Revolving Fund, Community Investment Fund, and interest-subvented bank linkage loans to rural Women Self-Help Groups (SHGs) to start rural micro-enterprises.",
+    "description_ta": "கிராமப்புற மகளிர் சுயஉதவிக் குழுக்களுக்கு சுழல் நிதி, சமுதாய முதலீட்டு நிதி மற்றும் வங்கி கடன் இணைப்பு வழங்கும் திட்டம்.",
+    "department": "Tamil Nadu Corporation for Development of Women (TNCDW)",
+    "category": "Rural Development",
+    "level": "Joint",
+    "target_beneficiaries": "Rural women aged 18–60 willing to join or operating in a Self-Help Group",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 60,
+      "allowed_genders": [
+        "Female",
+        "Transgender"
+      ],
+      "allowed_residence": [
+        "Rural"
+      ],
+      "max_annual_income": 300000
+    },
+    "benefits_en": "Revolving Fund of Rs. 15,000–Rs. 30,000 per SHG, Community Investment Fund up to Rs. 1,50,000, and subsidized bank credit linkage.",
+    "benefits_ta": "சுயஉதவிக் குழுவிற்கு ரூ. 15,000 - ரூ. 30,000 சுழல் நிதி மற்றும் ரூ. 1,50,000 வரை சமுதாய முதலீட்டு நிதி.",
+    "subsidy_amount_inr": 30000,
+    "required_documents": [
+      "Photo ID",
+      "Smart Ration Card",
+      "SHG Resolution & Passbook",
+      "Individual Bank Passbook"
+    ],
+    "application_procedure_en": "Contact the Panchayat Level Federation (PLF) or Block Mission Management Unit (BMMU) of Mahalir Thittam.",
+    "application_procedure_ta": "ஊராட்சி அளவிலான கூட்டமைப்பு அல்லது வட்டார மகளிர் திட்ட அலுவலகத்தை அணுகவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 119, Rural Development (CGS.3) Dept.",
+    "source_published_date": "2024-05-22",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "shg",
+      "mahalir thittam",
+      "self help group",
+      "rural women",
+      "மகளிர் சுயஉதவிக் குழு"
+    ]
+  },
+  {
+    "scheme_code": "TN-RUR-015",
+    "name_en": "Hill Area Development Programme (HADP) Spice & Eco-Horticulture Livelihood Grant",
+    "name_ta": "மலைப்பகுதி மேம்பாட்டுத் திட்டம் (HADP) - மலைத் தோட்டக்கலை மற்றும் வாழ்வாதார மானியம்",
+    "description_en": "Special regional livelihood and soil conservation assistance exclusively for rural families in the Nilgiris and notified hill blocks of Coimbatore, Dindigul, Erode, and Theni.",
+    "description_ta": "நீலகிரி மற்றும் மலைப்பகுதி வட்டாரங்களில் வசிக்கும் குடும்பங்களுக்கு வாசனைப் பயிர்கள் மற்றும் மண்வளப் பாதுகாப்பு மானியம் வழங்கும் திட்டம்.",
+    "department": "Planning, Development and Special Initiatives Department, Govt. of Tamil Nadu",
+    "category": "Rural Development",
+    "level": "State",
+    "target_beneficiaries": "Rural residents and small growers in Nilgiris and hill districts",
+    "eligibility_rules": {
+      "min_age": 18,
+      "allowed_residence": [
+        "Rural"
+      ],
+      "allowed_districts": [
+        "Nilgiris",
+        "Coimbatore",
+        "Dindigul",
+        "Theni",
+        "Erode",
+        "Salem"
+      ],
+      "max_annual_income": 250000
+    },
+    "benefits_en": "75% subsidy up to Rs. 35,000 for terrace soil conservation, pepper/tea/vegetable rejuvenation, and honeybee boxes.",
+    "benefits_ta": "மண் அரிப்புத் தடுப்பு, தேயிலை/மிளகு புனரமைப்பு மற்றும் தேனீ வளர்ப்புப் பெட்டிகளுக்கு ரூ. 35,000 வரை மானியம்.",
+    "subsidy_amount_inr": 35000,
+    "required_documents": [
+      "Photo ID",
+      "Nativity / Residence Certificate",
+      "Smart Ration Card",
+      "Land / Homestead Proof",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply at the HADP Project Cell (Collectorate, Udhagamandalam) or Block Horticulture Office.",
+    "application_procedure_ta": "மலைப்பகுதி மேம்பாட்டுத் திட்ட அலுவலகம் அல்லது வட்டார தோட்டக்கலை அலுவலகத்தில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 48, Planning & Development (TC2) Dept.",
+    "source_published_date": "2024-03-30",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "nilgiris",
+      "hill area",
+      "hadp",
+      "tea",
+      "spices",
+      "நீலகிரி",
+      "மலைப்பகுதி"
+    ]
+  },
+  {
+    "scheme_code": "TN-WOM-016",
+    "name_en": "Kalaignar Magalir Urimai Thogai Thittam (Women's Monthly Rights Grant)",
+    "name_ta": "கலைஞர் மகளிர் உரிமைத் தொகை திட்டம்",
+    "description_en": "Landmark Tamil Nadu women empowerment scheme providing Rs. 1,000 every month (Rs. 12,000/year) directly into the bank accounts of eligible women heads/members of households.",
+    "description_ta": "தகுதியுள்ள குடும்பத் தலைவிகளுக்கு மாதந்தோறும் ரூ. 1,000 (ஆண்டுக்கு ரூ. 12,000) வங்கி கணக்கில் நேரடியாக வழங்கும் மகளிர் உரிமைத் திட்டம்.",
+    "department": "Special Programme Implementation Department, Govt. of Tamil Nadu",
+    "category": "Women Empowerment",
+    "level": "State",
+    "target_beneficiaries": "Women aged 21 and above from households with annual income below Rs. 2.5 lakh and land within prescribed limits",
+    "eligibility_rules": {
+      "min_age": 21,
+      "allowed_genders": [
+        "Female",
+        "Transgender"
+      ],
+      "max_annual_income": 250000,
+      "allowed_ration_cards": [
+        "PHH",
+        "AAY",
+        "NPHH",
+        "NPHH-S"
+      ],
+      "max_land_acres": 10.0
+    },
+    "benefits_en": "Rs. 1,000 per month (Rs. 12,000 per annum) transferred via Direct Benefit Transfer on the 15th of every month.",
+    "benefits_ta": "மாதந்தோறும் ரூ. 1,000 (ஆண்டுக்கு ரூ. 12,000) நேரடியாக வங்கி கணக்கில் வரவு வைக்கப்படும்.",
+    "subsidy_amount_inr": 12000,
+    "required_documents": [
+      "Smart Ration Card",
+      "Identity Proof",
+      "Electricity Consumer Number",
+      "Aadhaar-linked Bank Passbook"
+    ],
+    "application_procedure_en": "Apply at kmut.tn.gov.in through designated e-Sevai centres or special Taluk camps.",
+    "application_procedure_ta": "kmut.tn.gov.in இணையதளம் வாயிலாக இ-சேவை மையம் அல்லது சிறப்பு முகாம்களில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 38, Special Programme Implementation Dept.",
+    "source_published_date": "2023-09-15",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "magalir urimai",
+      "1000 rupees",
+      "women",
+      "housewife",
+      "மகளிர் உரிமைத் தொகை"
+    ]
+  },
+  {
+    "scheme_code": "TN-WOM-017",
+    "name_en": "Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme (Pudhumai Penn)",
+    "name_ta": "மூவலூர் இராமாமிர்தம் அம்மையார் உயர்கல்வி உறுதித் திட்டம் (புதுமைப் பெண் திட்டம்)",
+    "description_en": "Monthly financial grant of Rs. 1,000 to girl students who studied from Class 6 to Class 12 in Government or Government-aided Tamil medium schools and enroll in higher education (Degree, Diploma, ITI, Medical, Engineering).",
+    "description_ta": "அரசு மற்றும் அரசு உதவிபெறும் தமிழ் வழிப் பள்ளிகளில் 6 முதல் 12-ஆம் வகுப்பு வரை படித்து உயர்கல்வியில் சேரும் மாணவிகளுக்கு மாதம் ரூ. 1,000 வழங்கும் திட்டம்.",
+    "department": "Social Welfare and Women Empowerment Department, Govt. of Tamil Nadu",
+    "category": "Women Empowerment",
+    "level": "State",
+    "target_beneficiaries": "Female higher-education students educated in Government / Govt-aided Tamil medium schools from Class 6 to 12",
+    "eligibility_rules": {
+      "min_age": 17,
+      "max_age": 26,
+      "allowed_genders": [
+        "Female"
+      ],
+      "min_education_level": "Higher Secondary (12th)",
+      "requires_govt_school": true
+    },
+    "benefits_en": "Rs. 1,000 per month directly credited to student's bank account throughout the duration of her undergraduate degree/diploma/ITI course.",
+    "benefits_ta": "இளங்கலை பட்டப்படிப்பு / டிப்ளமோ / ஐடிஐ படிப்பு முடியும் வரை மாதந்தோறும் ரூ. 1,000 உதவித்தொகை.",
+    "subsidy_amount_inr": 12000,
+    "required_documents": [
+      "Class 6 to 12 EMIS / School Bonafide Certificate",
+      "College Admission Bonafide",
+      "Photo ID",
+      "Student Bank Passbook"
+    ],
+    "application_procedure_en": "Apply online at penkalvi.tn.gov.in through the college nodal officer using EMIS ID.",
+    "application_procedure_ta": "கல்லூரி ஒருங்கிணைப்பாளர் மூலம் penkalvi.tn.gov.in இணையதளத்தில் EMIS எண்ணுடன் விண்ணப்பிக்கவும்.",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/",
+    "source_url": "https://tnsocialwelfare.tn.gov.in/",
+    "go_reference": "G.O. (Ms) No. 49, Social Welfare & Women Empowerment Dept.",
+    "source_published_date": "2024-07-09",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "pudhumai penn",
+      "college girl",
+      "1000",
+      "higher education",
+      "புதுமைப் பெண்"
+    ]
+  },
+  {
+    "scheme_code": "TN-WOM-018",
+    "name_en": "Chief Minister's Girl Child Protection Scheme (CMGCPS)",
+    "name_ta": "முதலமைச்சரின் பெண் குழந்தை பாதுகாப்புத் திட்டம்",
+    "description_en": "Fixed deposit investment by Tamil Nadu Government in the name of girl children (Rs. 50,000 for single girl child; Rs. 25,000 each for two girl children) maturing at age 18 for low-income families with no male child.",
+    "description_ta": "ஆண் வாரிசு இல்லாமல் ஒன்று அல்லது இரண்டு பெண் குழந்தைகள் மட்டும் உள்ள ஏழைக் குடும்பங்களுக்கு ரூ. 50,000 அல்லது தலா ரூ. 25,000 அரசு வைப்பு நிதி வழங்கும் திட்டம்.",
+    "department": "Social Welfare and Women Empowerment Department, Govt. of Tamil Nadu",
+    "category": "Women Empowerment",
+    "level": "State",
+    "target_beneficiaries": "Families with annual income up to Rs. 72,000 having 1 or 2 girl children and no male child",
+    "eligibility_rules": {
+      "max_annual_income": 72000,
+      "requires_girl_child": true
+    },
+    "benefits_en": "Fixed deposit of Rs. 50,000 (for 1 girl child) or Rs. 25,000 each (for 2 girl children) in TNPFC maturing with accrued interest at age 18, plus annual incentive of Rs. 1,800 from Class 6.",
+    "benefits_ta": "ஒரு பெண் குழந்தைக்கு ரூ. 50,000 (இரண்டு பெண் குழந்தைகளுக்கு தலா ரூ. 25,000) வைப்புத் தொகை; 18 வயதில் வட்டியுடன் வழங்கப்படும்.",
+    "subsidy_amount_inr": 50000,
+    "required_documents": [
+      "Birth Certificate of Girl Child",
+      "Income Certificate (<= Rs. 72,000)",
+      "Nativity Certificate",
+      "Family Planning Sterilization Certificate",
+      "No Male Child Certificate",
+      "Smart Ration Card"
+    ],
+    "application_procedure_en": "Apply through e-Sevai centre or Block Extension Officer (Social Welfare) before the second girl child turns 3 years old.",
+    "application_procedure_ta": "இ-சேவை மையம் அல்லது வட்டார சமூக நல விரிவாக்க அலுவலர் மூலம் குழந்தை பிறந்த 3 ஆண்டுகளுக்குள் விண்ணப்பிக்கவும்.",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/",
+    "source_url": "https://tnsocialwelfare.tn.gov.in/",
+    "go_reference": "G.O. (Ms) No. 105, Social Welfare & Nutritious Meal Programme Dept.",
+    "source_published_date": "2023-08-14",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "girl child",
+      "fixed deposit",
+      "50000",
+      "பெண் குழந்தை பாதுகாப்பு"
+    ]
+  },
+  {
+    "scheme_code": "TN-WOM-019",
+    "name_en": "Dr. Muthulakshmi Reddy Ninaivu Maternity Benefit Scheme",
+    "name_ta": "டாக்டர் முத்துலட்சுமி ரெட்டி நினைவு மகப்பேறு நிதியுதவித் திட்டம்",
+    "description_en": "Financial assistance of Rs. 18,000 including two nutrition kits worth Rs. 4,000 to pregnant and lactating mothers from low-income families to ensure safe institutional delivery and infant nutrition.",
+    "description_ta": "ஏழை கர்ப்பிணித் தாய்மார்களுக்கு பாதுகாப்பான பிரசவம் மற்றும் ஊட்டச்சத்திற்காக ரூ. 14,000 ரொக்கம் மற்றும் ரூ. 4,000 மதிப்பிலான ஊட்டச்சத்து பெட்டகம் என மொத்தம் ரூ. 18,000 வழங்கும் திட்டம்.",
+    "department": "Health and Family Welfare Department, Govt. of Tamil Nadu",
+    "category": "Women Empowerment",
+    "level": "Joint",
+    "target_beneficiaries": "Pregnant and lactating women aged 19 and above from BPL / low-income households (up to 2 deliveries)",
+    "eligibility_rules": {
+      "min_age": 19,
+      "max_age": 48,
+      "allowed_genders": [
+        "Female"
+      ],
+      "max_annual_income": 120000,
+      "requires_pregnant_or_lactating": true
+    },
+    "benefits_en": "Rs. 18,000 total benefit (Rs. 14,000 direct bank transfer in installments + Rs. 4,000 Amma Maternity Nutrition Kits).",
+    "benefits_ta": "ரூ. 14,000 வங்கி பரிமாற்றம் மற்றும் ரூ. 4,000 மதிப்புள்ள 2 ஊட்டச்சத்து பெட்டகங்கள் உட்பட மொத்தம் ரூ. 18,000.",
+    "subsidy_amount_inr": 18000,
+    "required_documents": [
+      "PICME Number (RCH ID)",
+      "Photo ID",
+      "Smart Ration Card",
+      "Mother's Bank Passbook",
+      "Primary Health Centre ANC Registration Card"
+    ],
+    "application_procedure_en": "Register pregnancy with Village Health Nurse (VHN) at Primary Health Centre or picme.tn.gov.in before 12th week of pregnancy.",
+    "application_procedure_ta": "கிராம சுகாதார செவிலியர் (VHN) அல்லது ஆரம்ப சுகாதார நிலையத்தில் PICME எண் பதிவு செய்யவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 213, Health & Family Welfare (EAP II-1) Dept.",
+    "source_published_date": "2024-01-25",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "maternity",
+      "pregnant",
+      "18000",
+      "picme",
+      "கர்ப்பிணி",
+      "மகப்பேறு நிதியுதவி"
+    ]
+  },
+  {
+    "scheme_code": "TN-WOM-020",
+    "name_en": "E.V.R. Maniammaiyar Ninaivu Poor Widow's Daughter Marriage Assistance Scheme",
+    "name_ta": "ஈ.வெ.ரா. மணியம்மையார் நினைவு ஏழை விதவையர் மகள் திருமண நிதியுதவித் திட்டம்",
+    "description_en": "Provides marriage assistance of Rs. 25,000 (or Rs. 50,000 for degree/diploma holders) plus an 8-gram 22-carat gold coin for the marriage of daughters of poor widows.",
+    "description_ta": "ஏழை விதவைத் தாய்மார்களின் மகள்கள் திருமணத்திற்கு ரூ. 25,000 முதல் ரூ. 50,000 வரை நிதியுதவி மற்றும் 8 கிராம் தங்க நாணயம் வழங்கும் திட்டம்.",
+    "department": "Social Welfare and Women Empowerment Department, Govt. of Tamil Nadu",
+    "category": "Women Empowerment",
+    "level": "State",
+    "target_beneficiaries": "Poor widowed women arranging marriage of their daughter (or unmarried daughter of widow)",
+    "eligibility_rules": {
+      "min_age": 18,
+      "allowed_genders": [
+        "Female"
+      ],
+      "allowed_marital_statuses": [
+        "Widowed",
+        "Single"
+      ],
+      "max_annual_income": 72000
+    },
+    "benefits_en": "Rs. 25,000 cash assistance (Rs. 50,000 if bride holds Degree/Diploma) + 8-gram gold coin for Thirumangalyam.",
+    "benefits_ta": "ரூ. 25,000 (பட்டதாரி மணமகளுக்கு ரூ. 50,000) நிதியுதவி மற்றும் திருமாங்கல்யத்திற்கு 8 கிராம் தங்க நாணயம்.",
+    "subsidy_amount_inr": 50000,
+    "required_documents": [
+      "Widow Certificate of Mother",
+      "Income Certificate (<= Rs. 72,000)",
+      "Bride's Age & Educational Certificate",
+      "Wedding Invitation",
+      "Smart Ration Card",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply via e-Sevai portal up to 40 days before the scheduled date of marriage.",
+    "application_procedure_ta": "திருமணத்திற்கு 40 நாட்களுக்கு முன்னதாக இ-சேவை மையம் மூலம் விண்ணப்பிக்கவும்.",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/",
+    "source_url": "https://tnsocialwelfare.tn.gov.in/",
+    "go_reference": "G.O. (Ms) No. 79, Social Welfare Dept.",
+    "source_published_date": "2023-10-12",
+    "application_status": "Open",
+    "verification_status": "Conflicting Information",
+    "conflict_notes": "Source Audit Note: Summary brochure on district sub-page lists older 4-gram gold figure, whereas official Social Welfare portal & G.O. confirm 8-gram gold coin + Rs. 25,000/Rs. 50,000.",
+    "tags": [
+      "widow",
+      "marriage assistance",
+      "gold coin",
+      "விதவை மகள் திருமண உதவி"
+    ]
+  },
+  {
+    "scheme_code": "TN-WOM-021",
+    "name_en": "Sathiyavani Muthu Ammaiyar Ninaivu Free Sewing Machine Scheme",
+    "name_ta": "சத்தியவாணி முத்து அம்மையார் நினைவு இலவச தையல் இயந்திரம் வழங்கும் திட்டம்",
+    "description_en": "Distributes free motorized/pedal sewing machines to widows, deserted wives, destitute women, and differently-abled individuals knowing tailoring to promote self-employment.",
+    "description_ta": "விதவைகள், கணவரால் கைவிடப்பட்டோர், ஆதரவற்ற பெண்கள் மற்றும் மாற்றுத்திறனாளிகள் சுயதொழில் தொடங்க இலவச தையல் இயந்திரம் வழங்கும் திட்டம்.",
+    "department": "Social Welfare and Women Empowerment Department, Govt. of Tamil Nadu",
+    "category": "Women Empowerment",
+    "level": "State",
+    "target_beneficiaries": "Widows, deserted/destitute women, and economically weaker women aged 20–40 with tailoring skill",
+    "eligibility_rules": {
+      "min_age": 20,
+      "max_age": 45,
+      "allowed_genders": [
+        "Female"
+      ],
+      "max_annual_income": 72000
+    },
+    "benefits_en": "Free heavy-duty sewing machine with accessories worth approx. Rs. 7,500 for self-employment.",
+    "benefits_ta": "சுயதொழில் தொடங்க சுமார் ரூ. 7,500 மதிப்புள்ள இலவச தையல் இயந்திரம்.",
+    "subsidy_amount_inr": 7500,
+    "required_documents": [
+      "Income Certificate (<= Rs. 72,000)",
+      "Tailoring Training Certificate (6 months)",
+      "Widow / Destitute Certificate (if applicable)",
+      "Community Certificate",
+      "Smart Ration Card",
+      "Photo ID"
+    ],
+    "application_procedure_en": "Apply online at any e-Sevai centre to the District Social Welfare Officer.",
+    "application_procedure_ta": "இ-சேவை மையம் வழியாக மாவட்ட சமூக நல அலுவலருக்கு விண்ணப்பிக்கவும்.",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/",
+    "source_url": "https://tnsocialwelfare.tn.gov.in/",
+    "go_reference": "G.O. (Ms) No. 63, Social Welfare Dept.",
+    "source_published_date": "2024-01-18",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "sewing machine",
+      "tailoring",
+      "widow",
+      "self employment",
+      "இலவச தையல் இயந்திரம்"
+    ]
+  },
+  {
+    "scheme_code": "TN-EDU-022",
+    "name_en": "Tamil Pudhalvan Higher Education Monthly Assistance Scheme",
+    "name_ta": "தமிழ்ப்புதல்வன் உயர்கல்வி மாத உதவித்தொகைத் திட்டம்",
+    "description_en": "Provides Rs. 1,000 per month to boy students who studied from Class 6 to Class 12 in Government schools (or Tamil-medium Government-aided schools) and pursue higher education.",
+    "description_ta": "அரசுப் பள்ளிகள் மற்றும் அரசு உதவிபெறும் தமிழ் வழிப் பள்ளிகளில் 6 முதல் 12-ஆம் வகுப்பு வரை படித்து உயர்கல்வியில் சேரும் மாணவர்களுக்கு மாதம் ரூ. 1,000 வழங்கும் திட்டம்.",
+    "department": "Social Welfare / Higher Education Department, Govt. of Tamil Nadu",
+    "category": "Education",
+    "level": "State",
+    "target_beneficiaries": "Male higher education students educated in Government / Tamil-medium aided schools (Classes 6–12)",
+    "eligibility_rules": {
+      "min_age": 17,
+      "max_age": 26,
+      "allowed_genders": [
+        "Male"
+      ],
+      "min_education_level": "Higher Secondary (12th)",
+      "requires_govt_school": true
+    },
+    "benefits_en": "Rs. 1,000 per month (Rs. 12,000/year) paid directly to the student's bank account until completion of first undergraduate degree/diploma/ITI.",
+    "benefits_ta": "கல்லூரி / பாலிடெக்னிக் / ஐடிஐ படிப்பு முடியும் வரை மாதந்தோறும் ரூ. 1,000 நேரடியாக வங்கி கணக்கில் வழங்கப்படும்.",
+    "subsidy_amount_inr": 12000,
+    "required_documents": [
+      "EMIS ID / Class 6-12 Govt School Certificate",
+      "College Admission Bonafide",
+      "Photo ID",
+      "Aadhaar-linked Bank Passbook"
+    ],
+    "application_procedure_en": "Apply through UMIS portal via college nodal officer during academic admission.",
+    "application_procedure_ta": "கல்லூரியின் UMIS இணையதளம் வாயிலாக கல்லூரி ஒருங்கிணைப்பாளர் மூலம் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 142, Higher Education (J2) Dept.",
+    "source_published_date": "2024-08-09",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "tamil pudhalvan",
+      "boy student",
+      "college",
+      "1000",
+      "தமிழ்ப்புதல்வன்"
+    ]
+  },
+  {
+    "scheme_code": "TN-EDU-023",
+    "name_en": "Tamil Nadu 7.5% Government School Students Professional Education Full Fee Waiver",
+    "name_ta": "அரசுப் பள்ளி மாணவர்களுக்கான 7.5% சிறப்பு இடஒதுக்கீடு மற்றும் முழு கல்விக்கட்டண சலுகை",
+    "description_en": "Covers 100% tuition fee, hostel fee, and counselling fee for Tamil Nadu Government school students (Classes 6–12) admitted to Engineering, Medical, Agriculture, Fisheries, Veterinary, and Law courses under the 7.5% horizontal quota.",
+    "description_ta": "அரசுப் பள்ளிகளில் 6 முதல் 12-ஆம் வகுப்பு வரை படித்து 7.5% இடஒதுக்கீட்டின் கீழ் மருத்துவம், பொறியியல், வேளாண்மை, சட்டம் உள்ளிட்ட தொழில்முறைப் படிப்புகளில் சேரும் மாணவர்களுக்கு கல்வி மற்றும் விடுதிக் கட்டணம் முழுவதும் அரசே ஏற்கும் திட்டம்.",
+    "department": "Higher Education & Health Department, Govt. of Tamil Nadu",
+    "category": "Education",
+    "level": "State",
+    "target_beneficiaries": "Students who studied Classes 6–12 in Tamil Nadu Government schools pursuing professional degrees",
+    "eligibility_rules": {
+      "min_age": 17,
+      "max_age": 25,
+      "min_education_level": "Higher Secondary (12th)",
+      "requires_govt_school": true
+    },
+    "benefits_en": "100% waiver/reimbursement of tuition, hostel, mess, and textbook fees (worth Rs. 50,000 to Rs. 4,00,000/year depending on course).",
+    "benefits_ta": "கல்விக் கட்டணம், விடுதிக் கட்டணம் மற்றும் உணவுக் கட்டணம் 100% அரசே ஏற்கும்.",
+    "subsidy_amount_inr": 125000,
+    "required_documents": [
+      "Class 6-12 Government School Study Certificate (CEO countersigned / EMIS)",
+      "TNEA / NEET / TNAU Allotment Order",
+      "Nativity Certificate",
+      "Community Certificate"
+    ],
+    "application_procedure_en": "Opt for 7.5% Government School Quota during state professional admission counselling (TNEA / TN Medical Selection / TNAU).",
+    "application_procedure_ta": "பொறியியல் / மருத்துவம் / வேளாண்மை கலந்தாய்வு விண்ணப்பத்தில் 7.5% அரசுப் பள்ளி ஒதுக்கீட்டைத் தேர்வு செய்யவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.stationeryprinting.tn.gov.in/",
+    "go_reference": "Tamil Nadu Act 34 of 2020 & G.O. (Ms) No. 167, Higher Education Dept.",
+    "source_published_date": "2023-07-20",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "7.5 reservation",
+      "engineering",
+      "medical",
+      "free tuition",
+      "hostel fee",
+      "அரசுப் பள்ளி 7.5%"
+    ]
+  },
+  {
+    "scheme_code": "TN-EDU-024",
+    "name_en": "First Generation Graduate Tuition Fee Concession Scheme",
+    "name_ta": "முதல் தலைமுறை பட்டதாரி கல்விக் கட்டணச் சலுகைத் திட்டம்",
+    "description_en": "Waives tuition fees up to Rs. 25,000–Rs. 27,500 per year for students entering professional degree courses (B.E./B.Tech, MBBS, B.Sc Agri, Law) through government counselling where no family member has previously graduated.",
+    "description_ta": "குடும்பத்தில் இதுவரை யாரும் பட்டதாரியாக இல்லாத நிலையில், அரசு கலந்தாய்வு மூலம் தொழில்முறை பட்டப்படிப்பில் சேரும் முதல் தலைமுறை மாணவர்களுக்கு கல்விக் கட்டணச் சலுகை.",
+    "department": "Higher Education Department, Govt. of Tamil Nadu",
+    "category": "Education",
+    "level": "State",
+    "target_beneficiaries": "First-generation college entrants in Tamil Nadu families admitted via single-window counselling",
+    "eligibility_rules": {
+      "min_age": 17,
+      "max_age": 25,
+      "min_education_level": "Higher Secondary (12th)",
+      "requires_first_gen_graduate": true
+    },
+    "benefits_en": "Annual tuition fee waiver of Rs. 25,000 (Rs. 27,500 for NBA-accredited branches) for all years of study.",
+    "benefits_ta": "ஆண்டுக்கு ரூ. 25,000 முதல் ரூ. 27,500 வரை கல்விக் கட்டண விலக்கு.",
+    "subsidy_amount_inr": 25000,
+    "required_documents": [
+      "First Generation Graduate Certificate (from Tahsildar via e-Sevai)",
+      "Counselling Allotment Order",
+      "Nativity Certificate",
+      "Smart Ration Card",
+      "Transfer Certificate"
+    ],
+    "application_procedure_en": "Obtain First Graduate Certificate on tnesevai.tn.gov.in and submit during TNEA / professional admission counselling.",
+    "application_procedure_ta": "இ-சேவை மையம் மூலம் முதல் பட்டதாரி சான்றிதழ் பெற்று கலந்தாய்வின் போது சமர்ப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 85, Higher Education (J2) Dept.",
+    "source_published_date": "2023-06-15",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "first graduate",
+      "engineering fee waiver",
+      "college",
+      "முதல் தலைமுறை பட்டதாரி"
+    ]
+  },
+  {
+    "scheme_code": "TN-EDU-025",
+    "name_en": "Chief Minister's Breakfast Scheme & Free Bicycle / Textbook Support for School Students",
+    "name_ta": "முதலமைச்சரின் காலை உணவுத் திட்டம் மற்றும் பள்ளி மாணவர் நலத் திட்டங்கள்",
+    "description_en": "Provides nutritious hot morning breakfast on all school working days for Classes 1–5 in Government and rural Government-aided primary schools, alongside free textbooks, uniforms, bus pass, and Class 11 bicycles.",
+    "description_ta": "அரசு மற்றும் ஊரக அரசு உதவிபெறும் தொடக்கப் பள்ளிகளில் 1 முதல் 5-ஆம் வகுப்பு வரை பயிலும் மாணவர்களுக்கு சத்தான காலை உணவு மற்றும் பள்ளி நல உதவிகள் வழங்கும் திட்டம்.",
+    "department": "School Education & Social Welfare Department, Govt. of Tamil Nadu",
+    "category": "Education",
+    "level": "State",
+    "target_beneficiaries": "School children studying in Government and eligible Government-aided schools in Tamil Nadu",
+    "eligibility_rules": {
+      "min_age": 5,
+      "max_age": 18,
+      "allowed_occupations": [
+        "Student"
+      ]
+    },
+    "benefits_en": "Free hot nutritious breakfast daily, midday meal, 4 sets of uniforms, textbooks, footwear, bus pass, and free bicycle in Class 11 (approx. Rs. 8,000/yr value).",
+    "benefits_ta": "தினசரி சத்தான காலை உணவு, மதிய உணவு, பாடப்புத்தகங்கள், சீருடை, இலவச பேருந்து பயண அட்டை மற்றும் 11-ஆம் வகுப்பில் மிதிவண்டி.",
+    "subsidy_amount_inr": 8000,
+    "required_documents": [
+      "School Admission / EMIS Enrollment",
+      "Birth Certificate",
+      "Smart Ration Card"
+    ],
+    "application_procedure_en": "Automatically provided upon enrollment in Government / eligible Government-aided school via EMIS.",
+    "application_procedure_ta": "அரசுப் பள்ளியில் சேர்ந்தவுடன் EMIS பதிவு மூலம் தானாகவே வழங்கப்படும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 116, Social Welfare & Women Empowerment Dept.",
+    "source_published_date": "2024-07-15",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "school",
+      "breakfast scheme",
+      "children",
+      "bicycle",
+      "காலை உணவுத் திட்டம்"
+    ]
+  },
+  {
+    "scheme_code": "CEN-SCH-026",
+    "name_en": "Post-Matric Scholarship for SC & ST Students (Tamil Nadu & Central)",
+    "name_ta": "ஆதிதிராவிடர் மற்றும் பழங்குடியின மாணவர்களுக்கான போஸ்ட் மெட்ரிக் கல்வி உதவித்தொகை",
+    "description_en": "Full compulsory non-refundable fee reimbursement plus annual academic maintenance allowance for SC, SCA, and ST students studying Classes 11, 12, ITI, Diploma, UG, PG, and PhD courses whose family income is up to Rs. 2.50 lakh.",
+    "description_ta": "ஆண்டு வருமானம் ரூ. 2.50 லட்சத்திற்குள் உள்ள ஆதிதிராவிடர் மற்றும் பழங்குடியின மாணவர்களுக்கு (11-ஆம் வகுப்பு முதல் ஆராய்ச்சிப் படிப்பு வரை) கல்விக் கட்டணம் மற்றும் பராமரிப்பு உதவித்தொகை வழங்கும் திட்டம்.",
+    "department": "Adi Dravidar and Tribal Welfare Department (TNADW) & Ministry of Social Justice",
+    "category": "Scholarships",
+    "level": "Joint",
+    "target_beneficiaries": "SC, SCA, and ST students from Class 11 to PhD with annual family income <= Rs. 2,50,000",
+    "eligibility_rules": {
+      "min_age": 15,
+      "max_age": 35,
+      "max_annual_income": 250000,
+      "allowed_categories": [
+        "SC",
+        "SCA",
+        "ST"
+      ],
+      "min_education_level": "Secondary (10th)"
+    },
+    "benefits_en": "100% compulsory tuition fee waiver + academic maintenance allowance from Rs. 3,500 to Rs. 13,500/year directly via DBT.",
+    "benefits_ta": "100% கல்விக் கட்டண விலக்கு மற்றும் ஆண்டுக்கு ரூ. 3,500 முதல் ரூ. 13,500 வரை பராமரிப்பு உதவித்தொகை.",
+    "subsidy_amount_inr": 35000,
+    "required_documents": [
+      "Community Certificate (SC/SCA/ST)",
+      "Income Certificate (<= Rs. 2,50,000)",
+      "Previous Exam Marksheet",
+      "Institution Bonafide",
+      "UMIS / NSP ID",
+      "Aadhaar-seeded Bank Account"
+    ],
+    "application_procedure_en": "Apply through Tamil Nadu State Scholarship Portal (tnssp.tn.gov.in) using UMIS/EMIS ID via your educational institution.",
+    "application_procedure_ta": "கல்வி நிறுவனம் வழியாக tnssp.tn.gov.in இணையதளத்தில் UMIS/EMIS எண் கொண்டு விண்ணப்பிக்கவும்.",
+    "official_url": "https://tnadw.tn.gov.in/",
+    "source_url": "https://tnadw.tn.gov.in/",
+    "go_reference": "G.O. (Ms) No. 92, Adi Dravidar & Tribal Welfare Dept.",
+    "source_published_date": "2024-06-28",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "sc scholarship",
+      "st scholarship",
+      "post matric",
+      "college fee",
+      "கல்வி உதவித்தொகை"
+    ]
+  },
+  {
+    "scheme_code": "TN-SCH-027",
+    "name_en": "Post-Matric Scholarship for BC, MBC, and DNC Students",
+    "name_ta": "பிற்படுத்தப்பட்டோர், மிகவும் பிற்படுத்தப்பட்டோர் மற்றும் சீர்மரபினர் போஸ்ட் மெட்ரிக் கல்வி உதவித்தொகை",
+    "description_en": "Tuition, special fee, examination fee, and hostel/day-scholar maintenance scholarship for BC, BCM, MBC, and DNC students pursuing Diploma, Undergraduate, and Postgraduate courses in Government and Government-aided colleges.",
+    "description_ta": "அரசு மற்றும் அரசு உதவிபெறும் கல்லூரிகளில் பயிலும் BC, BCM, MBC மற்றும் DNC மாணவர்களுக்கு தேர்வுக் கட்டணம் மற்றும் விடுதி/பகல்நேர கல்வி உதவித்தொகை.",
+    "department": "Backward Classes, Most Backward Classes and Minorities Welfare Dept., Govt. of Tamil Nadu",
+    "category": "Scholarships",
+    "level": "State",
+    "target_beneficiaries": "BC, BCM, MBC, and DNC students with annual family income <= Rs. 2,50,000",
+    "eligibility_rules": {
+      "min_age": 16,
+      "max_age": 30,
+      "max_annual_income": 250000,
+      "allowed_categories": [
+        "BC",
+        "BCM",
+        "MBC",
+        "DNC"
+      ],
+      "min_education_level": "Secondary (10th)"
+    },
+    "benefits_en": "Reimbursement of tuition/exam fees plus maintenance allowance up to Rs. 7,500–Rs. 14,000 per annum.",
+    "benefits_ta": "தேர்வு மற்றும் சிறப்புக் கட்டணத் திரும்பப் பெறுதல் மற்றும் ஆண்டுக்கு ரூ. 14,000 வரை பராமரிப்பு உதவித்தொகை.",
+    "subsidy_amount_inr": 14000,
+    "required_documents": [
+      "Community Certificate (BC/BCM/MBC/DNC)",
+      "Income Certificate (<= Rs. 2,50,000)",
+      "Marksheet",
+      "College Bonafide",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply via Tamil Nadu State Scholarship Portal (tnssp.tn.gov.in) through college scholarship nodal officer.",
+    "application_procedure_ta": "கல்லூரி உதவித்தொகை ஒருங்கிணைப்பாளர் மூலம் tnssp.tn.gov.in தளத்தில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 73, BC, MBC & Minorities Welfare Dept.",
+    "source_published_date": "2024-07-04",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "bc scholarship",
+      "mbc scholarship",
+      "dnc",
+      "college",
+      "பிற்படுத்தப்பட்டோர் கல்வி உதவித்தொகை"
+    ]
+  },
+  {
+    "scheme_code": "CEN-SCH-028",
+    "name_en": "National Means-cum-Merit Scholarship (NMMS) for Government School Students",
+    "name_ta": "தேசிய வருவாய் வழி மற்றும் திறன் படிப்புதவித் தொகைத் திட்டம் (NMMS)",
+    "description_en": "Awards Rs. 12,000 per annum from Class 9 to Class 12 to meritorious Class 8 students from Government and Government-aided schools whose parental annual income does not exceed Rs. 3,50,000.",
+    "description_ta": "அரசு மற்றும் அரசு உதவிபெறும் பள்ளிகளில் 8-ஆம் வகுப்பு பயிலும் திறமையான மாணவர்களுக்கு 9 முதல் 12-ஆம் வகுப்பு வரை ஆண்டுக்கு ரூ. 12,000 வழங்கும் உதவித்தொகை.",
+    "department": "Directorate of Government Examinations, TN / Ministry of Education",
+    "category": "Scholarships",
+    "level": "Central",
+    "target_beneficiaries": "Government/aided school students in Class 8–12 with parental income <= Rs. 3,50,000",
+    "eligibility_rules": {
+      "min_age": 12,
+      "max_age": 18,
+      "max_annual_income": 350000,
+      "allowed_occupations": [
+        "Student"
+      ],
+      "requires_govt_school": true
+    },
+    "benefits_en": "Rs. 12,000 per year (Rs. 1,000/month) for 4 years from Class 9 to Class 12 (Rs. 48,000 total).",
+    "benefits_ta": "9 முதல் 12-ஆம் வகுப்பு வரை ஆண்டுக்கு ரூ. 12,000 வீதம் மொத்தம் ரூ. 48,000 உதவித்தொகை.",
+    "subsidy_amount_inr": 12000,
+    "required_documents": [
+      "School Headmaster Bonafide",
+      "Income Certificate (<= Rs. 3,50,000)",
+      "Class 7 Marksheet",
+      "Community Certificate (for qualifying cutoff)",
+      "Student Bank Passbook"
+    ],
+    "application_procedure_en": "Register for NMMS exam through School Headmaster on dge.tn.gov.in and renew on scholarships.gov.in.",
+    "application_procedure_ta": "பள்ளித் தலைமையாசிரியர் மூலம் dge.tn.gov.in தளத்தில் தேர்வுக்கு விண்ணப்பித்து NSP தளத்தில் புதுப்பிக்கவும்.",
+    "official_url": "https://www.myscheme.gov.in/",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "MoE NMMS Revised Guidelines 2024",
+    "source_published_date": "2024-08-01",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "nmms",
+      "school scholarship",
+      "12000",
+      "merit scholarship"
+    ]
+  },
+  {
+    "scheme_code": "CEN-SCH-029",
+    "name_en": "AICTE Pragati Scholarship for Girl Students in Technical Education",
+    "name_ta": "தொழில்நுட்பக் கல்வி பயிலும் மாணவிகளுக்கான பிரகதி கல்வி உதவித்தொகை (AICTE Pragati)",
+    "description_en": "Provides Rs. 50,000 per annum to girl students admitted to first year or lateral entry of AICTE-approved Engineering Degree or Polytechnic Diploma courses.",
+    "description_ta": "பொறியியல் பட்டப்படிப்பு அல்லது பாலிடெக்னிக் டிப்ளமோ பயிலும் மாணவிகளுக்கு ஆண்டுக்கு ரூ. 50,000 வழங்கும் ஏஐசிடிஇ பிரகதி கல்வி உதவித்தொகை.",
+    "department": "All India Council for Technical Education (AICTE), Govt. of India",
+    "category": "Scholarships",
+    "level": "Central",
+    "target_beneficiaries": "Female technical degree/diploma students from families earning <= Rs. 8,00,000/year (up to 2 girls per family)",
+    "eligibility_rules": {
+      "min_age": 16,
+      "max_age": 26,
+      "allowed_genders": [
+        "Female"
+      ],
+      "max_annual_income": 800000,
+      "min_education_level": "Secondary (10th)"
+    },
+    "benefits_en": "Rs. 50,000 per annum for every year of study towards college fee, computer, books, and stationery.",
+    "benefits_ta": "படிக்கும் ஒவ்வொரு ஆண்டும் ரூ. 50,000 கல்வி மற்றும் கணினி/புத்தக செலவுகளுக்காக வழங்கப்படும்.",
+    "subsidy_amount_inr": 50000,
+    "required_documents": [
+      "Class 10 / Class 12 Marksheet",
+      "AICTE Institution Admission Letter",
+      "Family Income Certificate (<= Rs. 8,00,000)",
+      "Tuition Fee Receipt",
+      "Student Bank Passbook"
+    ],
+    "application_procedure_en": "Apply online at the National Scholarship Portal (scholarships.gov.in) under AICTE schemes.",
+    "application_procedure_ta": "தேசிய கல்வி உதவித்தொகை இணையதளத்தில் (scholarships.gov.in) ஆன்லைனில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.myscheme.gov.in/",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "AICTE Pragati Notification 2024-25",
+    "source_published_date": "2024-09-01",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "pragati",
+      "engineering girl scholarship",
+      "50000",
+      "diploma",
+      "பொறியியல் மாணவி உதவித்தொகை"
+    ]
+  },
+  {
+    "scheme_code": "TN-SCH-030",
+    "name_en": "Chief Minister's Research Fellowship & Periyar E.V.R. Nagammai Free PG Education for Girls",
+    "name_ta": "பெரியார் ஈ.வெ.ரா. நாகம்மை இலவச முதுகலை கல்வித் திட்டம்",
+    "description_en": "Full tuition fee exemption for all women students (irrespective of caste) pursuing Postgraduate courses in Government and Government-aided Arts & Science Colleges in Tamil Nadu with low parental income.",
+    "description_ta": "அரசு மற்றும் அரசு உதவிபெறும் கலை அறிவியல் கல்லூரிகளில் முதுகலை (PG) பயிலும் மாணவிகளுக்கு கல்விக் கட்டண விலக்கு அளிக்கும் திட்டம்.",
+    "department": "Directorate of Collegiate Education, Higher Education Dept., Govt. of Tamil Nadu",
+    "category": "Scholarships",
+    "level": "State",
+    "target_beneficiaries": "Female undergraduate graduates enrolling in Postgraduate Arts & Science courses",
+    "eligibility_rules": {
+      "min_age": 20,
+      "max_age": 32,
+      "allowed_genders": [
+        "Female"
+      ],
+      "max_annual_income": 250000,
+      "min_education_level": "Graduate"
+    },
+    "benefits_en": "100% tuition fee waiver plus dissertation/book assistance up to Rs. 15,000 per annum.",
+    "benefits_ta": "முதுகலை கல்விக் கட்டணம் முழு விலக்கு மற்றும் புத்தக உதவித்தொகை.",
+    "subsidy_amount_inr": 15000,
+    "required_documents": [
+      "UG Degree / Provisional Certificate",
+      "Income Certificate",
+      "PG Admission Bonafide",
+      "Smart Ration Card"
+    ],
+    "application_procedure_en": "Apply through the Principal of the Government / Aided Arts & Science College at the time of PG admission.",
+    "application_procedure_ta": "முதுகலை சேர்க்கையின் போது கல்லூரி முதல்வர் அலுவலகம் மூலம் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 129, Higher Education (F2) Dept.",
+    "source_published_date": "2024-06-18",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "postgraduate",
+      "pg scholarship",
+      "women higher education",
+      "முதுகலை கல்வி"
+    ]
+  },
+  {
+    "scheme_code": "TN-SCST-031",
+    "name_en": "TAHDCO Chief Minister's Adi Dravidar and Tribal Socio-Economic Development Scheme (CM-ARISE)",
+    "name_ta": "முதலமைச்சரின் ஆதிதிராவிடர் மற்றும் பழங்குடியினர் சமூக பொருளாதார மேம்பாட்டு தொழில் முனைவோர் திட்டம் (CM-ARISE / TAHDCO)",
+    "description_en": "Flagship TAHDCO entrepreneurship subsidy offering 35% capital subsidy up to Rs. 3.50 lakh along with bank loan linkage for SC, SCA, and ST youth to launch manufacturing, retail, service, or transport businesses.",
+    "description_ta": "ஆதிதிராவிடர் மற்றும் பழங்குடியின இளைஞர்கள் சொந்தத் தொழில் தொடங்க 35% மானியத்துடன் (ரூ. 3.50 லட்சம் வரை மானியம்) வங்கி கடன் வழங்கும் தாட்கோ திட்டம்.",
+    "department": "Tamil Nadu Adi Dravidar Housing and Development Corporation (TAHDCO)",
+    "category": "SC/ST Welfare",
+    "level": "State",
+    "target_beneficiaries": "SC, SCA, and ST individuals aged 18–55 starting self-employment / small enterprises",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 55,
+      "max_annual_income": 300000,
+      "allowed_categories": [
+        "SC",
+        "SCA",
+        "ST"
+      ]
+    },
+    "benefits_en": "35% front-ended capital subsidy up to Rs. 3,50,000 on project cost up to Rs. 10,00,000 with 6% interest subvention.",
+    "benefits_ta": "ரூ. 10 லட்சம் வரையிலான திட்ட மதிப்பீட்டில் 35% மானியம் (அதிகபட்சம் ரூ. 3,50,000 மானியம்).",
+    "subsidy_amount_inr": 350000,
+    "required_documents": [
+      "Community Certificate (SC/SCA/ST)",
+      "Income Certificate (<= Rs. 3,00,000)",
+      "Project Report & Quotation",
+      "Educational / Skill Certificate",
+      "Photo ID",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply online at application.tahdco.com / tahdco.com and attend District Task Force Committee interview.",
+    "application_procedure_ta": "tahdco.com இணையதளத்தில் ஆன்லைனில் விண்ணப்பித்து மாவட்ட தேர்வுக்குழு நேர்காணலில் பங்கேற்கவும்.",
+    "official_url": "https://tahdco.com/",
+    "source_url": "https://tahdco.com/",
+    "go_reference": "G.O. (Ms) No. 114, Adi Dravidar & Tribal Welfare (TAHDCO) Dept.",
+    "source_published_date": "2024-05-14",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "tahdco",
+      "cm arise",
+      "sc business loan",
+      "st subsidy",
+      "தாட்கோ தொழில் கடன்"
+    ]
+  },
+  {
+    "scheme_code": "TN-SCST-032",
+    "name_en": "TAHDCO Nannaitham Agricultural Land Purchase Scheme for Landless SC/ST Women",
+    "name_ta": "தாட்கோ நன்னிலம் மகளிர் நில உடைமைத் திட்டம் (ஆதிதிராவிடர் / பழங்குடியினர் நிலம் வாங்கும் திட்டம்)",
+    "description_en": "Enables landless SC and ST women agricultural labourers to purchase up to 5 acres of dry land or 2.5 acres of wet land with 50% TAHDCO subsidy (up to Rs. 5,00,000) and 100% stamp duty & registration fee exemption.",
+    "description_ta": "நிலமற்ற ஆதிதிராவிடர் மற்றும் பழங்குடியின பெண் விவசாயத் தொழிலாளர்கள் விவசாய நிலம் வாங்க 50% மானியம் (ரூ. 5 லட்சம் வரை) மற்றும் பத்திரப்பதிவு கட்டண விலக்கு வழங்கும் திட்டம்.",
+    "department": "Tamil Nadu Adi Dravidar Housing and Development Corporation (TAHDCO)",
+    "category": "SC/ST Welfare",
+    "level": "State",
+    "target_beneficiaries": "Landless SC/SCA/ST rural women engaged in agriculture aged 18–55",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 55,
+      "allowed_genders": [
+        "Female"
+      ],
+      "max_annual_income": 300000,
+      "allowed_categories": [
+        "SC",
+        "SCA",
+        "ST"
+      ],
+      "allowed_residence": [
+        "Rural"
+      ],
+      "allowed_land_ownership": [
+        "Landless",
+        "Tenant Farmer"
+      ]
+    },
+    "benefits_en": "50% capital subsidy up to Rs. 5,00,000 + Indian Overseas Bank low-interest loan + 100% Stamp Duty & Registration Fee waiver.",
+    "benefits_ta": "நில மதிப்பில் 50% மானியம் (அதிகபட்சம் ரூ. 5,00,000) மற்றும் 100% முத்திரைத்தாள் கட்டண விலக்கு.",
+    "subsidy_amount_inr": 500000,
+    "required_documents": [
+      "Community Certificate (SC/SCA/ST)",
+      "Income Certificate",
+      "Landless Certificate from Tahsildar",
+      "Proposed Seller's Patta, Chitta & EC (Non-SC/ST Seller)",
+      "Smart Ration Card"
+    ],
+    "application_procedure_en": "Submit online application at tahdco.com with land seller's consent agreement.",
+    "application_procedure_ta": "நில விற்பனையாளரின் ஒப்புதல் ஆவணத்துடன் tahdco.com இணையதளத்தில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://tahdco.com/",
+    "source_url": "https://tahdco.com/",
+    "go_reference": "G.O. (Ms) No. 88, Adi Dravidar & Tribal Welfare Dept.",
+    "source_published_date": "2024-03-08",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "nannilam",
+      "land purchase",
+      "landless women",
+      "tahdco",
+      "நன்னிலம்",
+      "நிலம் வாங்க மானியம்"
+    ]
+  },
+  {
+    "scheme_code": "TN-SCST-033",
+    "name_en": "TAHDCO Fast Track Solar / Tatkal Agricultural Power Subsidy for SC/ST Farmers",
+    "name_ta": "தாட்கோ ஆதிதிராவிடர் மற்றும் பழங்குடியின விவசாயிகளுக்கான துரித மின் இணைப்பு மானியத் திட்டம்",
+    "description_en": "TAHDCO pays 90% of the TANGEDCO Tatkal deposit amount (up to Rs. 2.25 lakh–Rs. 3.60 lakh) on behalf of small/marginal SC and ST farmers so they get immediate agricultural power connections.",
+    "description_ta": "ஆதிதிராவிடர் மற்றும் பழங்குடியின விவசாயிகள் உடனடி விவசாய மின் இணைப்பு பெற தட்கல் கட்டணத்தில் 90% தொகையை தாட்கோ மானியமாக வழங்கும் திட்டம்.",
+    "department": "TAHDCO & Adi Dravidar and Tribal Welfare Department",
+    "category": "SC/ST Welfare",
+    "level": "State",
+    "target_beneficiaries": "SC, SCA, and ST farmers owning agricultural land with open well or borewell",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 65,
+      "allowed_categories": [
+        "SC",
+        "SCA",
+        "ST"
+      ],
+      "requires_farmer": true,
+      "allowed_land_ownership": [
+        "Landowner",
+        "Small/Marginal Farmer"
+      ],
+      "min_land_acres": 0.5
+    },
+    "benefits_en": "90% subsidy on TANGEDCO Tatkal agricultural connection fee (Rs. 2,25,000 for 5 HP up to Rs. 3,60,000 for 10 HP).",
+    "benefits_ta": "தட்கல் மின் இணைப்பு கட்டணத்தில் 90% மானியம் (ரூ. 2,25,000 முதல் ரூ. 3,60,000 வரை).",
+    "subsidy_amount_inr": 225000,
+    "required_documents": [
+      "Community Certificate (SC/SCA/ST)",
+      "Chitta, Patta & FMB Sketch",
+      "TANGEDCO Registration Acknowledgement",
+      "VAO Well Certificate",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply online at tahdco.com with TANGEDCO registration receipt.",
+    "application_procedure_ta": "மின்வாரியப் பதிவு இரசீதுடன் tahdco.com இணையதளத்தில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://tahdco.com/",
+    "source_url": "https://tnadw.tn.gov.in/",
+    "go_reference": "G.O. (Ms) No. 67, AD&TW Dept.",
+    "source_published_date": "2024-02-11",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "tatkal eb",
+      "sc farmer",
+      "st farmer",
+      "tahdco power",
+      "துரித மின் இணைப்பு"
+    ]
+  },
+  {
+    "scheme_code": "TN-SCST-034",
+    "name_en": "Adi Dravidar & Tribal Welfare Free Hostel & UPSC/TNPSC Coaching Stipend",
+    "name_ta": "ஆதிதிராவிடர் நல இலவச மாணவர் விடுதி மற்றும் போட்டித் தேர்வு பயிற்சி உதவித்தொகை",
+    "description_en": "Free boarding, lodging, study materials, and competitive examination coaching (UPSC/TNPSC) with monthly stipend through TNADW and TAHDCO for SC/ST graduates.",
+    "description_ta": "ஆதிதிராவிடர் மற்றும் பழங்குடியின பட்டதாரிகளுக்கு இலவச விடுதி வசதியுடன் TNPSC / UPSC போட்டித் தேர்வு பயிற்சி மற்றும் ஊக்கத்தொகை.",
+    "department": "Adi Dravidar and Tribal Welfare Department (TNADW)",
+    "category": "SC/ST Welfare",
+    "level": "State",
+    "target_beneficiaries": "SC, SCA, and ST college students and graduates preparing for civil service exams",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 35,
+      "max_annual_income": 300000,
+      "allowed_categories": [
+        "SC",
+        "SCA",
+        "ST"
+      ],
+      "min_education_level": "Graduate"
+    },
+    "benefits_en": "Free residential coaching, books, and Rs. 7,500–Rs. 12,000 stipend support for Prelims-cleared candidates.",
+    "benefits_ta": "இலவச தங்கும் விடுதி, பயிற்சி மற்றும் முதன்மைத் தேர்வுக்கு ரூ. 12,000 வரை ஊக்கத்தொகை.",
+    "subsidy_amount_inr": 12000,
+    "required_documents": [
+      "Community Certificate (SC/SCA/ST)",
+      "Degree Certificate",
+      "Income Certificate",
+      "Photo ID",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply at tnadw.tn.gov.in / tahdco.com when annual coaching batch notifications open.",
+    "application_procedure_ta": "tnadw.tn.gov.in அல்லது tahdco.com இணையதளத்தில் அறிவிப்பு வெளியாகும் போது விண்ணப்பிக்கவும்.",
+    "official_url": "https://tnadw.tn.gov.in/",
+    "source_url": "https://tnadw.tn.gov.in/",
+    "go_reference": "G.O. (Ms) No. 51, AD&TW Dept.",
+    "source_published_date": "2024-04-25",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "upsc",
+      "tnpsc",
+      "sc coaching",
+      "hostel",
+      "போட்டித் தேர்வு பயிற்சி"
+    ]
+  },
+  {
+    "scheme_code": "TN-SCST-035",
+    "name_en": "Comprehensive Tribal Development & Forest Rights Livelihood Grant (PVTG / ST)",
+    "name_ta": "பழங்குடியினர் ஒருங்கிணைந்த வாழ்வாதார மற்றும் வீட்டு வசதி மேம்பாட்டுத் திட்டம்",
+    "description_en": "Special housing, solar home lighting, minor forest produce collection kits, and mobile medical & educational grants exclusively for Scheduled Tribe (ST) families in Tamil Nadu.",
+    "description_ta": "பழங்குடியின (ST) குடும்பங்களுக்கு சூரிய ஒளி விளக்கு, வனப் பொருட்கள் சேகரிப்பு உபகரணங்கள் மற்றும் வாழ்வாதார மானியம் வழங்கும் திட்டம்.",
+    "department": "Directorate of Tribal Welfare, TNADW, Govt. of Tamil Nadu",
+    "category": "SC/ST Welfare",
+    "level": "Joint",
+    "target_beneficiaries": "Scheduled Tribe (ST) households in rural and hill blocks across Tamil Nadu",
+    "eligibility_rules": {
+      "min_age": 18,
+      "allowed_categories": [
+        "ST"
+      ],
+      "max_annual_income": 300000
+    },
+    "benefits_en": "100% grant up to Rs. 75,000 for tribal micro-livelihood units, solar lighting, and beehive/spice processing toolkits.",
+    "benefits_ta": "பழங்குடியினர் வாழ்வாதாரத் தொழில் மற்றும் சூரிய ஒளி வசதிகளுக்கு ரூ. 75,000 வரை 100% மானியம்.",
+    "subsidy_amount_inr": 75000,
+    "required_documents": [
+      "ST Community Certificate",
+      "Smart Ration Card",
+      "Forest Rights Patta / Residence Proof",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply through Project Officer, Tribal Welfare or District Adi Dravidar and Tribal Welfare Officer.",
+    "application_procedure_ta": "மாவட்ட பழங்குடியினர் நலத் திட்ட அலுவலர் அலுவலகத்தில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://tnadw.tn.gov.in/",
+    "source_url": "https://tnadw.tn.gov.in/",
+    "go_reference": "G.O. (Ms) No. 102, AD&TW (TD1) Dept.",
+    "source_published_date": "2024-06-03",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "tribal",
+      "st welfare",
+      "forest",
+      "பழங்குடியினர் நலம்"
+    ]
+  },
+  {
+    "scheme_code": "TN-BC-036",
+    "name_en": "TABCEDCO Individual Term Loan & Micro-Credit Scheme for BC/MBC/DNC Entrepreneurs",
+    "name_ta": "டாப்செட்கோ (TABCEDCO) பிற்படுத்தப்பட்டோர் மற்றும் மிகவும் பிற்படுத்தப்பட்டோர் தொழில் கடன் திட்டம்",
+    "description_en": "Concessional self-employment loans at 6%–8% annual interest through Tamil Nadu Backward Classes Economic Development Corporation for small businesses, dairy, transport, and artisan trades.",
+    "description_ta": "பிற்படுத்தப்பட்டோர், மிகவும் பிற்படுத்தப்பட்டோர் மற்றும் சீர்மரபினர் சிறு தொழில், கால்நடை மற்றும் வணிகம் தொடங்க குறைந்த வட்டியில் (6%-8%) கடன் வழங்கும் திட்டம்.",
+    "department": "Tamil Nadu Backward Classes Economic Development Corporation (TABCEDCO)",
+    "category": "BC/MBC and Minority Welfare",
+    "level": "State",
+    "target_beneficiaries": "BC, MBC, and DNC citizens aged 18–60 with annual family income <= Rs. 3,00,000",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 60,
+      "max_annual_income": 300000,
+      "allowed_categories": [
+        "BC",
+        "MBC",
+        "DNC"
+      ]
+    },
+    "benefits_en": "Concessional term loan up to Rs. 15,00,000 at 6% interest (5% for women micro-credit SHGs) with flexible 5-year repayment.",
+    "benefits_ta": "6% குறைந்த வட்டியில் ரூ. 15,00,000 வரை சுயதொழில் கடன் (மகளிருக்கு 5% வட்டி).",
+    "subsidy_amount_inr": 60000,
+    "required_documents": [
+      "Community Certificate (BC/MBC/DNC)",
+      "Income Certificate (<= Rs. 3,00,000)",
+      "Smart Ration Card",
+      "Business Quotation / Plan",
+      "Photo ID",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply at District Backward Classes & Minorities Welfare Office or District Central Cooperative Bank.",
+    "application_procedure_ta": "மாவட்ட பிற்படுத்தப்பட்டோர் நல அலுவலகம் அல்லது மாவட்ட மத்திய கூட்டுறவு வங்கியில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 45, BC, MBC & Minorities Welfare Dept.",
+    "source_published_date": "2024-03-11",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "tabcedco",
+      "bc loan",
+      "mbc business",
+      "artisan",
+      "டாப்செட்கோ"
+    ]
+  },
+  {
+    "scheme_code": "TN-BC-037",
+    "name_en": "TAMCO Education & Self-Employment Concessional Loan for Minorities",
+    "name_ta": "டாம்கோ (TAMCO) சிறுபான்மையினர் கல்வி மற்றும் சுயதொழில் கடன் திட்டம்",
+    "description_en": "Low-interest loans (3%–6% p.a.) through Tamil Nadu Minorities Economic Development Corporation for religious minority artisans, small traders, and professional students.",
+    "description_ta": "சிறுபான்மையின சமூகத்தைச் சேர்ந்த மாணவர்கள் மற்றும் சிறு தொழில் முனைவோருக்கு 3% முதல் 6% வரை குறைந்த வட்டியில் கடன் வழங்கும் டாம்கோ திட்டம்.",
+    "department": "Tamil Nadu Minorities Economic Development Corporation (TAMCO)",
+    "category": "BC/MBC and Minority Welfare",
+    "level": "State",
+    "target_beneficiaries": "Notified religious minorities (Muslim, Christian, Sikh, Buddhist, Jain, Parsi) in Tamil Nadu",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 60,
+      "max_annual_income": 300000,
+      "allowed_categories": [
+        "BCM",
+        "BC",
+        "General"
+      ]
+    },
+    "benefits_en": "Self-employment loan up to Rs. 20,00,000 at 6% interest and educational loan up to Rs. 20,00,000 at 3% interest (for women: 3%).",
+    "benefits_ta": "சுயதொழில் தொடங்க 6% வட்டியிலும், தொழில்முறைக் கல்விக்கு 3% வட்டியிலும் கடன் உதவி.",
+    "subsidy_amount_inr": 75000,
+    "required_documents": [
+      "Minority Community / Self-Declaration Certificate",
+      "Income Certificate (<= Rs. 3,00,000)",
+      "Smart Ration Card",
+      "Project Proposal / Admission Letter",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply online at tamco.tn.gov.in or District Backward Classes and Minorities Welfare Office.",
+    "application_procedure_ta": "tamco.tn.gov.in இணையதளம் அல்லது மாவட்ட சிறுபான்மையினர் நல அலுவலகத்தில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 59, BC, MBC & Minorities Welfare Dept.",
+    "source_published_date": "2024-04-09",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "tamco",
+      "minority loan",
+      "bcm",
+      "education loan",
+      "டாம்கோ"
+    ]
+  },
+  {
+    "scheme_code": "TN-BC-038",
+    "name_en": "Free Iron Box, Toolkits & Motorized Equipment for BC/MBC/DNC Traditional Artisans",
+    "name_ta": "பிற்படுத்தப்பட்டோர் / மிகவும் பிற்படுத்தப்பட்டோர் பாரம்பரிய கைவினைஞர்களுக்கு இலவச தொழிற்கருவிகள் வழங்கும் திட்டம்",
+    "description_en": "Supplies free heavy-duty brass iron boxes, laundry equipment, hairdressing kits, carpentry kits, and pottery wheels to rural and urban traditional artisans.",
+    "description_ta": "சலவைத் தொழிலாளர்கள், முடிதிருத்துவோர் மற்றும் கைவினைஞர்களுக்கு இலவச தேய்ப்புப் பெட்டி மற்றும் நவீன தொழிற்கருவிகள் வழங்கும் திட்டம்.",
+    "department": "BC, MBC and Minorities Welfare Department, Govt. of Tamil Nadu",
+    "category": "BC/MBC and Minority Welfare",
+    "level": "State",
+    "target_beneficiaries": "BC, MBC, and DNC traditional artisans aged 20–60 earning <= Rs. 1,00,000/year",
+    "eligibility_rules": {
+      "min_age": 20,
+      "max_age": 60,
+      "max_annual_income": 100000,
+      "allowed_categories": [
+        "BC",
+        "MBC",
+        "DNC"
+      ]
+    },
+    "benefits_en": "Free professional artisan toolkit / heavy brass iron box worth Rs. 6,500–Rs. 10,000.",
+    "benefits_ta": "ரூ. 6,500 முதல் ரூ. 10,000 மதிப்புள்ள இலவச தேய்ப்புப் பெட்டி அல்லது தொழிற்கருவித் தொகுப்பு.",
+    "subsidy_amount_inr": 8000,
+    "required_documents": [
+      "Community Certificate (BC/MBC/DNC)",
+      "Income Certificate (<= Rs. 1,00,000)",
+      "Occupation Verification from VAO / Tahsildar",
+      "Smart Ration Card"
+    ],
+    "application_procedure_en": "Submit application to the District Backward Classes and Minorities Welfare Officer via e-Sevai.",
+    "application_procedure_ta": "இ-சேவை மையம் வழியாக மாவட்ட பிற்படுத்தப்பட்டோர் நல அலுவலருக்கு விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 32, BC, MBC & MW Dept.",
+    "source_published_date": "2023-12-19",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "artisan",
+      "iron box",
+      "toolkit",
+      "mbc",
+      "கைவினைஞர் கருவி"
+    ]
+  },
+  {
+    "scheme_code": "TN-BC-039",
+    "name_en": "Ulemas & Minority Women Welfare Aid / Waqf Women Self-Help Grant",
+    "name_ta": "சிறுபான்மையின ஆதரவற்ற மகளிர் சுயஉதவி மற்றும் வாழ்வாதார மானியத் திட்டம்",
+    "description_en": "Grant assistance for destitute/widowed minority women to start petty shops, tailoring, or food processing units through Minority Welfare Boards.",
+    "description_ta": "சிறுபான்மையின சமூகத்தைச் சேர்ந்த விதவைகள் மற்றும் ஆதரவற்ற பெண்கள் சிறு வியாபாரம் தொடங்க மானிய உதவி வழங்கும் திட்டம்.",
+    "department": "Directorate of Minorities Welfare, Govt. of Tamil Nadu",
+    "category": "BC/MBC and Minority Welfare",
+    "level": "State",
+    "target_beneficiaries": "Economically weaker minority women (widowed, divorced, or low-income)",
+    "eligibility_rules": {
+      "min_age": 21,
+      "max_age": 55,
+      "allowed_genders": [
+        "Female"
+      ],
+      "max_annual_income": 120000,
+      "allowed_categories": [
+        "BCM",
+        "BC"
+      ]
+    },
+    "benefits_en": "One-time livelihood grant of Rs. 15,000–Rs. 25,000 for micro-enterprise setup.",
+    "benefits_ta": "சிறு தொழில் தொடங்க ரூ. 15,000 முதல் ரூ. 25,000 வரை ஒருமுறை வாழ்வாதார மானியம்.",
+    "subsidy_amount_inr": 20000,
+    "required_documents": [
+      "Community / Minority Proof",
+      "Income Certificate",
+      "Smart Ration Card",
+      "Bank Passbook",
+      "Photo ID"
+    ],
+    "application_procedure_en": "Apply at District Minorities Welfare Officer office at the District Collectorate.",
+    "application_procedure_ta": "மாவட்ட ஆட்சியர் அலுவலகத்தில் உள்ள மாவட்ட சிறுபான்மையினர் நல அலுவலகத்தில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 81, BC, MBC & MW Dept.",
+    "source_published_date": "2024-02-27",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "minority women",
+      "petty shop",
+      "grant",
+      "சிறுபான்மையினர் மகளிர்"
+    ]
+  },
+  {
+    "scheme_code": "TN-SEN-040",
+    "name_en": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS - Tamil Nadu Enhanced Pension)",
+    "name_ta": "இந்திரா காந்தி தேசிய முதியோர் ஓய்வூதியத் திட்டம் (தமிழ்நாடு அரசின் மாதாந்திர ஓய்வூதியம்)",
+    "description_en": "Provides monthly social security pension of Rs. 1,200 (enhanced by Tamil Nadu State Government) plus free festival dhoti/saree and free rice on ration card to destitute senior citizens aged 60 and above.",
+    "description_ta": "60 வயது மற்றும் அதற்கு மேற்பட்ட ஆதரவற்ற முதியோருக்கு மாதந்தோறும் ரூ. 1,200 ஓய்வூதியம், இலவச அரிசி மற்றும் வேட்டி/சேலை வழங்கும் திட்டம்.",
+    "department": "Revenue and Disaster Management (Social Security Schemes), Govt. of Tamil Nadu",
+    "category": "Senior Citizens",
+    "level": "Joint",
+    "target_beneficiaries": "Destitute / BPL senior citizens aged 60 years and above",
+    "eligibility_rules": {
+      "min_age": 60,
+      "max_annual_income": 72000,
+      "allowed_ration_cards": [
+        "PHH",
+        "AAY",
+        "NPHH"
+      ]
+    },
+    "benefits_en": "Rs. 1,200 per month (Rs. 14,400/year) direct pension + free fine rice at PDS shop + Pongal & Deepavali clothing.",
+    "benefits_ta": "மாதந்தோறும் ரூ. 1,200 ஓய்வூதியம் (ஆண்டுக்கு ரூ. 14,400) மற்றும் நியாய விலைக் கடையில் இலவச அரிசி.",
+    "subsidy_amount_inr": 14400,
+    "required_documents": [
+      "Age Proof / Voter ID / Aadhaar",
+      "Smart Ration Card",
+      "Destitute / Low Income Verification by VAO",
+      "Bank / Post Office Passbook"
+    ],
+    "application_procedure_en": "Apply online at any e-Sevai centre (REV-201 Old Age Pension) to the Special Tahsildar (SSS).",
+    "application_procedure_ta": "இ-சேவை மையம் மூலம் சமூகப் பாதுகாப்புத் திட்ட தனி வட்டாட்சியருக்கு ஆன்லைனில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "G.O. (Ms) No. 291, Finance (Pension) / Revenue Dept.",
+    "source_published_date": "2023-08-01",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "old age pension",
+      "senior citizen",
+      "1200",
+      "oap",
+      "முதியோர் ஓய்வூதியம்"
+    ]
+  },
+  {
+    "scheme_code": "CEN-SEN-041",
+    "name_en": "Rashtriya Vayoshri Yojana (Free Assisted-Living Devices for Senior Citizens)",
+    "name_ta": "ராஷ்ட்ரிய வயோஸ்ரீ யோஜனா (முதியோருக்கான இலவச உதவி உபகரணங்கள் திட்டம்)",
+    "description_en": "Provides free physical aids and assisted-living devices such as walking sticks, spectacles, digital hearing aids, dentures, wheelchairs, and knee braces to low-income senior citizens.",
+    "description_ta": "குறைந்த வருமானம் கொண்ட மூத்த குடிமக்களுக்கு மூக்குக்கண்ணாடி, காதொலிக் கருவி, சக்கர நாற்காலி மற்றும் ஊன்றுகோல் இலவசமாக வழங்கும் திட்டம்.",
+    "department": "Ministry of Social Justice & Empowerment / District Differently Abled Welfare Office",
+    "category": "Senior Citizens",
+    "level": "Central",
+    "target_beneficiaries": "Senior citizens aged 60+ belonging to BPL category or earning <= Rs. 15,000/month",
+    "eligibility_rules": {
+      "min_age": 60,
+      "max_annual_income": 180000
+    },
+    "benefits_en": "Free ALIMCO assistive kits (hearing aids, wheelchairs, spectacles, walkers) worth up to Rs. 12,000.",
+    "benefits_ta": "ரூ. 12,000 வரை மதிப்புள்ள காதொலிக் கருவி, மூக்குக்கண்ணாடி மற்றும் நடை உபகரணங்கள் இலவசம்.",
+    "subsidy_amount_inr": 12000,
+    "required_documents": [
+      "Age Proof / Photo ID",
+      "Income Certificate or PHH/AAY Ration Card",
+      "Medical Assessment Slip from Camp Doctor"
+    ],
+    "application_procedure_en": "Register on limbcenter / ALIMCO camp portal or District Social Welfare Office assessment camp.",
+    "application_procedure_ta": "மாவட்ட சமூக நல அலுவலகம் நடத்தும் மருத்துவ மதிப்பீட்டு முகாமில் பதிவு செய்யவும்.",
+    "official_url": "https://www.myscheme.gov.in/",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "MSJE RVY Revised Guidelines 2024",
+    "source_published_date": "2024-03-01",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "senior citizen",
+      "hearing aid",
+      "wheelchair",
+      "spectacles",
+      "மூத்த குடிமக்கள் உபகரணம்"
+    ]
+  },
+  {
+    "scheme_code": "TN-SEN-042",
+    "name_en": "Tamil Nadu Integrated Day-Care & Free Bus Travel Concession for Senior Citizens",
+    "name_ta": "மூத்த குடிமக்களுக்கான கட்டணமில்லா பேருந்து பயண டோக்கன் மற்றும் பகல்நேர பராமரிப்பு மையத் திட்டம்",
+    "description_en": "Provides free bus travel tokens on MTC/TNSTC town buses and free integrated day-care / physiotherapy & nutrition centres for senior citizens aged 60 and above.",
+    "description_ta": "60 வயது நிறைந்த மூத்த குடிமக்களுக்கு அரசு நகரப் பேருந்துகளில் கட்டணமில்லா பயண டோக்கன்கள் மற்றும் பகல்நேர பராமரிப்பு வசதி.",
+    "department": "Social Welfare & Transport Department, Govt. of Tamil Nadu",
+    "category": "Senior Citizens",
+    "level": "State",
+    "target_beneficiaries": "All senior citizens aged 60 years and above residing in Tamil Nadu",
+    "eligibility_rules": {
+      "min_age": 60
+    },
+    "benefits_en": "10 free bus travel tokens per month + access to district senior citizen wellness and legal-aid centres.",
+    "benefits_ta": "மாதம் 10 இலவச நகரப் பேருந்து பயண டோக்கன்கள் மற்றும் மூத்த குடிமக்கள் நல மைய சேவைகள்.",
+    "subsidy_amount_inr": 3600,
+    "required_documents": [
+      "Age Proof / Photo ID",
+      "Smart Ration Card / Residence Proof",
+      "Passport Size Photo"
+    ],
+    "application_procedure_en": "Collect free travel pass/tokens at designated TNSTC/MTC bus depots twice a year.",
+    "application_procedure_ta": "அரசு போக்குவரத்துக் கழக பணிமனைகளில் அடையாள ஆவணங்களைக் காட்டி பயண அட்டை பெறலாம்.",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/",
+    "source_url": "https://tnsocialwelfare.tn.gov.in/",
+    "go_reference": "G.O. (Ms) No. 148, Transport Dept.",
+    "source_published_date": "2023-12-01",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "senior bus pass",
+      "elderly",
+      "60 plus",
+      "முதியோர் பேருந்து சலுகை"
+    ]
+  },
+  {
+    "scheme_code": "TN-DIS-043",
+    "name_en": "Tamil Nadu Monthly Maintenance Allowance for Differently Abled Persons",
+    "name_ta": "கடுமையாக பாதிக்கப்பட்ட மாற்றுத்திறனாளிகளுக்கான மாதாந்திர பராமரிப்பு உதவித்தொகை",
+    "description_en": "Provides Rs. 2,000 per month (enhanced by Tamil Nadu Govt.) directly into the bank accounts of severely differently-abled persons, persons with intellectual disability, muscular dystrophy, or leprosy-cured individuals (Rs. 1,500/month for 40%+ disability destitute pension).",
+    "description_ta": "மாற்றுத்திறனாளிகளுக்கு மாதந்தோறும் ரூ. 1,500 முதல் ரூ. 2,000 வரை (ஆண்டுக்கு ரூ. 24,000 வரை) நேரடி வங்கி பரிமாற்றம் மூலம் வழங்கும் பராமரிப்பு உதவித்தொகை.",
+    "department": "Department for the Welfare of Differently Abled Persons, Govt. of Tamil Nadu",
+    "category": "Disability Welfare",
+    "level": "State",
+    "target_beneficiaries": "Persons with Benchmark Disability (40% and above; 75%+ or intellectual disability for Rs. 2,000 maintenance grant, no income ceiling for maintenance allowance)",
+    "eligibility_rules": {
+      "requires_disability": true,
+      "min_disability_pct": 40
+    },
+    "benefits_en": "Rs. 1,500 to Rs. 2,000 per month (up to Rs. 24,000/year) with no family income limit for severe disability maintenance allowance.",
+    "benefits_ta": "மாதந்தோறும் ரூ. 1,500 முதல் ரூ. 2,000 வரை (ஆண்டுக்கு ரூ. 24,000) வருமான வரம்பின்றி உதவித்தொகை.",
+    "subsidy_amount_inr": 24000,
+    "required_documents": [
+      "UDID Card / State Disability National Identity Card (40%+)",
+      "Smart Ration Card",
+      "Photo ID",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply via e-Sevai portal or District Differently Abled Welfare Officer (DDAWO) office.",
+    "application_procedure_ta": "இ-சேவை மையம் அல்லது மாவட்ட மாற்றுத்திறனாளிகள் நல அலுவலகத்தில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 28, Welfare of Differently Abled Persons Dept.",
+    "source_published_date": "2023-12-22",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "disability pension",
+      "differently abled",
+      "2000",
+      "udid",
+      "மாற்றுத்திறனாளி உதவித்தொகை"
+    ]
+  },
+  {
+    "scheme_code": "TN-DIS-044",
+    "name_en": "Free Retrofitted Petrol Scooter Scheme for Differently Abled Persons",
+    "name_ta": "மாற்றுத்திறனாளிகளுக்கு இணைப்புச் சக்கரம் பொருத்தப்பட்ட இலவச பெட்ரோல் ஸ்கூட்டர் வழங்கும் திட்டம்",
+    "description_en": "Provides free four-wheeled retrofitted petrol scooters to locomotor differently-abled students, job-seekers, self-employed workers, and working citizens aged 18–70.",
+    "description_ta": "கால்கள் பாதிக்கப்பட்ட மாற்றுத்திறனாளி மாணவர்கள் மற்றும் பணிபுரிவோருக்கு இணைப்புச் சக்கரங்கள் பொருத்தப்பட்ட பெட்ரோல் ஸ்கூட்டர் இலவசமாக வழங்கும் திட்டம்.",
+    "department": "Department for the Welfare of Differently Abled Persons, Govt. of Tamil Nadu",
+    "category": "Disability Welfare",
+    "level": "State",
+    "target_beneficiaries": "Locomotor differently-abled persons (40%+ lower limb disability) aged 18–70 engaged in education or livelihood",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 70,
+      "requires_disability": true,
+      "min_disability_pct": 40
+    },
+    "benefits_en": "100% free retrofitted petrol scooter worth approx. Rs. 1,05,000.",
+    "benefits_ta": "சுமார் ரூ. 1,05,000 மதிப்புள்ள இணைப்புச் சக்கரம் பொருத்தப்பட்ட பெட்ரோல் ஸ்கூட்டர் முற்றிலும் இலவசம்.",
+    "subsidy_amount_inr": 105000,
+    "required_documents": [
+      "UDID / Disability Certificate (40%+ Lower Limb)",
+      "College Bonafide / Employment or Self-Employment Proof",
+      "Smart Ration Card",
+      "Photo ID"
+    ],
+    "application_procedure_en": "Apply through tnesevai.tn.gov.in or TN-eDistrict to the District Differently Abled Welfare Officer.",
+    "application_procedure_ta": "இ-சேவை மையம் வழியாக மாவட்ட மாற்றுத்திறனாளிகள் நல அலுவலருக்கு விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 19, Welfare of Differently Abled Persons Dept.",
+    "source_published_date": "2024-05-06",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "petrol scooter",
+      "disability vehicle",
+      "retrofitted",
+      "மாற்றுத்திறனாளி பெட்ரோல் ஸ்கூட்டர்"
+    ]
+  },
+  {
+    "scheme_code": "TN-DIS-045",
+    "name_en": "Marriage Assistance & Self-Employment Bank Loan Subsidy for Differently Abled",
+    "name_ta": "மாற்றுத்திறனாளிகள் சுயதொழில் வங்கி கடன் மானியம் மற்றும் திருமண நிதியுதவித் திட்டம்",
+    "description_en": "Offers 1/3rd capital subsidy up to Rs. 25,000 on self-employment bank loans and marriage assistance (Rs. 25,000–Rs. 50,000 + 8g gold coin) for differently-abled citizens.",
+    "description_ta": "மாற்றுத்திறனாளிகள் சிறு தொழில் தொடங்க ரூ. 25,000 வரை வங்கி கடன் மானியம் மற்றும் திருமண நிதியுதவி வழங்கும் திட்டம்.",
+    "department": "Department for the Welfare of Differently Abled Persons, Govt. of Tamil Nadu",
+    "category": "Disability Welfare",
+    "level": "State",
+    "target_beneficiaries": "Differently-abled citizens aged 18–55 seeking self-employment or marriage grant",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 55,
+      "requires_disability": true,
+      "min_disability_pct": 40
+    },
+    "benefits_en": "Up to Rs. 25,000 front-end loan subsidy for self-employment; Rs. 25,000–Rs. 50,000 + 8g gold coin for marriage assistance.",
+    "benefits_ta": "சுயதொழில் கடனில் ரூ. 25,000 வரை மானியம்; திருமணத்திற்கு ரூ. 25,000 - ரூ. 50,000 மற்றும் 8 கிராம் தங்க நாணயம்.",
+    "subsidy_amount_inr": 25000,
+    "required_documents": [
+      "UDID Card & Disability Certificate",
+      "Smart Ration Card",
+      "Project Proposal / Wedding Proof",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply at the District Differently Abled Welfare Office at the Collectorate.",
+    "application_procedure_ta": "மாவட்ட ஆட்சியர் வளாகத்தில் உள்ள மாற்றுத்திறனாளிகள் நல அலுவலகத்தில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://tnsocialwelfare.tn.gov.in/",
+    "go_reference": "G.O. (Ms) No. 14, Welfare of Differently Abled Persons Dept.",
+    "source_published_date": "2024-02-14",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "disability loan",
+      "disability marriage",
+      "மாற்றுத்திறனாளி சுயதொழில்"
+    ]
+  },
+  {
+    "scheme_code": "TN-DIS-046",
+    "name_en": "Special Scholarship & Reader Allowance for Differently Abled Students",
+    "name_ta": "மாற்றுத்திறனாளி மாணவர்களுக்கான கல்வி மற்றும் வாசிப்பாளர் உதவித்தொகை",
+    "description_en": "Doubled annual scholarship (Rs. 2,000 to Rs. 14,000) and reader allowance for visually/hearing/orthopaedically impaired students from Class 1 to Postgraduate level without income ceiling.",
+    "description_ta": "1-ஆம் வகுப்பு முதல் முதுகலைப் பட்டப்படிப்பு வரை பயிலும் மாற்றுத்திறனாளி மாணவர்களுக்கு வருமான வரம்பின்றி இரட்டிப்பாக்கப்பட்ட கல்வி மற்றும் வாசிப்பாளர் உதவித்தொகை.",
+    "department": "Department for the Welfare of Differently Abled Persons, Govt. of Tamil Nadu",
+    "category": "Disability Welfare",
+    "level": "State",
+    "target_beneficiaries": "Students with 40%+ benchmark disability studying in recognized schools or colleges",
+    "eligibility_rules": {
+      "min_age": 5,
+      "max_age": 35,
+      "requires_disability": true,
+      "min_disability_pct": 40
+    },
+    "benefits_en": "Rs. 2,000 to Rs. 14,000/year scholarship + Rs. 3,000–Rs. 6,000 reader allowance for visually impaired students.",
+    "benefits_ta": "ஆண்டுக்கு ரூ. 2,000 முதல் ரூ. 14,000 வரை கல்வி உதவித்தொகை மற்றும் பார்வையற்ற மாணவர்களுக்கு கூடுதல் வாசிப்பாளர் படி.",
+    "subsidy_amount_inr": 14000,
+    "required_documents": [
+      "UDID Card",
+      "School / College Bonafide Certificate",
+      "Previous Year Marksheet",
+      "Student Bank Passbook"
+    ],
+    "application_procedure_en": "Submit application through Headmaster / Principal to the District Differently Abled Welfare Officer.",
+    "application_procedure_ta": "பள்ளித் தலைமையாசிரியர் / கல்லூரி முதல்வர் வழியாக மாவட்ட மாற்றுத்திறனாளிகள் நல அலுவலருக்கு விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 09, Welfare of Differently Abled Persons Dept.",
+    "source_published_date": "2024-06-20",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "disabled student",
+      "reader allowance",
+      "udid scholarship"
+    ]
+  },
+  {
+    "scheme_code": "TN-HOU-047",
+    "name_en": "Kalaignarin Kanavu Illam Rural Concrete Housing Scheme",
+    "name_ta": "கலைஞரின் கனவு இல்லம் திட்டம் (ஊரக கான்கிரீட் வீடு கட்டும் திட்டம்)",
+    "description_en": "Flagship Tamil Nadu rural housing mission aiming for a 'Hut-Free Tamil Nadu' by granting Rs. 3,50,000 per unit to rural hut-dwelling families to construct 360 sq.ft disaster-resilient RCC concrete homes.",
+    "description_ta": "'குடிசையில்லா தமிழ்நாடு' இலக்கை அடைய ஊரகப் பகுதிகளில் குடிசை வீடுகளில் வசிக்கும் ஏழைக் குடும்பங்களுக்கு 360 சதுர அடியில் கான்கிரீட் வீடு கட்ட ரூ. 3,50,000 மானியம் வழங்கும் திட்டம்.",
+    "department": "Rural Development and Panchayat Raj Department, Govt. of Tamil Nadu",
+    "category": "Housing",
+    "level": "State",
+    "target_beneficiaries": "Rural families living in kutcha/hut houses owning at least 360 sq.ft house-site patta (or eligible for free patta)",
+    "eligibility_rules": {
+      "min_age": 18,
+      "allowed_residence": [
+        "Rural"
+      ],
+      "max_annual_income": 200000,
+      "allowed_housing_statuses": [
+        "Kutcha/Hut",
+        "Homeless",
+        "Tiled/Semi-Pucca"
+      ]
+    },
+    "benefits_en": "Rs. 3,50,000 unit construction grant released in stage-wise installments + convergence with MGNREGS wages & Rs. 12,000 IHHL toilet grant + low-interest cooperative top-up loan up to Rs. 1,00,000.",
+    "benefits_ta": "கான்கிரீட் வீடு கட்ட ரூ. 3,50,000 முழு மானியம் (நிலை வாரியாக வங்கி கணக்கில் விடுவிப்பு) மற்றும் கழிப்பறை மானியம் ரூ. 12,000.",
+    "subsidy_amount_inr": 350000,
+    "required_documents": [
+      "House-Site Patta / Natham Patta",
+      "Smart Ration Card",
+      "Photo ID",
+      "Photograph of Existing Hut",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply at Village Panchayat Office / Gram Sabha beneficiary verification list through Block Development Officer.",
+    "application_procedure_ta": "கிராம ஊராட்சி அலுவலகம் மற்றும் கிராம சபை பயனாளிகள் தேர்வு மூலம் வட்டார வளர்ச்சி அலுவலரிடம் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 70, Rural Development & Panchayat Raj (SGS.1) Dept.",
+    "source_published_date": "2024-03-16",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "kanavu illam",
+      "rural house",
+      "350000",
+      "hut free",
+      "concrete house",
+      "கலைஞரின் கனவு இல்லம்",
+      "வீடு கட்ட மானியம்"
+    ]
+  },
+  {
+    "scheme_code": "CEN-HOU-048",
+    "name_en": "Pradhan Mantri Awaas Yojana - Gramin (PMAY-G)",
+    "name_ta": "பிரதம மந்திரி ஊரக குடியிருப்புத் திட்டம் (PMAY-Gramin)",
+    "description_en": "Joint Central-State rural housing scheme providing financial assistance for pucca house construction with Tamil Nadu providing generous state top-up over the base unit cost for RCC roofing.",
+    "description_ta": "கிராமப்புறங்களில் வீடற்ற மற்றும் குடிசை வீடுகளில் வசிக்கும் ஏழைக் குடும்பங்களுக்கு கான்கிரீட் கூரையுடன் கூடிய வீடு கட்ட மத்திய-மாநில அரசு மானியம்.",
+    "department": "Ministry of Rural Development & TN Rural Development Dept.",
+    "category": "Housing",
+    "level": "Joint",
+    "target_beneficiaries": "Homeless and kutcha-house rural households in SECC / Awaas+ priority list",
+    "eligibility_rules": {
+      "min_age": 18,
+      "allowed_residence": [
+        "Rural"
+      ],
+      "max_annual_income": 180000,
+      "allowed_housing_statuses": [
+        "Kutcha/Hut",
+        "Homeless"
+      ]
+    },
+    "benefits_en": "Rs. 2,40,000 (inclusive of TN State RCC roof top-up) + 90 person-days MGNREGS labour support + Rs. 12,000 toilet assistance.",
+    "benefits_ta": "வீடு கட்ட ரூ. 2,40,000 வரை மானியம், 90 நாட்கள் நூறு நாள் வேலை ஊதியம் மற்றும் ரூ. 12,000 கழிப்பறை மானியம்.",
+    "subsidy_amount_inr": 240000,
+    "required_documents": [
+      "House Site Patta",
+      "Smart Ration Card",
+      "Photo ID",
+      "MGNREGS Job Card",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Verify inclusion in Awaas+ survey through Village Panchayat & Block Development Office (BDO).",
+    "application_procedure_ta": "கிராம ஊராட்சி மற்றும் வட்டார வளர்ச்சி அலுவலகத்தில் Awaas+ பட்டியலில் பதிவு செய்து பயன்பெறலாம்.",
+    "official_url": "https://www.myscheme.gov.in/",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "MoRD PMAY-G Phase-II Guidelines 2024",
+    "source_published_date": "2024-08-10",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "pmayg",
+      "rural housing",
+      "kutcha house",
+      "பிரதம மந்திரி வீடு"
+    ]
+  },
+  {
+    "scheme_code": "CEN-HOU-049",
+    "name_en": "Pradhan Mantri Awas Yojana - Urban 2.0 (TNUHDB Beneficiary-Led Construction)",
+    "name_ta": "நகர்ப்புற அனைவருக்கும் வீடு திட்டம் (PMAY-Urban / TNUHDB)",
+    "description_en": "Provides Rs. 2,10,000 to Rs. 2,50,000 grant through Tamil Nadu Urban Habitat Development Board (TNUHDB) for urban EWS families living in municipalities, town panchayats, and corporations to build an own pucca house.",
+    "description_ta": "பேரூராட்சி, நகராட்சி மற்றும் மாநகராட்சிப் பகுதிகளில் சொந்த மனையுள்ள பொருளாதாரத்தில் நலிவடைந்த குடும்பங்கள் கான்கிரீட் வீடு கட்ட ரூ. 2,10,000 - ரூ. 2,50,000 மானியம்.",
+    "department": "Tamil Nadu Urban Habitat Development Board (TNUHDB) & MoHUA",
+    "category": "Housing",
+    "level": "Joint",
+    "target_beneficiaries": "Urban Economically Weaker Section (EWS) families earning <= Rs. 3,00,000/year without a pucca house",
+    "eligibility_rules": {
+      "min_age": 18,
+      "allowed_residence": [
+        "Urban"
+      ],
+      "max_annual_income": 300000,
+      "allowed_housing_statuses": [
+        "Kutcha/Hut",
+        "Tiled/Semi-Pucca",
+        "Rented",
+        "Homeless"
+      ]
+    },
+    "benefits_en": "Rs. 2,10,000 to Rs. 2,50,000 non-repayable housing subsidy released in 4 construction milestones.",
+    "benefits_ta": "வீடு கட்டுமான நிலைகளுக்கு ஏற்ப ரூ. 2,10,000 முதல் ரூ. 2,50,000 வரை திருப்பிச் செலுத்தத் தேவையில்லாத மானியம்.",
+    "subsidy_amount_inr": 250000,
+    "required_documents": [
+      "Urban Land Patta / Registered Sale Deed",
+      "Income Certificate (<= Rs. 3,00,000)",
+      "Smart Ration Card",
+      "Self-Affidavit of No Pucca House",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply at TNUHDB Division Office, Urban Local Body office, or pmaymis.gov.in.",
+    "application_procedure_ta": "தமிழ்நாடு நகர்ப்புற வாழ்விட மேம்பாட்டு வாரிய கோட்ட அலுவலகம் அல்லது நகராட்சி அலுவலகத்தில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "G.O. (Ms) No. 136, Housing & Urban Development Dept.",
+    "source_published_date": "2024-09-05",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "urban housing",
+      "tnuhdb",
+      "pmay urban",
+      "நகர்ப்புற வீடு"
+    ]
+  },
+  {
+    "scheme_code": "TN-HOU-050",
+    "name_en": "Free House Site Patta Scheme for Landless Poor Families",
+    "name_ta": "வீடற்ற ஏழைக் குடும்பங்களுக்கு இலவச வீட்டுமனைப் பட்டா வழங்கும் திட்டம்",
+    "description_en": "Allots 2 to 3 cents of free residential house-site patta in rural areas (1 to 1.5 cents in urban areas) to homeless poor families who do not own any residential plot or house.",
+    "description_ta": "சொந்த வீடு அல்லது வீட்டுமனை இல்லாத ஏழைக் குடும்பங்களுக்கு இலவச வீட்டுமனைப் பட்டா வழங்கும் வருவாய்த்துறை மற்றும் ஆதிதிராவிடர் நலத் திட்டம்.",
+    "department": "Revenue & Disaster Management / Adi Dravidar Welfare Dept., Govt. of Tamil Nadu",
+    "category": "Housing",
+    "level": "State",
+    "target_beneficiaries": "Homeless / rented-dwelling low-income families without any house site in Tamil Nadu",
+    "eligibility_rules": {
+      "min_age": 21,
+      "max_annual_income": 120000,
+      "allowed_housing_statuses": [
+        "Homeless",
+        "Rented",
+        "Kutcha/Hut"
+      ]
+    },
+    "benefits_en": "Free residential plot patta (up to 3 cents in rural panchayats) registered in the name of the female head of household.",
+    "benefits_ta": "குடும்பத் தலைவி பெயரில் இலவச வீட்டுமனைப் பட்டா (கிராமப்புறங்களில் 3 சென்ட் வரை).",
+    "subsidy_amount_inr": 100000,
+    "required_documents": [
+      "Income Certificate (<= Rs. 1,200,00 / statutory ceiling)",
+      "Community Certificate",
+      "Smart Ration Card",
+      "No-Property Verification by VAO",
+      "Photo ID"
+    ],
+    "application_procedure_en": "Submit petition during Jamabandhi / Monday Grievance Day or via e-Sevai to the Taluk Tahsildar.",
+    "application_procedure_ta": "வட்டாட்சியர் அலுவலகம், மக்கள் குறைதீர்க்கும் நாள் அல்லது இ-சேவை வழியாக விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "Revenue Standing Order (RSO) 21 & G.O. (Ms) No. 97, Revenue Dept.",
+    "source_published_date": "2024-02-28",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "free patta",
+      "house site",
+      "homeless",
+      "இலவச வீட்டுமனைப் பட்டா"
+    ]
+  },
+  {
+    "scheme_code": "TN-EMP-051",
+    "name_en": "Tamil Nadu Unemployed Youth Monthly Assistance Allowance",
+    "name_ta": "படித்த வேலைவாய்ப்பற்ற இளைஞர்களுக்கான மாதாந்திர உதவித்தொகைத் திட்டம்",
+    "description_en": "Provides monthly financial assistance (Rs. 200 to Rs. 600/month for general; Rs. 600 to Rs. 1,000/month for differently-abled youth) to educated unemployed youth registered continuously for 5+ years (1+ year for differently-abled) in District Employment Exchanges.",
+    "description_ta": "மாவட்ட வேலைவாய்ப்பு அலுவலகத்தில் பதிவு செய்து காத்திருக்கும் படித்த வேலைவாய்ப்பற்ற இளைஞர்களுக்கு மாதாந்திர உதவித்தொகை வழங்கும் திட்டம்.",
+    "department": "Department of Employment and Training, Govt. of Tamil Nadu",
+    "category": "Employment",
+    "level": "State",
+    "target_beneficiaries": "Unemployed SSLC, HSC, and Graduate youth with family income <= Rs. 72,000 (no income limit for differently-abled)",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 45,
+      "max_annual_income": 72000,
+      "allowed_employment_statuses": [
+        "Unemployed"
+      ],
+      "min_education_level": "Secondary (10th)"
+    },
+    "benefits_en": "Rs. 2,400 to Rs. 7,200/year (up to Rs. 12,000/year for differently-abled graduates) for 3 years directly to bank account.",
+    "benefits_ta": "கல்வித் தகுதிக்கேற்ப மாதம் ரூ. 200 முதல் ரூ. 600 வரை (மாற்றுத்திறனாளி பட்டதாரிகளுக்கு மாதம் ரூ. 1,000) 3 ஆண்டுகளுக்கு வழங்கப்படும்.",
+    "subsidy_amount_inr": 7200,
+    "required_documents": [
+      "Employment Exchange Registration Card (tnvelaivaaippu.gov.in)",
+      "SSLC / HSC / Degree Marksheets & TC",
+      "Income Certificate (<= Rs. 72,000)",
+      "Smart Ration Card",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Download form on tnvelaivaaippu.gov.in or apply at the District Employment and Career Guidance Centre.",
+    "application_procedure_ta": "tnvelaivaaippu.gov.in இணையதளம் அல்லது மாவட்ட வேலைவாய்ப்பு மற்றும் தொழில்நெறி வழிகாட்டும் மையத்தில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 115, Labour Welfare & Skill Development Dept.",
+    "source_published_date": "2023-11-05",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "unemployed graduate",
+      "employment exchange",
+      "unemployment allowance",
+      "வேலைவாய்ப்பற்றோர் உதவித்தொகை"
+    ]
+  },
+  {
+    "scheme_code": "TN-EMP-052",
+    "name_en": "Unemployed Youth Employment Generation Programme (UYEGP)",
+    "name_ta": "படித்த வேலைவாய்ப்பற்ற இளைஞர்களுக்கான வேலைவாய்ப்பு உருவாக்கும் திட்டம் (UYEGP)",
+    "description_en": "Flagship MSME self-employment scheme offering 25% State Government capital subsidy (up to Rs. 3,75,000) on project loans up to Rs. 15 lakh for Manufacturing, Rs. 5 lakh for Service, and Rs. 5 lakh for Business sectors.",
+    "description_ta": "படித்த வேலைவாய்ப்பற்ற இளைஞர்கள் உற்பத்தி, சேவை மற்றும் வியாபாரத் தொழில் தொடங்க 25% அரசு மானியத்துடன் (ரூ. 3.75 லட்சம் வரை மானியம்) வங்கி கடன் வழங்கும் திட்டம்.",
+    "department": "Micro, Small and Medium Enterprises (MSME) Department, Govt. of Tamil Nadu",
+    "category": "Employment",
+    "level": "State",
+    "target_beneficiaries": "Educated youth (8th pass and above) aged 18–45 (up to 55 for SC/ST/BC/MBC/Women/Differently-Abled) with family income <= Rs. 5,00,000",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 55,
+      "max_annual_income": 500000,
+      "min_education_level": "Middle School (8th)"
+    },
+    "benefits_en": "25% capital subsidy up to Rs. 3,75,000 with reduced 5% promoter contribution for special categories (SC/ST/BC/MBC/Women/Minorities).",
+    "benefits_ta": "திட்ட முதலீட்டில் 25% அரசு மானியம் (அதிகபட்சம் ரூ. 3,75,000 மானியம்) மற்றும் 5% மட்டுமே சொந்த முதலீடு.",
+    "subsidy_amount_inr": 375000,
+    "required_documents": [
+      "8th / SSLC / Degree Transfer Certificate",
+      "Income Certificate (<= Rs. 5,00,000)",
+      "Community Certificate",
+      "Project Quotation",
+      "Smart Ration Card",
+      "Photo ID"
+    ],
+    "application_procedure_en": "Apply online at msmeonline.tn.gov.in/uyegp to the General Manager, District Industries Centre (DIC).",
+    "application_procedure_ta": "msmeonline.tn.gov.in/uyegp இணையதளத்தில் மாவட்ட தொழில் மையத்திற்கு (DIC) ஆன்லைனில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 39, MSME (D2) Dept.",
+    "source_published_date": "2024-04-19",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "uyegp",
+      "unemployed youth loan",
+      "dic",
+      "25% subsidy",
+      "சுயதொழில் மானியம்"
+    ]
+  },
+  {
+    "scheme_code": "TN-EMP-053",
+    "name_en": "Kalaignar Urban Employment Scheme (KUES)",
+    "name_ta": "கலைஞர் நகர்ப்புற வேலைவாய்ப்புத் திட்டம்",
+    "description_en": "Provides urban wage employment in town panchayats, municipalities, and municipal corporations for park maintenance, desilting water bodies, and greening works to low-income urban families.",
+    "description_ta": "பேரூராட்சி, நகராட்சி மற்றும் மாநகராட்சிப் பகுதிகளில் உள்ள ஏழைக் குடும்பங்களுக்கு ஊதியத்துடன் கூடிய நகர்ப்புற வேலைவாய்ப்பு வழங்கும் திட்டம்.",
+    "department": "Municipal Administration and Water Supply Department, Govt. of Tamil Nadu",
+    "category": "Employment",
+    "level": "State",
+    "target_beneficiaries": "Low-income adult urban residents seeking manual/civic wage employment",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 65,
+      "allowed_residence": [
+        "Urban"
+      ],
+      "max_annual_income": 200000
+    },
+    "benefits_en": "Urban civic wage employment up to 100 days at notified municipal daily wage rates (approx. Rs. 30,000/year).",
+    "benefits_ta": "நகர்ப்புற உள்ளாட்சி அமைப்புகள் மூலம் ஆண்டுக்கு 100 நாட்கள் வரை தினக்கூலி வேலைவாய்ப்பு.",
+    "subsidy_amount_inr": 30000,
+    "required_documents": [
+      "Photo ID",
+      "Smart Ration Card (Urban Address)",
+      "Bank Passbook",
+      "Passport Photo"
+    ],
+    "application_procedure_en": "Register for Urban Job Card at Town Panchayat / Municipality / Zonal Corporation Office.",
+    "application_procedure_ta": "பேரூராட்சி / நகராட்சி / மாநகராட்சி மண்டல அலுவலகத்தில் பணி அட்டைக்கு விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 122, Municipal Administration & Water Supply Dept.",
+    "source_published_date": "2023-07-10",
+    "application_status": "Open",
+    "verification_status": "Outdated",
+    "conflict_notes": "Verification Engine Warning: Last G.O. schedule verified >12 months ago; check with local Urban Local Body for current ward allotment status.",
+    "tags": [
+      "urban job",
+      "town panchayat",
+      "municipality work",
+      "நகர்ப்புற வேலைவாய்ப்பு"
+    ]
+  },
+  {
+    "scheme_code": "TN-SKL-054",
+    "name_en": "Naan Mudhalvan Industry-Aligned Skill Certification & UPSC Stipend Scheme",
+    "name_ta": "நான் முதல்வன் திறன் மேம்பாடு மற்றும் போட்டித் தேர்வு ஊக்கத்தொகைத் திட்டம்",
+    "description_en": "Provides free industry-certified AI, EV, cloud, banking, manufacturing, and language training to Tamil Nadu youth & students, plus Rs. 7,500/month for 10 months to 1,000 UPSC Prelims aspirants and Rs. 25,000 for Prelims-cleared candidates.",
+    "description_ta": "தமிழ்நாட்டு இளைஞர்கள் மற்றும் கல்லூரி மாணவர்களுக்கு நவீன தொழில்நுட்பத் திறன் பயிற்சி மற்றும் UPSC தேர்வு எழுதுவோருக்கு மாதம் ரூ. 7,500 ஊக்கத்தொகை வழங்கும் திட்டம்.",
+    "department": "Tamil Nadu Skill Development Corporation (TNSDC)",
+    "category": "Skill Development",
+    "level": "State",
+    "target_beneficiaries": "College/ITI/Polytechnic students and unemployed graduates aged 17–35 in Tamil Nadu",
+    "eligibility_rules": {
+      "min_age": 17,
+      "max_age": 35,
+      "min_education_level": "Secondary (10th)"
+    },
+    "benefits_en": "100% free industry certification & placement drives; Rs. 75,000 UPSC Civil Services aspirant scholarship for selected candidates.",
+    "benefits_ta": "இலவச தொழில் சான்றிதழ் பயிற்சி, வேலைவாய்ப்பு முகாம் மற்றும் தேர்வான UPSC தேர்வர்களுக்கு ரூ. 75,000 உதவித்தொகை.",
+    "subsidy_amount_inr": 25000,
+    "required_documents": [
+      "College / Graduate Certificate or UMIS ID",
+      "Nativity Certificate",
+      "Photo ID",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Register online at naanmudhalvan.tn.gov.in using student/citizen login.",
+    "application_procedure_ta": "naanmudhalvan.tn.gov.in இணையதளத்தில் பதிவு செய்து பயிற்சிகளைத் தேர்வு செய்யலாம்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 42, Special Programme Implementation / TNSDC",
+    "source_published_date": "2024-06-11",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "naan mudhalvan",
+      "skill training",
+      "placement",
+      "graduate",
+      "நான் முதல்வன்"
+    ]
+  },
+  {
+    "scheme_code": "CEN-SKL-055",
+    "name_en": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY Rural Placement Skill Scheme)",
+    "name_ta": "தீனதயாள் உபாத்யாய கிராமப்புறத் திறன் மேம்பாட்டுத் திட்டம் (DDU-GKY)",
+    "description_en": "Free residential vocational training with uniform, tablet/books, boarding, and mandatory placement support for rural youth aged 15–35 from poor families.",
+    "description_ta": "கிராமப்புற ஏழை இளைஞர்களுக்கு இலவச தங்கும் வசதி, உணவு மற்றும் வேலைவாய்ப்புடன் கூடிய தொழிற்பயிற்சி வழங்கும் திட்டம்.",
+    "department": "Tamil Nadu Corporation for Development of Women (TNSRLM) & MoRD",
+    "category": "Skill Development",
+    "level": "Joint",
+    "target_beneficiaries": "Rural youth aged 15–35 (up to 45 for women, SC/ST, and differently-abled) from BPL/MGNREGS/SHG families",
+    "eligibility_rules": {
+      "min_age": 15,
+      "max_age": 45,
+      "allowed_residence": [
+        "Rural"
+      ],
+      "max_annual_income": 250000
+    },
+    "benefits_en": "Free 3–6 month residential skill course + free food/accommodation + post-placement tracking allowance worth ~Rs. 45,000.",
+    "benefits_ta": "3 முதல் 6 மாத இலவச உண்டு உறைவிடத் திறன் பயிற்சி மற்றும் பயிற்சிக்குப் பின் வேலைவாய்ப்பு ஆதரவு.",
+    "subsidy_amount_inr": 45000,
+    "required_documents": [
+      "Photo ID",
+      "Smart Ration Card (PHH/AAY/SHG/MGNREGS Proof)",
+      "Educational Certificate",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Enroll via Kaushal Panjee portal or Block Mahalir Thittam (TNSRLM) office.",
+    "application_procedure_ta": "வட்டார மகளிர் திட்ட அலுவலகம் அல்லது Kaushal Panjee இணையதளத்தில் பதிவு செய்யவும்.",
+    "official_url": "https://www.myscheme.gov.in/",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "MoRD DDU-GKY SOP 2.0",
+    "source_published_date": "2024-03-05",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "rural youth",
+      "ddugky",
+      "free hostel training",
+      "job placement"
+    ]
+  },
+  {
+    "scheme_code": "CEN-SKL-056",
+    "name_en": "Pradhan Mantri Kaushal Vikas Yojana 4.0 (PMKVY Short-Term Skill Certification)",
+    "name_ta": "பிரதம மந்திரி கௌஷல் விகாஸ் யோஜனா 4.0 (குறுகிய கால தொழிற்பயிற்சி)",
+    "description_en": "Short-term NSQF-certified vocational courses and Recognition of Prior Learning (RPL) across electronics, healthcare, logistics, textiles, and green jobs for school/college dropouts and unemployed youth.",
+    "description_ta": "பள்ளி/கல்லூரி படிப்பை பாதியில் நிறுத்தியவர்கள் மற்றும் வேலையற்ற இளைஞர்களுக்கு இலவச குறுகிய கால தொழிற்பயிற்சி மற்றும் அரசு சான்றிதழ்.",
+    "department": "Ministry of Skill Development and Entrepreneurship & TNSDC",
+    "category": "Skill Development",
+    "level": "Central",
+    "target_beneficiaries": "Unemployed youth and informal workers aged 15–45 seeking NSQF certification",
+    "eligibility_rules": {
+      "min_age": 15,
+      "max_age": 45
+    },
+    "benefits_en": "100% free 150–300 hour skill training, accidental insurance, assessment certification, and transport support for special groups.",
+    "benefits_ta": "இலவச குறுகிய கால திறன் பயிற்சி, விபத்துக் காப்பீடு மற்றும் தேசிய திறன் சான்றிதழ்.",
+    "subsidy_amount_inr": 15000,
+    "required_documents": [
+      "Photo ID",
+      "Educational / Age Proof",
+      "Bank Passbook",
+      "Passport Photo"
+    ],
+    "application_procedure_en": "Register on Skill India Digital Hub (skillindiadigital.gov.in) or nearest PMKVY / Govt ITI Skill Hub.",
+    "application_procedure_ta": "skillindiadigital.gov.in இணையதளம் அல்லது அருகிலுள்ள அரசு ஐடிஐ மையத்தில் பதிவு செய்யவும்.",
+    "official_url": "https://www.myscheme.gov.in/",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "MSDE PMKVY 4.0 Guidelines 2024",
+    "source_published_date": "2024-02-01",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "pmkvy",
+      "iti",
+      "dropout",
+      "vocational training",
+      "தொழிற்பயிற்சி"
+    ]
+  },
+  {
+    "scheme_code": "TN-ENT-057",
+    "name_en": "New Entrepreneur-cum-Enterprise Development Scheme (NEEDS)",
+    "name_ta": "புதிய தொழில் முனைவோர் மற்றும் தொழில் நிறுவன மேம்பாட்டுத் திட்டம் (NEEDS)",
+    "description_en": "Supports first-generation educated entrepreneurs (Degree, Diploma, ITI/Vocational) in Tamil Nadu to establish manufacturing or service enterprises from Rs. 10 lakh to Rs. 5 crore with 25% capital subsidy (up to Rs. 75 lakh) and 3% interest subvention.",
+    "description_ta": "பட்டப்படிப்பு, டிப்ளமோ அல்லது ஐடிஐ முடித்த முதல் தலைமுறை தொழில் முனைவோர் உற்பத்தி மற்றும் சேவை நிறுவனங்கள் தொடங்க 25% மானியம் (ரூ. 75 லட்சம் வரை) மற்றும் 3% வட்டி மானியம் வழங்கும் திட்டம்.",
+    "department": "MSME Department, Govt. of Tamil Nadu",
+    "category": "Entrepreneurship",
+    "level": "State",
+    "target_beneficiaries": "First-generation entrepreneurs aged 21–45 (up to 55 for Women/SC/ST/BC/MBC/Differently-Abled) holding Degree, Diploma, or ITI",
+    "eligibility_rules": {
+      "min_age": 21,
+      "max_age": 55,
+      "min_education_level": "Diploma / ITI"
+    },
+    "benefits_en": "25% capital subsidy up to Rs. 75,00,000 + 3% interest subvention throughout repayment period.",
+    "benefits_ta": "25% மூலதன மானியம் (அதிகபட்சம் ரூ. 75 லட்சம்) மற்றும் கடன் காலம் முழுவதும் 3% வட்டி மானியம்.",
+    "subsidy_amount_inr": 750000,
+    "required_documents": [
+      "Degree / Diploma / ITI Certificate",
+      "Nativity Certificate",
+      "Community Certificate",
+      "Detailed Project Report (DPR)",
+      "First Generation Entrepreneur Affidavit",
+      "Quotation & Land/Lease Proof"
+    ],
+    "application_procedure_en": "Apply online at msmeonline.tn.gov.in/needs through District Industries Centre (DIC) / TIIC.",
+    "application_procedure_ta": "msmeonline.tn.gov.in/needs இணையதளத்தில் மாவட்ட தொழில் மையம் (DIC) மூலம் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 47, MSME (D2) Dept.",
+    "source_published_date": "2024-05-03",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "needs",
+      "startup",
+      "msme",
+      "graduate entrepreneur",
+      "தொழில் முனைவோர்"
+    ]
+  },
+  {
+    "scheme_code": "TN-ENT-058",
+    "name_en": "Annal Ambedkar Business Champions Scheme (AABCS)",
+    "name_ta": "அண்ணல் அம்பேத்கர் தொழில் முன்னோடிகள் திட்டம் (AABCS)",
+    "description_en": "Landmark Tamil Nadu MSME scheme providing 35% upfront capital subsidy (up to Rs. 1.50 crore) and 6% interest subvention for SC and ST entrepreneurs starting or expanding manufacturing, service, or commercial enterprises without educational barrier.",
+    "description_ta": "ஆதிதிராவிடர் மற்றும் பழங்குடியின தொழில் முனைவோர் புதிய தொழில் தொடங்க அல்லது விரிவாக்கம் செய்ய 35% மூலதன மானியம் (ரூ. 1.50 கோடி வரை) மற்றும் 6% வட்டி மானியம் வழங்கும் திட்டம்.",
+    "department": "MSME Department, Govt. of Tamil Nadu",
+    "category": "Entrepreneurship",
+    "level": "State",
+    "target_beneficiaries": "SC, SCA, and ST entrepreneurs aged 18–55 across Tamil Nadu (no minimum education or income ceiling)",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 55,
+      "allowed_categories": [
+        "SC",
+        "SCA",
+        "ST"
+      ]
+    },
+    "benefits_en": "35% direct capital subsidy (up to Rs. 1.50 crore) + 6% interest subvention for up to 10 years.",
+    "benefits_ta": "திட்ட முதலீட்டில் 35% நேரடி மானியம் (ரூ. 1.50 கோடி வரை) மற்றும் 6% வட்டி மானியம்.",
+    "subsidy_amount_inr": 1500000,
+    "required_documents": [
+      "Community Certificate (SC/SCA/ST)",
+      "Photo ID & PAN",
+      "Machinery / Equipment Quotations",
+      "Project Report",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply online at msmeonline.tn.gov.in/aabcs to the General Manager, District Industries Centre.",
+    "application_procedure_ta": "msmeonline.tn.gov.in/aabcs இணையதளத்தில் ஆன்லைனில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 17, MSME (D2) Dept.",
+    "source_published_date": "2024-04-14",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "aabcs",
+      "ambedkar business",
+      "35% subsidy",
+      "sc entrepreneur",
+      "அம்பேத்கர் தொழில் முன்னோடிகள்"
+    ]
+  },
+  {
+    "scheme_code": "CEN-ENT-059",
+    "name_en": "Prime Minister's Employment Generation Programme (PMEGP)",
+    "name_ta": "பிரதம மந்திரி வேலைவாய்ப்பு உருவாக்கும் திட்டம் (PMEGP)",
+    "description_en": "KVIC/DIC credit-linked subsidy scheme providing up to 35% subsidy in rural areas (25% in urban areas) for special categories and 25% rural (15% urban) for general category to set up micro manufacturing and service units.",
+    "description_ta": "கிராமப்புறங்களில் 35% வரை மானியத்துடனும், நகர்ப்புறங்களில் 25% வரை மானியத்துடனும் குறு உற்பத்தி மற்றும் சேவைத் தொழில் தொடங்க வங்கி கடன் வழங்கும் திட்டம்.",
+    "department": "KVIC / Khadi Board / DIC & Ministry of MSME",
+    "category": "Entrepreneurship",
+    "level": "Central",
+    "target_beneficiaries": "Adults aged 18+ starting new manufacturing (up to Rs. 50 lakh) or service (up to Rs. 20 lakh) units",
+    "eligibility_rules": {
+      "min_age": 18
+    },
+    "benefits_en": "15% to 35% Margin Money Subsidy (35% in Rural areas for Women/SC/ST/OBC/Minorities/Differently-Abled up to Rs. 17.50 lakh).",
+    "benefits_ta": "கிராமப்புற சிறப்புப் பிரிவினருக்கு (பெண்கள், SC/ST, BC/MBC) 35% மானியம்; பொதுப் பிரிவினருக்கு 25% கிராமப்புற மானியம்.",
+    "subsidy_amount_inr": 350000,
+    "required_documents": [
+      "Photo ID",
+      "8th Pass Certificate (for projects > Rs. 10 lakh)",
+      "Community Certificate (for 25%/35% slab)",
+      "Rural Area Certificate from VAO (for rural rate)",
+      "Project Report"
+    ],
+    "application_procedure_en": "Apply online at kviconline.gov.in/pmegpeportal choosing DIC, KVIC, or TN Khadi Board.",
+    "application_procedure_ta": "kviconline.gov.in/pmegpeportal இணையதளத்தில் DIC அல்லது கதர் வாரியம் வழியாக விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.myscheme.gov.in/",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "MSME PMEGP Master Circular 2024",
+    "source_published_date": "2024-03-25",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "pmegp",
+      "kvic",
+      "rural business",
+      "35 percent subsidy"
+    ]
+  },
+  {
+    "scheme_code": "CEN-ENT-060",
+    "name_en": "PM Vishwakarma Scheme for Traditional Rural & Urban Artisans",
+    "name_ta": "பிஎம் விஸ்வகர்மா பாரம்பரிய கைவினைஞர் மேம்பாட்டுத் திட்டம்",
+    "description_en": "Supports 18 traditional trades (carpenters, blacksmiths, goldsmiths, potters, masons, tailors, barbers, washermen, boat makers, weavers) with Rs. 15,000 toolkit e-voucher, skill stipend of Rs. 500/day, and collateral-free loan at 5% interest.",
+    "description_ta": "தச்சர், கொல்லர், குயவர், கொத்தனார், தையல்காரர், முடிதிருத்துவோர் உள்ளிட்ட 18 பாரம்பரிய கைவினைஞர்களுக்கு ரூ. 15,000 கருவித்தொகுப்பு மானியம் மற்றும் 5% வட்டியில் பிணையில்லா கடன்.",
+    "department": "Ministry of MSME & District Industries Centre",
+    "category": "Entrepreneurship",
+    "level": "Central",
+    "target_beneficiaries": "Traditional artisans and craftspeople aged 18+ working in 18 notified unorganized trades",
+    "eligibility_rules": {
+      "min_age": 18,
+      "allowed_occupations": [
+        "Artisan / Craftsperson",
+        "Self-Employed",
+        "Daily Wage Worker",
+        "Tailor / Weaver"
+      ]
+    },
+    "benefits_en": "Rs. 15,000 free toolkit grant + Rs. 500/day training stipend + collateral-free loan of Rs. 1 lakh (1st tranche) & Rs. 2 lakh (2nd tranche) at 5% interest.",
+    "benefits_ta": "ரூ. 15,000 கருவி வாங்க மானியம், நாளொன்றுக்கு ரூ. 500 பயிற்சி உதவித்தொகை மற்றும் 5% வட்டியில் ரூ. 3 லட்சம் வரை கடன்.",
+    "subsidy_amount_inr": 15000,
+    "required_documents": [
+      "Photo ID",
+      "Smart Ration Card",
+      "Mobile-linked Bank Passbook",
+      "Panchayat / ULB Trade Verification"
+    ],
+    "application_procedure_en": "Register at nearest Common Service Centre (CSC / e-Sevai) on pmvishwakarma.gov.in.",
+    "application_procedure_ta": "அருகிலுள்ள பொது சேவை மையத்தில் (CSC / இ-சேவை) pmvishwakarma.gov.in தளத்தில் பதிவு செய்யவும்.",
+    "official_url": "https://www.myscheme.gov.in/",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "MSME PM Vishwakarma Guidelines 2023-28",
+    "source_published_date": "2024-01-12",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "vishwakarma",
+      "carpenter",
+      "tailor",
+      "potter",
+      "mason",
+      "கைவினைஞர்"
+    ]
+  },
+  {
+    "scheme_code": "TN-HLT-061",
+    "name_en": "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS - PMJAY Integrated)",
+    "name_ta": "முதலமைச்சரின் விரிவான மருத்துவக் காப்பீட்டுத் திட்டம் (CMCHIS)",
+    "description_en": "Provides cashless secondary and tertiary medical & surgical coverage up to Rs. 5,00,000 per family per year across 1,900+ Government and empanelled private hospitals for families earning below Rs. 1,20,000 per annum.",
+    "description_ta": "ஆண்டு வருமானம் ரூ. 1,20,000-க்குக் குறைவாக உள்ள குடும்பங்களுக்கு அரசு மற்றும் அங்கீகரிக்கப்பட்ட தனியார் மருத்துவமனைகளில் ஆண்டுக்கு ரூ. 5,00,000 வரை கட்டணமில்லா மருத்துவக் காப்பீடு.",
+    "department": "Health and Family Welfare Department, Govt. of Tamil Nadu",
+    "category": "Healthcare",
+    "level": "Joint",
+    "target_beneficiaries": "Tamil Nadu resident families with annual family income <= Rs. 1,20,000",
+    "eligibility_rules": {
+      "max_annual_income": 120000,
+      "allowed_ration_cards": [
+        "PHH",
+        "AAY",
+        "NPHH",
+        "NPHH-S"
+      ]
+    },
+    "benefits_en": "Cashless hospitalisation coverage up to Rs. 5,00,000 per family per year covering 1,090+ procedures, diagnostics, and follow-up.",
+    "benefits_ta": "குடும்பத்திற்கு ஆண்டுக்கு ரூ. 5,00,000 வரை கட்டணமில்லா அறுவை சிகிச்சை மற்றும் உயர் மருத்துவக் காப்பீடு.",
+    "subsidy_amount_inr": 500000,
+    "required_documents": [
+      "Smart Ration Card",
+      "Income Certificate (<= Rs. 1,20,000 from VAO/e-Sevai)",
+      "Photo ID of Family Members"
+    ],
+    "application_procedure_en": "Visit the CMCHIS Kiosk at your District Collectorate to obtain your CMCHIS Smart Health Card immediately.",
+    "application_procedure_ta": "மாவட்ட ஆட்சியர் அலுவலகத்தில் உள்ள முதலமைச்சரின் மருத்துவக் காப்பீட்டு மையத்தில் நேரில் சென்று காப்பீட்டு அட்டை பெறலாம்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 18, Health & Family Welfare (EAP1) Dept.",
+    "source_published_date": "2024-01-30",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "health insurance",
+      "cmchis",
+      "5 lakh medical",
+      "hospital",
+      "மருத்துவக் காப்பீடு"
+    ]
+  },
+  {
+    "scheme_code": "TN-HLT-062",
+    "name_en": "Makkalai Thedi Maruthuvam Doorstep Non-Communicable Disease Care",
+    "name_ta": "மக்களைத் தேடி மருத்துவம் (வீடு தேடி மருத்துவ சேவைத் திட்டம்)",
+    "description_en": "Delivers free doorstep blood pressure/diabetes screening, monthly chronic medication packs, home physiotherapy, and palliative dialysis/care directly to patients aged 45+, senior citizens, and mobility-restricted individuals.",
+    "description_ta": "உயர் இரத்த அழுத்தம், சர்க்கரை நோய் மருந்துகள், இயன்முறை சிகிச்சை மற்றும் ஆதரவு சிகிச்சையை இல்லம் தேடி இலவசமாக வழங்கும் மருத்துவத் திட்டம்.",
+    "department": "Directorate of Public Health and Preventive Medicine, Govt. of Tamil Nadu",
+    "category": "Healthcare",
+    "level": "State",
+    "target_beneficiaries": "Adults aged 30+/45+, senior citizens, and bedridden/differently-abled citizens across rural and urban Tamil Nadu",
+    "eligibility_rules": {
+      "min_age": 30
+    },
+    "benefits_en": "100% free monthly NCD medicine delivery at home, home physiotherapy, and CAPD peritoneal dialysis consumables.",
+    "benefits_ta": "வீட்டிற்கே வந்து இலவச பரிசோதனை, மாதாந்திர மருந்துப் பெட்டகம் மற்றும் இயன்முறை சிகிச்சை.",
+    "subsidy_amount_inr": 6000,
+    "required_documents": [
+      "Photo ID / Smart Ration Card",
+      "PHC / Govt Hospital Prescription (or doorstep screening enrollment)"
+    ],
+    "application_procedure_en": "Enroll through your local Women Health Volunteer (WHV), Village Health Nurse, or Primary Health Centre.",
+    "application_procedure_ta": "உங்கள் பகுதி பெண் சுகாதார தன்னார்வலர், கிராம சுகாதார செவிலியர் அல்லது ஆரம்ப சுகாதார நிலையத்தில் பதிவு செய்யவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 244, Health & Family Welfare Dept.",
+    "source_published_date": "2023-09-28",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "diabetes",
+      "blood pressure",
+      "doorstep medicine",
+      "மக்களைத் தேடி மருத்துவம்"
+    ]
+  },
+  {
+    "scheme_code": "TN-HLT-063",
+    "name_en": "Innuyir Kaappom - Nammai Kaakkum 48 Emergency Trauma Care Scheme",
+    "name_ta": "இன்னுயிர் காப்போம் - நம்மைக் காக்கும் 48 அவசர விபத்து சிகிச்சைத் திட்டம்",
+    "description_en": "Covers emergency trauma hospitalisation costs up to Rs. 2,00,000 completely free of charge during the golden first 48 hours of any road accident within Tamil Nadu across 690+ Government and private hospitals regardless of income.",
+    "description_ta": "தமிழ்நாட்டில் சாலை விபத்தில் சிக்குவோருக்கு முதல் 48 மணி நேர அவசர மருத்துவச் செலவுகளை ரூ. 2,00,000 வரை வருமான வரம்பின்றி அரசே ஏற்கும் திட்டம்.",
+    "department": "Health and Family Welfare Department, Govt. of Tamil Nadu",
+    "category": "Healthcare",
+    "level": "State",
+    "target_beneficiaries": "All citizens and travellers in Tamil Nadu requiring emergency road-accident trauma care",
+    "eligibility_rules": {
+      "min_age": 0
+    },
+    "benefits_en": "100% cashless emergency trauma treatment up to Rs. 2,00,000 during the critical first 48 hours.",
+    "benefits_ta": "சாலை விபத்து நேர்ந்த முதல் 48 மணி நேரத்திற்கு ரூ. 2,00,000 வரை கட்டணமில்லா உயிர்காக்கும் சிகிச்சை.",
+    "subsidy_amount_inr": 200000,
+    "required_documents": [
+      "None required at emergency admission (Patient ID / Ration Card submitted later for CMCHIS continuity)"
+    ],
+    "application_procedure_en": "Automatic cashless admission at any empanelled Nammai Kaakkum 48 hospital or via 108 Ambulance.",
+    "application_procedure_ta": "108 ஆம்புலன்ஸ் மூலம் அங்கீகரிக்கப்பட்ட அரசு/தனியார் மருத்துவமனையில் உடனடியாக கட்டணமின்றி அனுமதிக்கப்படலாம்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 540, Health & Family Welfare Dept.",
+    "source_published_date": "2024-02-09",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "emergency",
+      "accident",
+      "48 hours",
+      "இன்னுயிர் காப்போம்"
+    ]
+  },
+  {
+    "scheme_code": "TN-FSH-064",
+    "name_en": "Tamil Nadu Marine Fishermen Fishing Ban Period Relief & Savings-cum-Relief Scheme",
+    "name_ta": "மீன்பிடித் தடைக்கால நிவாரணம் மற்றும் மீனவர் சேமிப்பு நிவாரணத் திட்டம்",
+    "description_en": "Provides Rs. 8,000 fishing ban relief during the 61-day annual marine conservation ban plus Rs. 4,500–Rs. 6,000 lean-season savings-cum-relief to marine fishermen/fisherwomen families in Tamil Nadu coastal districts.",
+    "description_ta": "கடலோர மாவட்ட மீனவக் குடும்பங்களுக்கு 61 நாட்கள் மீன்பிடித் தடைக்கால நிவாரணமாக ரூ. 8,000 மற்றும் மீன்பிடி குறைந்த கால நிவாரணம் வழங்கும் திட்டம்.",
+    "department": "Department of Fisheries and Fishermen Welfare, Govt. of Tamil Nadu",
+    "category": "Fisheries",
+    "level": "Joint",
+    "target_beneficiaries": "Active marine fishermen and fisherwomen cooperative members in Tamil Nadu's 14 coastal districts",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 65,
+      "max_annual_income": 200000,
+      "allowed_districts": [
+        "Chennai",
+        "Tiruvallur",
+        "Chengalpattu",
+        "Viluppuram",
+        "Cuddalore",
+        "Mayiladuthurai",
+        "Nagapattinam",
+        "Tiruvarur",
+        "Thanjavur",
+        "Pudukkottai",
+        "Ramanathapuram",
+        "Thoothukudi",
+        "Tirunelveli",
+        "Kanniyakumari"
+      ],
+      "allowed_occupations": [
+        "Fisherman / Fisheries",
+        "Farmer / Cultivator",
+        "Daily Wage Worker"
+      ]
+    },
+    "benefits_en": "Rs. 8,000 special ban-period cash assistance + Rs. 4,500 lean-season relief + subsidized tax-exempt high-speed diesel/kerosene.",
+    "benefits_ta": "மீன்பிடித் தடைக்கால நிவாரணம் ரூ. 8,000 மற்றும் மழைக்கால சேமிப்பு நிவாரணத் தொகை ரூ. 4,500.",
+    "subsidy_amount_inr": 12500,
+    "required_documents": [
+      "Fishermen Welfare Board ID Card",
+      "Fishermen Cooperative Society Membership",
+      "Smart Ration Card",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply through Village Fishermen Cooperative Society to the Assistant Director of Fisheries.",
+    "application_procedure_ta": "கிராம மீனவர் கூட்டுறவு சங்கம் வழியாக மீன்வளத்துறை உதவி இயக்குநரிடம் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 165, Animal Husbandry, Dairying, Fisheries & Fishermen Welfare Dept.",
+    "source_published_date": "2024-04-12",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "fisherman",
+      "coastal",
+      "ban relief",
+      "8000",
+      "மீனவர் நிவாரணம்"
+    ]
+  },
+  {
+    "scheme_code": "CEN-FSH-065",
+    "name_en": "Pradhan Mantri Matsya Sampada Yojana (PMMSY - Inland Pond, Fish Kiosk & Boat Subsidy)",
+    "name_ta": "பிரதம மந்திரி மத்ஸ்ய சம்பதா யோஜனா (மீன் வளர்ப்பு குளம் மற்றும் உபகரண மானியம்)",
+    "description_en": "Offers 60% capital subsidy for women, SC, and ST beneficiaries (40% for general category) to establish inland fish/prawn farming ponds, biofloc units, insulated ice-box two-wheelers, and retail fish kiosks.",
+    "description_ta": "உள்நாட்டு மீன் வளர்ப்பு குளம் அமைத்தல், குளிர்பதனப் பெட்டியுடன் இருசக்கர வாகனம் மற்றும் மீன் விற்பனை நிலையம் அமைக்க பெண்கள் மற்றும் SC/ST பிரிவினருக்கு 60% மானியம் (பொதுப் பிரிவினருக்கு 40%).",
+    "department": "Department of Fisheries, Govt. of Tamil Nadu & Govt. of India",
+    "category": "Fisheries",
+    "level": "Joint",
+    "target_beneficiaries": "Fishers, fish farmers, rural women, SHGs, and youth interested in aquaculture or fish marketing",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 65
+    },
+    "benefits_en": "40% to 60% grant subsidy (up to Rs. 45,000 for two-wheeler with ice box; up to Rs. 3,00,000 for inland aquaculture ponds/biofloc).",
+    "benefits_ta": "40% முதல் 60% வரை மானியம் (மீன் விற்பனை இருசக்கர வாகனத்திற்கு ரூ. 45,000; மீன் குளத்திற்கு ரூ. 3,00,000 வரை).",
+    "subsidy_amount_inr": 150000,
+    "required_documents": [
+      "Photo ID",
+      "Land / Pond Lease or Patta (for aquaculture)",
+      "Driving Licence (for vehicle unit)",
+      "Community Certificate",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply at the District Assistant Director of Fisheries office (Inland / Marine).",
+    "application_procedure_ta": "மாவட்ட மீன்வளத்துறை உதவி இயக்குநர் அலுவலகத்தில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.myscheme.gov.in/",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "DoF PMMSY Operational Guidelines 2024",
+    "source_published_date": "2024-03-18",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "fisheries",
+      "aquaculture",
+      "fish pond",
+      "pmmsy",
+      "மீன் வளர்ப்பு"
+    ]
+  },
+  {
+    "scheme_code": "TN-ANH-066",
+    "name_en": "Free Distribution of Milch Goats / Sheep & Backyard Poultry Scheme for Destitute Rural Women",
+    "name_ta": "கிராமப்புற ஏழை மற்றும் விதவைப் பெண்களுக்கு விலையில்லா வெள்ளாடு / செம்மறியாடு மற்றும் நாட்டுக்கோழி வழங்கும் திட்டம்",
+    "description_en": "Provides 4 female & 1 male goat/sheep (or 25–40 native backyard poultry chicks with cage support) completely free of cost to landless poor rural women, prioritizing widows, destitute women, and SC/ST households.",
+    "description_ta": "கிராமப்புற நிலமற்ற ஏழைப் பெண்கள், விதவைகள் மற்றும் ஆதிதிராவிடர்/பழங்குடியின மகளிருக்கு வாழ்வாதாரத்திற்காக விலையில்லா ஆடுகள் அல்லது நாட்டுக்கோழிகள் வழங்கும் திட்டம்.",
+    "department": "Animal Husbandry, Dairying and Fisheries Department, Govt. of Tamil Nadu",
+    "category": "Animal Husbandry",
+    "level": "State",
+    "target_beneficiaries": "Landless rural poor women aged 18–60 from BPL/PHH households without existing cattle/goats",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 60,
+      "allowed_genders": [
+        "Female"
+      ],
+      "allowed_residence": [
+        "Rural"
+      ],
+      "max_annual_income": 100000,
+      "allowed_land_ownership": [
+        "Landless",
+        "Tenant Farmer",
+        "Small/Marginal Farmer"
+      ],
+      "max_land_acres": 1.0
+    },
+    "benefits_en": "100% free livestock unit (5 goats/sheep or backyard native poultry unit) + free livestock insurance and veterinary care worth ~Rs. 22,000.",
+    "benefits_ta": "சுமார் ரூ. 22,000 மதிப்புள்ள ஆடுகள் அல்லது நாட்டுக்கோழி தொகுப்பு மற்றும் இலவச கால்நடை காப்பீடு.",
+    "subsidy_amount_inr": 22000,
+    "required_documents": [
+      "Smart Ration Card",
+      "Photo ID",
+      "Widow / Destitute / Community Certificate (for priority)",
+      "VAO Landless / BPL Verification",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Submit application to the local Veterinary Assistant Surgeon during Gram Sabha beneficiary selection.",
+    "application_procedure_ta": "உள்ளூர் கால்நடை மருந்தக உதவி மருத்துவர் மற்றும் கிராம சபை தேர்வு மூலம் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 91, Animal Husbandry & Veterinary Services Dept.",
+    "source_published_date": "2024-05-27",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "free goats",
+      "poultry",
+      "animal husbandry",
+      "rural women",
+      "விலையில்லா ஆடு",
+      "கால்நடை"
+    ]
+  },
+  {
+    "scheme_code": "TN-ANH-067",
+    "name_en": "Aavin & Animal Husbandry Fodder Development & Milch Cow Subsidy Loan Scheme",
+    "name_ta": "கறவை மாடு வாங்குதல் மற்றும் பசுந்தீவன சாகுபடி மானியத் திட்டம்",
+    "description_en": "Provides 50% subsidy on chaff cutters, azolla pits, and perennial green fodder slips, along with interest-subvented PACCS / KCC Animal Husbandry loans for purchasing 2 crossbred milch cows.",
+    "description_ta": "கறவை மாடுகள் வாங்க வட்டியில்லா/குறைந்த வட்டி கூட்டுறவு கடன் மற்றும் தீவன நறுக்கும் கருவி, பசுந்தீவன சாகுபடிக்கு 50%-75% மானியம் வழங்கும் திட்டம்.",
+    "department": "Department of Animal Husbandry & Tamil Nadu Co-operative Milk Producers' Federation (Aavin)",
+    "category": "Animal Husbandry",
+    "level": "State",
+    "target_beneficiaries": "Rural dairy farmers, women SHG members, and small farmers",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 65,
+      "allowed_residence": [
+        "Rural"
+      ],
+      "max_annual_income": 250000
+    },
+    "benefits_en": "50%–75% subsidy up to Rs. 20,000 on power chaff-cutter & fodder inputs + interest-free PACCS working capital loan for dairy cattle.",
+    "benefits_ta": "தீவன நறுக்கும் இயந்திரத்திற்கு ரூ. 20,000 வரை மானியம் மற்றும் கால்நடை பராமரிப்பிற்கு கூட்டுறவு வட்டியில்லா கடன்.",
+    "subsidy_amount_inr": 20000,
+    "required_documents": [
+      "Photo ID",
+      "Smart Ration Card",
+      "Milk Producers Cooperative Society Membership / Land Record",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply through your Village Veterinary Dispensary or Village Milk Producers Cooperative Society.",
+    "application_procedure_ta": "கிராம கால்நடை மருந்தகம் அல்லது பால் உற்பத்தியாளர்கள் கூட்டுறவு சங்கத்தில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 108, Animal Husbandry (AH7) Dept.",
+    "source_published_date": "2024-06-14",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "dairy",
+      "milch cow",
+      "aavin",
+      "fodder",
+      "கறவை மாடு"
+    ]
+  },
+  {
+    "scheme_code": "TN-SOC-068",
+    "name_en": "Destitute Widow & Deserted Wives Monthly Pension Scheme",
+    "name_ta": "ஆதரவற்ற விதவைகள் மற்றும் கணவரால் கைவிடப்பட்ட பெண்களுக்கான மாதாந்திர ஓய்வூதியத் திட்டம்",
+    "description_en": "Provides Rs. 1,200 monthly social security pension, free PDS rice, and festival clothing to destitute widows (aged 18+) and deserted wives (aged 30+) in Tamil Nadu.",
+    "description_ta": "18 வயது பூர்த்தியடைந்த ஆதரவற்ற விதவைகள் மற்றும் 30 வயதிற்கு மேற்பட்ட கணவரால் கைவிடப்பட்ட பெண்களுக்கு மாதம் ரூ. 1,200 ஓய்வூதியம் வழங்கும் திட்டம்.",
+    "department": "Revenue and Disaster Management (Social Security Schemes), Govt. of Tamil Nadu",
+    "category": "Social Security",
+    "level": "Joint",
+    "target_beneficiaries": "Destitute widowed, divorced, or legally deserted women from low-income families",
+    "eligibility_rules": {
+      "min_age": 18,
+      "allowed_genders": [
+        "Female"
+      ],
+      "allowed_marital_statuses": [
+        "Widowed",
+        "Deserted",
+        "Divorced"
+      ],
+      "max_annual_income": 72000
+    },
+    "benefits_en": "Rs. 1,200 per month (Rs. 14,400/year) direct bank pension + free PDS rice + annual festival sarees.",
+    "benefits_ta": "மாதந்தோறும் ரூ. 1,200 ஓய்வூதியம் (ஆண்டுக்கு ரூ. 14,400) மற்றும் நியாய விலைக் கடையில் இலவச அரிசி.",
+    "subsidy_amount_inr": 14400,
+    "required_documents": [
+      "Husband's Death Certificate or Legal Desertion Certificate",
+      "Widow Certificate",
+      "Smart Ration Card",
+      "Photo ID",
+      "Bank Passbook"
+    ],
+    "application_procedure_en": "Apply at any e-Sevai centre (DWP / DWWP application) addressed to Special Tahsildar (SSS).",
+    "application_procedure_ta": "இ-சேவை மையம் வழியாக சமூகப் பாதுகாப்புத் திட்ட தனி வட்டாட்சியருக்கு ஆன்லைனில் விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://tnsocialwelfare.tn.gov.in/",
+    "go_reference": "G.O. (Ms) No. 292, Revenue (SS-I) Dept.",
+    "source_published_date": "2023-08-01",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "widow pension",
+      "deserted wife",
+      "1200",
+      "விதவை ஓய்வூதியம்"
+    ]
+  },
+  {
+    "scheme_code": "TN-SOC-069",
+    "name_en": "Tamil Nadu Construction & Unorganised Workers Welfare Board Assistance",
+    "name_ta": "தமிழ்நாடு கட்டுமானம் மற்றும் அமைப்புசாரா தொழிலாளர் நல வாரிய நலத்திட்ட உதவிகள்",
+    "description_en": "Comprehensive social security package for registered construction workers, drivers, tailors, domestic workers, street vendors, and daily-wage earners providing children's education scholarships, spectacles, maternity aid, Rs. 1,200 pension at age 60, and Rs. 5,00,000 accidental death cover.",
+    "description_ta": "கட்டுமானத் தொழிலாளர்கள், ஓட்டுநர்கள், சாலையோர வியாபாரிகள் மற்றும் தினக்கூலி தொழிலாளர்களுக்கு குழந்தைகளின் கல்வி உதவித்தொகை, திருமண உதவி, ரூ. 1,200 ஓய்வூதியம் மற்றும் ரூ. 5 லட்சம் விபத்து காப்பீடு.",
+    "department": "Labour Welfare and Skill Development Department, Govt. of Tamil Nadu",
+    "category": "Social Security",
+    "level": "State",
+    "target_beneficiaries": "Unorganised sector workers, construction workers, auto drivers, domestic workers, and daily wage labourers aged 18–60",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 60,
+      "max_annual_income": 250000,
+      "allowed_occupations": [
+        "Daily Wage Worker",
+        "Construction Worker",
+        "Driver",
+        "Artisan / Craftsperson",
+        "Tailor / Weaver",
+        "Domestic Worker",
+        "Street Vendor"
+      ]
+    },
+    "benefits_en": "Education grants (Rs. 1,000–Rs. 8,000/yr), Marriage grant (Rs. 20,000), Pension Rs. 1,200/month after 60, Natural death aid Rs. 1,25,000, Worksite accident cover Rs. 5,00,000.",
+    "benefits_ta": "கல்வி உதவித்தொகை, திருமண உதவி ரூ. 20,000, முதியோர் ஓய்வூதியம் ரூ. 1,200 மற்றும் விபத்து காப்பீடு ரூ. 5,00,000.",
+    "subsidy_amount_inr": 20000,
+    "required_documents": [
+      "Photo ID",
+      "Smart Ration Card",
+      "Trade Union / Employer / VAO Employment Certificate",
+      "Bank Passbook",
+      "Passport Photo"
+    ],
+    "application_procedure_en": "Register and claim benefits online at tnuwwb.tn.gov.in or Assistant Commissioner of Labour (Social Security Scheme).",
+    "application_procedure_ta": "tnuwwb.tn.gov.in இணையதளம் அல்லது தொழிலாளர் நல உதவி ஆணையர் அலுவலகத்தில் பதிவு செய்து விண்ணப்பிக்கவும்.",
+    "official_url": "https://www.tn.gov.in/schemes.php",
+    "source_url": "https://www.tn.gov.in/schemes.php",
+    "go_reference": "G.O. (Ms) No. 131, Labour Welfare & Skill Development Dept.",
+    "source_published_date": "2024-05-15",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "construction worker",
+      "unorganised worker",
+      "daily wage",
+      "labour board",
+      "தொழிலாளர் நல வாரியம்"
+    ]
+  },
+  {
+    "scheme_code": "CEN-SOC-070",
+    "name_en": "Atal Pension Yojana & PM Suraksha Bima / Jeevan Jyoti Micro-Social Security",
+    "name_ta": "பிரதம மந்திரி சுரக்ஷா பீமா மற்றும் அடல் பென்ஷன் சமூகப் பாதுகாப்புத் திட்டம்",
+    "description_en": "Low-cost universal micro-accident insurance (Rs. 2,00,000 cover for just Rs. 20/year under PMSBY) and guaranteed pension option (Rs. 1,000–Rs. 5,000/month after age 60 under APY) for unorganised workers holding a savings bank account.",
+    "description_ta": "ஆண்டுக்கு வெறும் ரூ. 20 பிரிமியத்தில் ரூ. 2 லட்சம் விபத்துக் காப்பீடு (PMSBY) மற்றும் அமைப்புசாரா தொழிலாளர்களுக்கு 60 வயதிற்குப் பின் நிரந்தர ஓய்வூதியம் (APY).",
+    "department": "Department of Financial Services, Ministry of Finance, Govt. of India",
+    "category": "Social Security",
+    "level": "Central",
+    "target_beneficiaries": "Savings bank account holders aged 18–70 (18–40 for APY enrollment, non-income-tax payers)",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 70,
+      "max_annual_income": 500000
+    },
+    "benefits_en": "Rs. 2,00,000 accidental death/total disability cover at Rs. 20/yr premium; guaranteed pension Rs. 1,000–Rs. 5,000/month after age 60.",
+    "benefits_ta": "ரூ. 20 ஆண்டு பிரிமியத்தில் ரூ. 2,00,000 விபத்து காப்பீடு மற்றும் 60 வயதிற்குப் பின் மாதம் ரூ. 1,000 - ரூ. 5,000 ஓய்வூதியம்.",
+    "subsidy_amount_inr": 12000,
+    "required_documents": [
+      "Savings Bank / Post Office Account Passbook",
+      "Photo ID",
+      "Mobile Number"
+    ],
+    "application_procedure_en": "Activate auto-debit at your bank branch, India Post Payments Bank, or net banking portal.",
+    "application_procedure_ta": "உங்கள் வங்கி கிளை அல்லது அஞ்சலக வங்கியில் படிவம் சமர்ப்பித்து இணையலாம்.",
+    "official_url": "https://www.myscheme.gov.in/",
+    "source_url": "https://www.myscheme.gov.in/",
+    "go_reference": "DFS Jansuraksha Circular 2024",
+    "source_published_date": "2024-04-01",
+    "application_status": "Open",
+    "verification_status": "Verified",
+    "tags": [
+      "accident insurance",
+      "pmsby",
+      "apy",
+      "pension",
+      "விபத்துக் காப்பீடு"
+    ]
+  }
+]
